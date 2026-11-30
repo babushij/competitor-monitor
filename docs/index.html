@@ -36,7 +36,7 @@ th{background:#1e293b;position:sticky;top:0}
 <header>Competitor Sold Tracker</header>
 <div class="nav">
 <button data-go="top">Summary</button><button data-go="topmk">Top makes &amp; models</button><button data-go="montbl">Monthly</button>
-<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
+<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="mvm">My cars vs market</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
 
 <div class="rng" id="rng"></div>
 <div class="cards">
@@ -54,6 +54,8 @@ th{background:#1e293b;position:sticky;top:0}
  <div class="box"><h3>Fastest &amp; slowest sellers (avg days to sell, 2+ sold)</h3><table><thead><tr><th>Model</th><th>Sold</th><th>Avg days</th></tr></thead><tbody id="dts"></tbody></table></div>
  <div class="box"><h3>Price drops</h3><table><thead><tr><th>Date</th><th>Dealer</th><th>Vehicle</th><th>Was</th><th>Now</th></tr></thead><tbody id="pdrop"></tbody></table></div>
 </div>
+<div class="mon" style="margin-top:12px"><div class="box"><h3>My A cars vs competitors <span id="mvsum" style="color:#94a3b8;font-weight:400;font-size:13px"></span></h3>
+<table><thead><tr><th>Stock</th><th>Vehicle</th><th>Miles</th><th>My price</th><th>Comp avg</th><th>Diff</th><th>Matches</th><th>Days to sell</th><th>Closest</th></tr></thead><tbody id="mvm"></tbody></table></div></div>
 <div style="height:12px"></div><div id="chip"></div>
 <div class="ctl"><select id="dealer"><option value="">All dealers</option></select>
 <input id="q" placeholder="Search make, model, VIN"></div>
@@ -72,6 +74,7 @@ async function load(){
    const full={gtx:"GTX Auto Group",cincyautomall:"Cincy AutoMall",becks:"Beck's Auto Group",cag:"Cincinnati Auto Group",premier:"Premier Automotive",nw:"NW Automotive",iao:"International Auto Outlet"}[k]||n;
    Object.values(s).forEach(c=>lot.push({...c,dealer:full}));}catch(e){}}
  try{drops=await (await fetch("data/price_drops.json?"+Date.now())).json();}catch(e){}
+ try{mine=await (await fetch("data/mine.json?"+Date.now())).json();}catch(e){}
  inv.textContent=tot; invd.innerHTML=parts.join(" · "); render();
 }
 const RANGES=[["7 days",7],["30 days",30],["90 days",90],["Year to date","ytd"],["Last year","ly"],["All","all"]];
@@ -83,7 +86,7 @@ function bounds(){const t=new Date(),y=t.getFullYear(),iso=d=>d.toISOString().sl
 document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sk===k)sdir=-sdir; else{sk=k;sdir=1;} render();});
 
 function tc(s){return (s||"").trim().toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());}
-let allMk=false,allMd=false,pick=null, lot=[], drops=[];
+let mine={},allMk=false,allMd=false,pick=null, lot=[], drops=[];
 function topList(list,keyf,n,kind){const m={};for(const s of list){const k=keyf(s);if(!k.trim())continue;(m[k]=m[k]||{n:0,p:0,c:0}).n++;if(s.price){m[k].p+=s.price;m[k].c++;}}
  return Object.entries(m).sort((a,b)=>b[1].n-a[1].n).slice(0,n).map(([k,v])=>`<tr data-kind="${kind}" data-k="${k}" class="${pick&&pick.kind==kind&&pick.k==k?"sel":""}"><td>${k}</td><td>${v.n}</td><td>${v.c?"$"+Math.round(v.p/v.c).toLocaleString():"–"}</td></tr>`).join("");}
 const mkKey=s=>tc(s.make), mdKey=s=>tc(s.make)+" "+tc((s.model||"").split(" ")[0]);
@@ -112,6 +115,28 @@ function renderMore(list){
  const ag=lot.filter(c=>!d||c.dealer==d).map(c=>({...c,age:Math.round((today-new Date(c.first_seen))/864e5)})).sort((x,y)=>y.age-x.age).slice(0,25);
  aged.innerHTML=ag.map(c=>`<tr><td>${c.dealer}</td><td><a style="color:#38bdf8" href="${c.url}" target="_blank">${c.year} ${tc(c.make)} ${c.model}</a></td><td>${$(c.price)}</td><td>${c.age}${c.first_seen<="2026-10-29"?"+":""}</td></tr>`).join("");
 }
+
+function renderMine(){
+ const lw=s=>(s||"").trim().toLowerCase(), w=s=>lw(s).split(/\s+/);
+ const k1=c=>lw(c.make)+"|"+w(c.model)[0], k2=c=>k1(c)+"|"+(w(c.model)[1]||"");
+ const $=v=>v?"$"+Math.round(v).toLocaleString():"–";
+ const A=Object.values(mine).filter(c=>/^A/i.test(c.stock||""));
+ const out=[];
+ for(const c of A){const y=+c.year;
+  const near=x=>x.price&&Math.abs((+x.year||0)-y)<=1&&(!c.miles||!x.miles||Math.abs(x.miles-c.miles)<=30000);
+  let m=lot.filter(x=>k2(x)===k2(c)&&near(x)); if(m.length<2) m=lot.filter(x=>k1(x)===k1(c)&&near(x));
+  const sd=sold.filter(x=>k1(x)===k1(c)&&x.days_listed!=null);
+  const avg=m.length?m.reduce((a,x)=>a+x.price,0)/m.length:null;
+  const close=m.slice().sort((p,q)=>Math.abs((p.miles||0)-(c.miles||0))-Math.abs((q.miles||0)-(c.miles||0))).slice(0,3);
+  out.push({c,m,avg,diff:(c.price&&avg)?c.price-avg:null,days:sd.length?Math.round(sd.reduce((a,x)=>a+x.days_listed,0)/sd.length):null,close});}
+ out.sort((p,q)=>(q.diff??-1e9)-(p.diff??-1e9));
+ const pr=out.filter(r=>r.diff!=null);
+ mvsum.textContent=`· ${A.length} A cars · ${out.filter(r=>r.m.length).length} with matches · ${pr.filter(r=>r.diff>500).length} above market · ${pr.filter(r=>r.diff<-500).length} below`;
+ mvm.innerHTML=out.map(r=>{const c=r.c,d=r.diff,col=d==null?"":d>500?"#f87171":d<-500?"#4ade80":"#e2e8f0";
+  return `<tr><td>${c.stock}</td><td><a style="color:#38bdf8" href="${c.url}" target="_blank">${c.year} ${tc(c.make)} ${c.model}</a></td><td>${c.miles?c.miles.toLocaleString():"–"}</td><td>${$(c.price)}</td><td>${$(r.avg)}</td>
+  <td style="color:${col}">${d==null?"–":(d>0?"+":"-")+$(Math.abs(d))}</td><td>${r.m.length}${r.m.length===1?' <span style="color:#fbbf24">thin</span>':""}</td><td>${r.days??"–"}</td>
+  <td>${r.close.map(x=>`<a style="color:#38bdf8" href="${x.url}" target="_blank">${x.dealer.split(" ")[0]} ${$(x.price)}</a>`).join("<br>")||"–"}</td></tr>`;}).join("");
+}
 function render(){
  const f=q.value.toLowerCase(), d=dealer.value, [a,b]=bounds();
  const lbl=RANGES.find(r=>String(r[1])===String(range))[0];
@@ -122,7 +147,7 @@ function render(){
  const cmp=(x,y,k)=>{let p=x[k],r=y[k]; if(typeof p==="string"||typeof r==="string"){p=String(p??"").toLowerCase();r=String(r??"").toLowerCase();} else{p=p??0;r=r??0;} return p<r?-1:p>r?1:0;};
  list.sort((x,y)=>{let c=cmp(x,y,sk)*sdir; for(const k of (THEN[sk]||[])){if(c)break; c=cmp(x,y,k);} return c;});
  document.querySelectorAll("th[data-k]").forEach(th=>{th.textContent=th.textContent.replace(/ [▲▼]$/,"")+(th.dataset.k===sk?(sdir>0?" ▲":" ▼"):"");});
- c7.textContent=list.length; renderExtras(list); renderMore(list);
+ c7.textContent=list.length; renderExtras(list); renderMore(list); renderMine();
  const avg=k=>{const v=list.map(s=>s[k]).filter(x=>k==="days_listed"?x!=null:x>0);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;};
  cd.textContent=avg("days_listed"); cp.textContent="$"+avg("price").toLocaleString();
  const shown=pick?list.filter(s=>(pick.kind=="mk"?mkKey(s):mdKey(s))==pick.k):list;
