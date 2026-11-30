@@ -724,5 +724,126 @@
   "old": 16993,
   "new": 16593,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/colorado/4wd-ext-cab-128-work-truck/2020/1GCHTBENXL1195274"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "GTX Auto Group",
+  "vin": "2C4RC1BG6SR526575",
+  "year": "2025",
+  "make": "CHRYSLER",
+  "model": "PACIFICA - SELECT",
+  "old": 25002,
+  "new": 24000,
+  "url": "/Inventory/Details?stock=GTX526575"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "GTX Auto Group",
+  "vin": "1C4BJWEG7GL144006",
+  "year": "2016",
+  "make": "JEEP",
+  "model": "WRANGLER UNLIMI - SAHARA",
+  "old": 19997,
+  "new": 18997,
+  "url": "/Inventory/Details?stock=GTX144006"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "GTX Auto Group",
+  "vin": "WVWL87CD2NW143680",
+  "year": "2022",
+  "make": "VOLKSWAGEN",
+  "model": "GTI - SE",
+  "old": 22999,
+  "new": 21499,
+  "url": "/Inventory/Details?stock=GTX143680"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Cincy AutoMall",
+  "vin": "WDCTG4GB6JJ367711",
+  "year": "2018",
+  "make": "Mercedes-Benz",
+  "model": "GLA GLA 250 4MATIC SUV",
+  "old": 14900,
+  "new": 13900,
+  "url": "https://cincyautomall.com/vdp/21097527/Used-2018-MercedesBenz-GLA-GLA-250-4MATIC-SUV-for-sale-in-Fairfield-OH-45014"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Cincy AutoMall",
+  "vin": "5TDGBRCH2MS532965",
+  "year": "2021",
+  "make": "Toyota",
+  "model": "Highlander Hybrid XLE AWD (Natl)",
+  "old": 28750,
+  "new": 27900,
+  "url": "https://cincyautomall.com/vdp/24533611/Used-2021-Toyota-Highlander-Hybrid-XLE-AWD-Natl-for-sale-in-Fairfield-OH-45014"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Beck's Auto Group",
+  "vin": "WBAJE7C34HG889454",
+  "year": "2017",
+  "make": "BMW",
+  "model": "5 Series 540i xDrive",
+  "old": 24995,
+  "new": 24495,
+  "url": "https://www.becksautogroup.com/details/used-2017-bmw-5-series/133880065"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Beck's Auto Group",
+  "vin": "WBA4J1C58KBM13705",
+  "year": "2019",
+  "make": "BMW",
+  "model": "4 Series 430i Gran Coupe",
+  "old": 16995,
+  "new": 16495,
+  "url": "https://www.becksautogroup.com/details/used-2019-bmw-4-series/133939873"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Beck's Auto Group",
+  "vin": "5TDCSKFC4PS074551",
+  "year": "2023",
+  "make": "Toyota",
+  "model": "Sienna",
+  "old": 40990,
+  "new": 40495,
+  "url": "https://www.becksautogroup.com/details/used-2023-toyota-sienna/128058861"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Premier Automotive",
+  "vin": "JF2SHGHC6BH737895",
+  "year": "2011",
+  "make": "Subaru",
+  "model": "Forester 2.5XT Touring",
+  "old": 11495,
+  "new": 10995,
+  "url": "https://www.premier-autoinc.com/details/used-2011-subaru-forester/126995644"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "Premier Automotive",
+  "vin": "1FADP3R43GL330802",
+  "year": "2016",
+  "make": "Ford",
+  "model": "Focus Electric",
+  "old": 8495,
+  "new": 7995,
+  "url": "https://www.premier-autoinc.com/details/used-2016-ford-focus/103902106"
+ },
+ {
+  "date": "2026-11-30",
+  "dealer": "International Auto Outlet",
+  "vin": "2FMHK6D83HBA06428",
+  "year": "2017",
+  "make": "Ford",
+  "model": "Flex Limited 4DR SUV 4X4 Wagon 2017 Ford Flex Limi",
+  "old": 9700,
+  "new": 8995,
+  "url": "https://www.internationalautooutlet.com/vehicle-details/2017-ford-flex-limited-4dr-suv-4x4-wagon-945952ddeaf04d46a4b0c6d2e1a88c41"
  }
 ]
