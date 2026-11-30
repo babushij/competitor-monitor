@@ -420,6 +420,27 @@ def verify_sold(page):
     soldf.write_text(json.dumps(keep, indent=1))
     print(f"Verify: {back} were still listed and removed, {len(keep)} sold confirmed")
 
+def scrape_mine(page):
+    mf = DATA / "mine.json"
+    old = json.loads(mf.read_text()) if mf.exists() else {}
+    cache = {c["url"]: c.get("stock", "") for c in old.values() if c.get("url")}
+    cars = scrape(page, {"name": "Automotive Connection", "url": "https://www.autoconnectionoh.com/cars-for-sale",
+                         "linkcards": "/Inventory/Details/"}, "mine")
+    out = {}
+    for vin, c in cars.items():
+        st = cache.get(c.get("url"))
+        if st is None:
+            try:
+                page.goto(c["url"], wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(2500)
+                m = re.search(r"(?i)stock\s*(?:#|no\.?|number)?\s*[:#]?\s*([A-Z0-9-]{3,})", page.inner_text("body"))
+                st = m.group(1).upper() if m else ""
+            except Exception as e:
+                print("  stock lookup failed", vin, e); st = ""
+        prev = old.get(vin, {})
+        out[vin] = {**c, "stock": st, "first_seen": prev.get("first_seen", TODAY), "last_seen": TODAY}
+    mf.write_text(json.dumps(out, indent=1))
+    print(f"Mine: {len(out)} cars, {sum(1 for c in out.values() if c['stock'].startswith('A'))} A-stock")
+
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 with sync_playwright() as p:
     browser = p.chromium.launch()
@@ -430,6 +451,10 @@ with sync_playwright() as p:
         try: update(key, d["name"], scrape(page, d, key))
         except Exception as e: print(f"{d['name']} FAILED: {e}")
         finally: page.context.close()
+    page = fresh()
+    try: scrape_mine(page)
+    except Exception as e: print("mine FAILED", e)
+    finally: page.context.close()
     page = fresh()
     try: verify_sold(page)
     except Exception as e: print("verify FAILED", e)
