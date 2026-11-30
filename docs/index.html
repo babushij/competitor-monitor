@@ -68,11 +68,11 @@ async function load(){
  [...new Set(sold.map(s=>s.dealer))].forEach(d=>dealer.add(new Option(d,d)));
  render();
  let tot=0,parts=[];
- for(const [k,n] of Object.entries(DEALERS)){try{const s=await (await fetch(`data/${k}_state.json?`+Date.now())).json();const c=Object.keys(s).length;tot+=c;parts.push(`${n} ${c}`);
+ for(const [k,n] of Object.entries(DEALERS)){try{let s=null;for(let t=0;t<3&&!s;t++){try{s=await (await fetch(`data/${k}_state.json?`+Date.now()+t)).json();}catch(e){await new Promise(r=>setTimeout(r,1500));}} if(!s){parts.push(`<span style="color:#f87171">${n} didn't load – refresh</span>`);continue;}const c=Object.keys(s).length;tot+=c;parts.push(`${n} ${c}`);
    const full={gtx:"GTX Auto Group",cincyautomall:"Cincy AutoMall",becks:"Beck's Auto Group",cag:"Cincinnati Auto Group",premier:"Premier Automotive",nw:"NW Automotive",iao:"International Auto Outlet"}[k]||n;
    Object.values(s).forEach(c=>lot.push({...c,dealer:full}));}catch(e){}}
  try{drops=await (await fetch("data/price_drops.json?"+Date.now())).json();}catch(e){}
- inv.textContent=tot; invd.textContent=parts.join(" · "); render();
+ inv.textContent=tot; invd.innerHTML=parts.join(" · "); render();
 }
 const RANGES=[["7 days",7],["30 days",30],["90 days",90],["Year to date","ytd"],["Last year","ly"],["All","all"]];
 let range=7, sk="sold_detected", sdir=-1;
