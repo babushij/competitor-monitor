@@ -27,9 +27,16 @@ th{background:#1e293b;position:sticky;top:0}
 .box table{margin-top:0;font-size:13px}
 .box td,.box th{padding:5px 6px;cursor:default}
 .mon{padding:0 16px;margin-top:12px;overflow-x:auto}
+.nav{position:sticky;top:0;z-index:5;background:#0f172a;display:flex;gap:6px;flex-wrap:wrap;padding:8px 16px;border-bottom:1px solid #334155}
+.nav button{padding:7px 12px;border-radius:16px;border:0;background:#1e293b;color:#e2e8f0;font-size:14px;cursor:pointer}
+.nav button:hover{background:#38bdf8;color:#0f172a}
 </style></head><body>
 <div id="lock"><input id="pw" type="password" placeholder="Password" onkeydown="if(event.key=='Enter')unlock()"></div>
 <header>Competitor Sold Tracker</header>
+<div class="nav">
+<button data-go="top">Summary</button><button data-go="topmk">Top makes &amp; models</button><button data-go="montbl">Monthly</button>
+<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
+
 <div class="rng" id="rng"></div>
 <div class="cards">
  <div class="card"><span id="c7l">Sold last 7 days</span><b id="c7">–</b></div>
@@ -124,4 +131,11 @@ function render(){
   <td>${s.vin}</td><td>$${(s.price||0).toLocaleString()}</td><td>${(s.miles||0).toLocaleString()}</td><td>${s.days_listed}</td></tr>`).join("");
 }
 dealer.onchange=render; q.oninput=render;
+
+document.addEventListener("click",e=>{const b=e.target.closest(".nav button");if(!b)return;const g=b.dataset.go;
+ if(g==="top"){window.scrollTo({top:0,behavior:"smooth"});return;}
+ const el=document.getElementById(g); if(!el)return;
+ const d=el.closest("details"); if(d)d.open=true;
+ const box=el.closest(".box")||el.closest("table")||el;
+ const y=box.getBoundingClientRect().top+window.scrollY-60; window.scrollTo({top:y,behavior:"smooth"});});
 </script></body></html>
