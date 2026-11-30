@@ -123,13 +123,13 @@ function render(){
  list.sort((x,y)=>{let c=cmp(x,y,sk)*sdir; for(const k of (THEN[sk]||[])){if(c)break; c=cmp(x,y,k);} return c;});
  document.querySelectorAll("th[data-k]").forEach(th=>{th.textContent=th.textContent.replace(/ [▲▼]$/,"")+(th.dataset.k===sk?(sdir>0?" ▲":" ▼"):"");});
  c7.textContent=list.length; renderExtras(list); renderMore(list);
- const avg=k=>list.length?Math.round(list.reduce((a,s)=>a+(s[k]||0),0)/list.length):0;
+ const avg=k=>{const v=list.map(s=>s[k]).filter(x=>k==="days_listed"?x!=null:x>0);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;};
  cd.textContent=avg("days_listed"); cp.textContent="$"+avg("price").toLocaleString();
  const shown=pick?list.filter(s=>(pick.kind=="mk"?mkKey(s):mdKey(s))==pick.k):list;
  chip.style.display=pick?"block":"none"; if(pick)chip.textContent=`Showing ${pick.k} (${shown.length}) ✕`;
  rows.innerHTML=shown.map(s=>`<tr><td>${s.sold_detected}</td><td>${s.dealer}</td><td>${s.year}</td>
   <td><a style="color:#38bdf8" href="${s.url}" target="_blank">${s.make}</a></td><td>${s.model}</td>
-  <td>${s.vin}</td><td>$${(s.price||0).toLocaleString()}</td><td>${(s.miles||0).toLocaleString()}</td><td>${s.days_listed}</td></tr>`).join("");
+  <td>${s.vin}</td><td>${s.price?"$"+s.price.toLocaleString():"–"}</td><td>${s.miles?s.miles.toLocaleString():"–"}</td><td>${s.days_listed}</td></tr>`).join("");
 }
 dealer.onchange=render; q.oninput=render;
 
