@@ -64,7 +64,7 @@ th{background:#1e293b;position:sticky;top:0}
 const PW="Ac5604592"; let sold=[]; const DEALERS={gtx:"GTX",cincyautomall:"Cincy AutoMall",becks:"Beck's",cag:"Cincinnati Auto",premier:"Premier",nw:"NW",iao:"Intl Auto Outlet"};
 function unlock(){ if(pw.value===PW){lock.remove();load();} }
 async function load(){
- sold=(await (await fetch("data/sold.json?"+Date.now())).json()).reverse();
+ sold=(await (await fetch("data/sold.json?"+Date.now())).json()).reverse().filter(s=>s.price||s.miles);
  [...new Set(sold.map(s=>s.dealer))].forEach(d=>dealer.add(new Option(d,d)));
  render();
  let tot=0,parts=[];
