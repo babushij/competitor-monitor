@@ -845,5 +845,49 @@
   "old": 9700,
   "new": 8995,
   "url": "https://www.internationalautooutlet.com/vehicle-details/2017-ford-flex-limited-4dr-suv-4x4-wagon-945952ddeaf04d46a4b0c6d2e1a88c41"
+ },
+ {
+  "date": "2026-12-01",
+  "dealer": "Premier Automotive",
+  "vin": "1G1ZG5ST0MF019036",
+  "year": "2021",
+  "make": "Chevrolet",
+  "model": "Malibu RS",
+  "old": 14495,
+  "new": 13995,
+  "url": "https://www.premier-autoinc.com/details/used-2021-chevrolet-malibu/133773530"
+ },
+ {
+  "date": "2026-12-01",
+  "dealer": "Premier Automotive",
+  "vin": "2T3K1RFV8MW155314",
+  "year": "2021",
+  "make": "Toyota",
+  "model": "RAV4 LE",
+  "old": 19995,
+  "new": 19495,
+  "url": "https://www.premier-autoinc.com/details/used-2021-toyota-rav4/130552071"
+ },
+ {
+  "date": "2026-12-01",
+  "dealer": "International Auto Outlet",
+  "vin": "1N4BL4DW2SN324827",
+  "year": "2025",
+  "make": "Nissan",
+  "model": "Altima 2.5 SV 4DR SEDAN Sedan 2025 Nissan Altima 2",
+  "old": 18995,
+  "new": 18495,
+  "url": "https://www.internationalautooutlet.com/vehicle-details/2025-nissan-altima-2-5-sv-4dr-sedan-sedan-6e61d6a8db594b45ab869b4fd7710f3e"
+ },
+ {
+  "date": "2026-12-01",
+  "dealer": "Cincinnati Auto Group",
+  "vin": "JTHBN36F455018842",
+  "year": "2005",
+  "make": "Lexus",
+  "model": "LS 430 Base",
+  "old": 11998,
+  "new": 5398,
+  "url": "https://www.cag513.com/Inventory/Details/8f420122-152c-4b41-80a5-3f8d38dd763d"
  }
 ]
