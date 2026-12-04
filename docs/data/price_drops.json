@@ -2385,5 +2385,126 @@
   "old": 14998,
   "new": 14498,
   "url": "https://www.cag513.com/Inventory/Details/0bad121c-4dcb-418c-b7e4-453597b36353"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "GTX Auto Group",
+  "vin": "JA32X2HU1BU001613",
+  "year": "2011",
+  "make": "MITSUBISHI",
+  "model": "LANCER - ES/ES SPORT",
+  "old": 7997,
+  "new": 7000,
+  "url": "/Inventory/Details?stock=GTX001613"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "GTX Auto Group",
+  "vin": "1C6SRFFT1KN734128",
+  "year": "2019",
+  "make": "RAM",
+  "model": "1500 - BIG HORN/LONE STAR",
+  "old": 220000,
+  "new": 22000,
+  "url": "/Inventory/Details?stock=GTX734128"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "GTX Auto Group",
+  "vin": "3C6LRVDG5SE520932",
+  "year": "2025",
+  "make": "RAM",
+  "model": "PROMASTER 2500 - 2500 HIGH",
+  "old": 28997,
+  "new": 27000,
+  "url": "/Inventory/Details?stock=GTX520932"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Premier Automotive",
+  "vin": "1FMZK1ZM0JKB42539",
+  "year": "2018",
+  "make": "Ford",
+  "model": "Transit 150 XL",
+  "old": 29995,
+  "new": 28995,
+  "url": "https://www.premier-autoinc.com/details/used-2018-ford-transit/130249391"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Premier Automotive",
+  "vin": "19UUB1F39LA001778",
+  "year": "2020",
+  "make": "Acura",
+  "model": "TLX",
+  "old": 18995,
+  "new": 18495,
+  "url": "https://www.premier-autoinc.com/details/used-2020-acura-tlx/129582771"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Premier Automotive",
+  "vin": "2HGFC2F67LH560446",
+  "year": "2020",
+  "make": "Honda",
+  "model": "Civic LX",
+  "old": 13495,
+  "new": 12995,
+  "url": "https://www.premier-autoinc.com/details/used-2020-honda-civic/128849520"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Premier Automotive",
+  "vin": "3KPF24AD3RE778827",
+  "year": "2024",
+  "make": "Kia",
+  "model": "Forte LXS",
+  "old": 11995,
+  "new": 11495,
+  "url": "https://www.premier-autoinc.com/details/used-2024-kia-forte/133714571"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Cincinnati Auto Group",
+  "vin": "1G8MT35X99Y101207",
+  "year": "2009",
+  "make": "Saturn",
+  "model": "SKY Red Line",
+  "old": 13998,
+  "new": 13398,
+  "url": "https://www.cag513.com/Inventory/Details/6d7934f0-bdd5-4582-864e-95b986afc3c2"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Cincinnati Auto Group",
+  "vin": "JF1GD70626L514011",
+  "year": "2006",
+  "make": "Subaru",
+  "model": "Impreza WRX STi",
+  "old": 15397,
+  "new": 14397,
+  "url": "https://www.cag513.com/Inventory/Details/3850af13-b700-433f-a918-18d709fbdade"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Cincinnati Auto Group",
+  "vin": "1C4NJDBB6GD730667",
+  "year": "2016",
+  "make": "Jeep",
+  "model": "Compass Sport",
+  "old": 9897,
+  "new": 9397,
+  "url": "https://www.cag513.com/Inventory/Details/32054071-cda5-4db2-85f6-596fd6d13fcc"
+ },
+ {
+  "date": "2026-12-04",
+  "dealer": "Cincinnati Auto Group",
+  "vin": "1C4NJPFA7ED928917",
+  "year": "2014",
+  "make": "Jeep",
+  "model": "Patriot Latitude",
+  "old": 8397,
+  "new": 7897,
+  "url": "https://www.cag513.com/Inventory/Details/f022d7bc-c167-48f9-90b6-cebcbbc70aad"
  }
 ]
