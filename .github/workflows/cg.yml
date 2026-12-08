@@ -20,6 +20,6 @@ jobs:
         env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}", LIMIT: "${{ inputs.limit }}"}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add cg && git commit -m "cargurus check $(date +%F)" || true
+          git add cg docs/data/cg.json && git commit -m "cargurus check $(date +%F)" || true
           git pull --rebase -X theirs origin main || true
           git push

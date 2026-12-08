@@ -49,6 +49,9 @@ def run(pg,c):
     out.update(trim_used=key or "(any)",matches=len(M),competitors=len(M)-(1 if me else 0))
     if not M: out["note"]="no matching cars"; return out
     top=M[0]
+    out["top3"]=[{"dealer":x.get("serviceProviderName"),"city":x.get("sellerCity"),"year":x.get("carYear"),"trim":x.get("trimName"),"miles":x.get("mileage"),
+                  "price":x.get("price"),"market":x.get("expectedPrice"),"rating":x.get("dealRating"),"url":f'{B}/details/{x.get("id")}',
+                  "mine":(x.get("vin") or "").upper()==c["vin"].upper()} for x in M[:3]]
     out.update(top_dealer=top.get("serviceProviderName"),top_city=top.get("sellerCity"),top_price=top.get("price"),top_market=top.get("expectedPrice"),
                top_rating=top.get("dealRating"),top_url=f'{B}/details/{top.get("id")}',top_miles=top.get("mileage"))
     if top.get("price") and top.get("expectedPrice"): out["top_below"]=round(top["expectedPrice"]-top["price"])
@@ -69,4 +72,7 @@ with sync_playwright() as pw:
         time.sleep(1.5)
 json.dump(cache,open("cg/free_models.json","w"),indent=1)
 json.dump(R,open("cg/results.json","w"),indent=1)
+import datetime
+os.makedirs("docs/data",exist_ok=True)
+json.dump({"run":datetime.date.today().isoformat(),"cars":R},open("docs/data/cg.json","w"))
 print("done",len(R),"positioned",sum(1 for r in R if r.get("position")),"notes",sum(1 for r in R if r.get("note")))
