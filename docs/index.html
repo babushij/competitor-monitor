@@ -60,7 +60,7 @@ th{background:#1e293b;position:sticky;top:0}
 <div class="ctl"><select id="dealer"><option value="">All dealers</option></select>
 <input id="q" placeholder="Search make, model, VIN"></div>
 <table><thead><tr><th data-k="sold_detected">Sold</th><th data-k="dealer">Dealer</th><th data-k="year">Year</th><th data-k="make">Make</th><th data-k="model">Model</th><th data-k="vin">VIN</th><th data-k="price">Price</th><th data-k="miles">Miles</th><th data-k="days_listed">Days</th></tr></thead><tbody id="rows"></tbody></table>
-<details class="mon" style="margin:16px 0 24px"><summary style="cursor:pointer;background:#1e293b;border-radius:10px;padding:12px;color:#38bdf8;font-weight:600">Aged inventory (longest on lot) — click to open</summary>
+<details class="mon" style="margin:16px 0 24px"><summary style="cursor:pointer;background:#1e293b;border-radius:10px;padding:12px;color:#38bdf8;font-weight:600">Aged inventory (longest on lot, then highest price) — click to open</summary>
 <div class="box" style="margin-top:8px"><table><thead><tr><th>Dealer</th><th>Vehicle</th><th>Price</th><th>Days on lot</th></tr></thead><tbody id="aged"></tbody></table></div></details>
 <script>
 const PW="Ac5604592"; let sold=[]; const DEALERS={gtx:"GTX",cincyautomall:"Cincy AutoMall",becks:"Beck's",cag:"Cincinnati Auto",premier:"Premier",nw:"NW",iao:"Intl Auto Outlet"};
@@ -112,7 +112,7 @@ function renderMore(list){
  dts.innerHTML=pickD.map(r=>r?`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`:`<tr><td colspan="3" style="color:#64748b">…</td></tr>`).join("")||'<tr><td colspan="3" style="color:#64748b">Not enough sales yet</td></tr>';
  const pd=drops.filter(x=>(!d||x.dealer==d)&&x.date>=a&&x.date<=b).slice().reverse().slice(0,25);
  pdrop.innerHTML=pd.map(x=>`<tr><td>${x.date}</td><td>${x.dealer}</td><td><a style="color:#38bdf8" href="${x.url}" target="_blank">${x.year} ${tc(x.make)} ${x.model}</a></td><td>${$(x.old)}</td><td><b>${$(x.new)}</b> <span style="color:#f87171">-${$(x.old-x.new)}</span></td></tr>`).join("")||'<tr><td colspan="5" style="color:#64748b">No price drops seen yet — tracking started Nov 21</td></tr>';
- const ag=lot.filter(c=>!d||c.dealer==d).map(c=>({...c,age:Math.round((today-new Date(c.first_seen))/864e5)})).sort((x,y)=>y.age-x.age).slice(0,25);
+ const ag=lot.filter(c=>!d||c.dealer==d).map(c=>({...c,age:Math.round((today-new Date(c.first_seen))/864e5)})).sort((x,y)=>(y.age-x.age)||((y.price||0)-(x.price||0))).slice(0,50);
  aged.innerHTML=ag.map(c=>`<tr><td>${c.dealer}</td><td><a style="color:#38bdf8" href="${c.url}" target="_blank">${c.year} ${tc(c.make)} ${c.model}</a></td><td>${$(c.price)}</td><td>${c.age}${c.first_seen<="2026-10-29"?"+":""}</td></tr>`).join("");
 }
 
