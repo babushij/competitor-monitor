@@ -1,5 +1,8 @@
 name: cargurus-check (free)
 on:
+  workflow_run:
+    workflows: ["scrape"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       limit: {description: "cars to test (blank = all)", required: false, default: ""}
