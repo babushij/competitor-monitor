@@ -174,5 +174,52 @@
  "v2|Mercedes-Benz E-Class E 300 4MATIC": "d76",
  "v2|Ford Transit 250": "d1067",
  "v2|Land Rover Range Rover Velar P250 S": "d2558",
- "v2|Toyota Corolla LE": "d295"
+ "v2|Toyota Corolla LE": "d295",
+ "v3|Toyota RAV4 Hybrid Limited": [
+  "d306",
+  "d2318",
+  "d3446"
+ ],
+ "v3|Ford F-550 Super Duty Crew Cab": [
+  "d2224",
+  "d3021"
+ ],
+ "v3|Ford F-150 XLT": [
+  "d337",
+  "d3147",
+  "d338"
+ ],
+ "v3|Nissan Altima 2.5 S": [
+  "d237",
+  "d1038",
+  "d2927"
+ ],
+ "v3|Ram ProMaster 2500 136 WB": [
+  "d2229",
+  "d2279",
+  "d3023"
+ ],
+ "v3|Honda Accord EX-L V6": [
+  "d585",
+  "d976",
+  "d2256"
+ ],
+ "v3|Alfa Romeo Giulia Base": [
+  "d1751",
+  "d2512",
+  "d2277"
+ ],
+ "v3|Honda Civic Sport Touring": [
+  "d586",
+  "d2441",
+  "d977"
+ ],
+ "v3|Mercedes-Benz E-Class E 300 4MATIC": [
+  "d76"
+ ],
+ "v3|Land Rover Range Rover Velar P250 S": [
+  "d2558",
+  "d156",
+  "d834"
+ ]
 }
