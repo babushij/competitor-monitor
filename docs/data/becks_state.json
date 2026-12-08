@@ -5,12 +5,13 @@
   "year": "2015",
   "make": "Acura",
   "model": "TLX V6 w/Tech",
-  "price": 12995,
+  "price": 12495,
   "miles": 128728,
   "url": "https://www.becksautogroup.com/details/used-2015-acura-tlx/129546671",
   "first_price": 12995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5FRYD4H40GB006753": {
@@ -19,12 +20,13 @@
   "year": "2016",
   "make": "Acura",
   "model": "MDX",
-  "price": 10995,
+  "price": 10495,
   "miles": 168127,
   "url": "https://www.becksautogroup.com/details/used-2016-acura-mdx/129608684",
   "first_price": 10995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J8TC2H84PL017341": {
@@ -39,7 +41,7 @@
   "first_price": 31995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J8TC2H50LL035223": {
@@ -48,12 +50,13 @@
   "year": "2020",
   "make": "Acura",
   "model": "RDX SH-AWD w/Tech",
-  "price": 22995,
+  "price": 21995,
   "miles": 100546,
   "url": "https://www.becksautogroup.com/details/used-2020-acura-rdx/131384808",
   "first_price": 22995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "ZARFANAN8K7599776": {
@@ -68,7 +71,7 @@
   "first_price": 13995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WAUBNCF59JA129233": {
@@ -76,13 +79,14 @@
   "lid": "130286606",
   "year": "2018",
   "make": "Audi",
-  "model": "A5 Sportback 2.0T quattro Premium Plus",
-  "price": 15995,
+  "model": "A5",
+  "price": 14995,
   "miles": 105970,
-  "url": "https://www.becksautogroup.com/details/used-2018-audi-a5-sportback/130286606",
+  "url": "https://www.becksautogroup.com/details/used-2018-audi-a5/130286606",
   "first_price": 15995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WAUCBCF5XMA029370": {
@@ -97,7 +101,7 @@
   "first_price": 26495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBS43AY0XNFL94462": {
@@ -112,7 +116,7 @@
   "first_price": 75795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UX23EM08P9P22747": {
@@ -126,7 +130,7 @@
   "url": "https://www.becksautogroup.com/details/used-2023-bmw-x7/132699245",
   "first_price": 49995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBA1M5C51GV327028": {
@@ -135,12 +139,12 @@
   "year": "2016",
   "make": "BMW",
   "model": "2 Series M235i xDrive",
-  "price": 21490,
+  "price": 21495,
   "miles": 54890,
   "url": "https://www.becksautogroup.com/details/used-2016-bmw-2-series/128787045",
   "first_price": 21490,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UX53DP02N9M93210": {
@@ -155,7 +159,7 @@
   "first_price": 25995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBA73BJ09MWX26228": {
@@ -164,12 +168,13 @@
   "year": "2021",
   "make": "BMW",
   "model": "5 Series 540i xDrive",
-  "price": 31995,
+  "price": 31795,
   "miles": 49978,
   "url": "https://www.becksautogroup.com/details/used-2021-bmw-5-series/130623224",
   "first_price": 31995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UX43DP02N9M07034": {
@@ -184,7 +189,7 @@
   "first_price": 22995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBALM7C55DE385689": {
@@ -198,7 +203,7 @@
   "url": "https://www.becksautogroup.com/details/used-2013-bmw-z4/132148722",
   "first_price": 20995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBAJA7C59JG907773": {
@@ -213,7 +218,7 @@
   "first_price": 14995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UXCX4C56KLS36353": {
@@ -222,12 +227,13 @@
   "year": "2019",
   "make": "BMW",
   "model": "X7 xDrive50i",
-  "price": 25995,
+  "price": 24995,
   "miles": 102486,
   "url": "https://www.becksautogroup.com/details/used-2019-bmw-x7/129731538",
   "first_price": 25995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UX53DP06P9S60983": {
@@ -242,7 +248,7 @@
   "first_price": 23495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBA7E4C58KGV70592": {
@@ -257,7 +263,7 @@
   "first_price": 17990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1GAZGPF79N1212468": {
@@ -271,7 +277,7 @@
   "url": "https://www.becksautogroup.com/details/used-2022-chevrolet-express/132625455",
   "first_price": 31995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1GAZGPFP1S1195371": {
@@ -286,7 +292,7 @@
   "first_price": 39495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3GNAXUEV0NL122337": {
@@ -295,12 +301,13 @@
   "year": "2022",
   "make": "Chevrolet",
   "model": "Equinox LT",
-  "price": 18995,
+  "price": 18495,
   "miles": 55014,
   "url": "https://www.becksautogroup.com/details/used-2022-chevrolet-equinox/130000119",
   "first_price": 18995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3GNAXUEG1PL220331": {
@@ -309,12 +316,13 @@
   "year": "2023",
   "make": "Chevrolet",
   "model": "Equinox LT",
-  "price": 18995,
+  "price": 17995,
   "miles": 68327,
   "url": "https://www.becksautogroup.com/details/used-2023-chevrolet-equinox/130051028",
   "first_price": 18995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "00001D37H2B560453": {
@@ -329,7 +337,7 @@
   "first_price": 47995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2C3CDZGG8HH601581": {
@@ -344,7 +352,7 @@
   "first_price": 17795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2C3CDZGG3JH116769": {
@@ -353,12 +361,13 @@
   "year": "2018",
   "make": "Dodge",
   "model": "Challenger GT",
-  "price": 17995,
+  "price": 16995,
   "miles": 125936,
   "url": "https://www.becksautogroup.com/details/used-2018-dodge-challenger/129608674",
   "first_price": 17995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FA6P8CF6J5183743": {
@@ -372,7 +381,7 @@
   "url": "https://www.becksautogroup.com/details/used-2018-ford-mustang/132481710",
   "first_price": 33995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FTEW1E48LFA51057": {
@@ -387,7 +396,7 @@
   "first_price": 22995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FAHP60A22Y128065": {
@@ -402,7 +411,7 @@
   "first_price": 15495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FBZX2YM5GKA18003": {
@@ -417,7 +426,7 @@
   "first_price": 23990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FMJK1JT3KEA19656": {
@@ -432,7 +441,7 @@
   "first_price": 18495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FM5K8GTXKGB48368": {
@@ -447,7 +456,7 @@
   "first_price": 15787,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FDXF7DX7MDF01345": {
@@ -462,7 +471,7 @@
   "first_price": 62990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FTBF4UG1PKA09956": {
@@ -471,12 +480,13 @@
   "year": "2023",
   "make": "Ford",
   "model": "Transit 350 HD",
-  "price": 45995,
+  "price": 42995,
   "miles": 91831,
   "url": "https://www.becksautogroup.com/details/used-2023-ford-transit/132131016",
   "first_price": 45995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1FTYE2CM4GKA50834": {
@@ -491,7 +501,7 @@
   "first_price": 30995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1GKS1GKD2MR259741": {
@@ -506,7 +516,7 @@
   "first_price": 30995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2HGFC2F54GH573667": {
@@ -515,12 +525,13 @@
   "year": "2016",
   "make": "Honda",
   "model": "Civic LX",
-  "price": 13995,
+  "price": 13495,
   "miles": 107418,
   "url": "https://www.becksautogroup.com/details/used-2016-honda-civic/132699252",
   "first_price": 13995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1HGCV1F45JA190504": {
@@ -529,12 +540,13 @@
   "year": "2018",
   "make": "Honda",
   "model": "Accord EX",
-  "price": 15495,
+  "price": 14995,
   "miles": 121316,
   "url": "https://www.becksautogroup.com/details/used-2018-honda-accord/132148729",
   "first_price": 15495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5FNRL5H65GB040803": {
@@ -543,12 +555,12 @@
   "year": "2016",
   "make": "Honda",
   "model": "Odyssey EX-L",
-  "price": 15990,
+  "price": 15995,
   "miles": 105658,
   "url": "https://www.becksautogroup.com/details/used-2016-honda-odyssey/130163965",
   "first_price": 15990,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5FNYF6H51JB040918": {
@@ -563,7 +575,7 @@
   "first_price": 17995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5FNRL6H81JB024905": {
@@ -572,12 +584,12 @@
   "year": "2018",
   "make": "Honda",
   "model": "Odyssey Touring",
-  "price": 18490,
+  "price": 18495,
   "miles": 125289,
   "url": "https://www.becksautogroup.com/details/used-2018-honda-odyssey/130163969",
   "first_price": 18490,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J6RT6H54NL038106": {
@@ -586,12 +598,13 @@
   "year": "2022",
   "make": "Honda",
   "model": "CR-V Hybrid EX",
-  "price": 21995,
+  "price": 21495,
   "miles": 101292,
   "url": "https://www.becksautogroup.com/details/used-2022-honda-cr-v-hybrid/131316086",
   "first_price": 21995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1HGCV1F14KA005074": {
@@ -600,12 +613,13 @@
   "year": "2019",
   "make": "Honda",
   "model": "Accord LX",
-  "price": 15495,
+  "price": 14995,
   "miles": 125062,
   "url": "https://www.becksautogroup.com/details/used-2019-honda-accord/131667578",
   "first_price": 15495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1HGCR2F8XHA193387": {
@@ -614,12 +628,13 @@
   "year": "2017",
   "make": "Honda",
   "model": "Accord EX-L",
-  "price": 13995,
+  "price": 13795,
   "miles": 138051,
   "url": "https://www.becksautogroup.com/details/used-2017-honda-accord/129438548",
   "first_price": 13995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J6RW2H8XLA021376": {
@@ -634,7 +649,7 @@
   "first_price": 19995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2HGFC1F35HH656339": {
@@ -643,12 +658,13 @@
   "year": "2017",
   "make": "Honda",
   "model": "Civic EX-T",
-  "price": 12995,
+  "price": 12795,
   "miles": 139347,
   "url": "https://www.becksautogroup.com/details/used-2017-honda-civic/129071202",
   "first_price": 12995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "19XZE4F51ME003666": {
@@ -657,12 +673,13 @@
   "year": "2021",
   "make": "Honda",
   "model": "Insight EX",
-  "price": 18995,
+  "price": 17995,
   "miles": 91845,
   "url": "https://www.becksautogroup.com/details/used-2021-honda-insight/130540431",
   "first_price": 18995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5FNRL6H63RB012619": {
@@ -677,7 +694,7 @@
   "first_price": 26995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J6RT6H56NL035921": {
@@ -692,7 +709,7 @@
   "first_price": 16995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5NMS2DAJXNH444169": {
@@ -707,7 +724,7 @@
   "first_price": 16359,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KM8R3DHE3MU234522": {
@@ -722,7 +739,7 @@
   "first_price": 21495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KM8R5DHE0LU150408": {
@@ -731,12 +748,13 @@
   "year": "2020",
   "make": "Hyundai",
   "model": "Palisade Limited",
-  "price": 18995,
+  "price": 18495,
   "miles": 110132,
   "url": "https://www.becksautogroup.com/details/used-2020-hyundai-palisade/130797661",
   "first_price": 18995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5NPEH4J24LH017414": {
@@ -745,12 +763,13 @@
   "year": "2020",
   "make": "Hyundai",
   "model": "Sonata Limited",
-  "price": 15995,
+  "price": 15495,
   "miles": 108692,
   "url": "https://www.becksautogroup.com/details/used-2020-hyundai-sonata/131316087",
   "first_price": 15995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KMHLM4AJ4NU021851": {
@@ -765,7 +784,7 @@
   "first_price": 14490,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JN8AZ2NE5K9227276": {
@@ -774,12 +793,13 @@
   "year": "2019",
   "make": "Infiniti",
   "model": "QX80 Luxe",
-  "price": 20495,
+  "price": 19995,
   "miles": 114521,
   "url": "https://www.becksautogroup.com/details/used-2019-infiniti-qx80/131543891",
   "first_price": 20495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "SAJBG4BV2GCY04573": {
@@ -794,7 +814,7 @@
   "first_price": 10490,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4HJXEG3JW113602": {
@@ -809,7 +829,7 @@
   "first_price": 19995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4HJXDN5JW261962": {
@@ -817,14 +837,14 @@
   "lid": "129294022",
   "year": "2018",
   "make": "Jeep",
-  "model": "Wrangler Unlimited",
+  "model": "Wrangler",
   "price": 16995,
   "miles": 107677,
-  "url": "https://www.becksautogroup.com/details/used-2018-jeep-wrangler-unlimited/129294022",
+  "url": "https://www.becksautogroup.com/details/used-2018-jeep-wrangler/129294022",
   "first_price": 17495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4HJXDNXLW238034": {
@@ -832,14 +852,14 @@
   "lid": "127553710",
   "year": "2020",
   "make": "Jeep",
-  "model": "Wrangler Unlimited",
+  "model": "Wrangler",
   "price": 23995,
   "miles": 60329,
-  "url": "https://www.becksautogroup.com/details/used-2020-jeep-wrangler-unlimited/127553710",
+  "url": "https://www.becksautogroup.com/details/used-2020-jeep-wrangler/127553710",
   "first_price": 24995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4BJWDG7GL144377": {
@@ -854,7 +874,7 @@
   "first_price": 13995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C6HJTAG1ML527618": {
@@ -863,12 +883,13 @@
   "year": "2021",
   "make": "Jeep",
   "model": "Gladiator Willys",
-  "price": 23995,
+  "price": 22995,
   "miles": 94381,
   "url": "https://www.becksautogroup.com/details/used-2021-jeep-gladiator/130051015",
   "first_price": 23995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4HJXDG3PW576432": {
@@ -883,7 +904,7 @@
   "first_price": 21995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4BJWFG4GL149100": {
@@ -898,7 +919,7 @@
   "first_price": 22995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KNDMB5C14H6271357": {
@@ -907,12 +928,13 @@
   "year": "2017",
   "make": "Kia",
   "model": "Sedona LX",
-  "price": 8495,
+  "price": 7995,
   "miles": 136709,
   "url": "https://www.becksautogroup.com/details/used-2017-kia-sedona/132148747",
   "first_price": 8495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KNDJ23AU2N7157142": {
@@ -927,7 +949,7 @@
   "first_price": 11995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KNDNB4H37P6289956": {
@@ -936,12 +958,13 @@
   "year": "2023",
   "make": "Kia",
   "model": "Carnival LX",
-  "price": 24995,
+  "price": 23995,
   "miles": 69154,
   "url": "https://www.becksautogroup.com/details/used-2023-kia-carnival/130540420",
   "first_price": 24995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5XYRKDJF9SG392923": {
@@ -955,7 +978,7 @@
   "url": "https://www.becksautogroup.com/details/used-2025-kia-sorento/132626560",
   "first_price": 29995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "SALGS2RE6KA519238": {
@@ -970,7 +993,7 @@
   "first_price": 25745,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTJBARBZ1F2019754": {
@@ -984,7 +1007,7 @@
   "url": "https://www.becksautogroup.com/details/used-2015-lexus-nx-200t/132699251",
   "first_price": 21995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTHCZ1BL7GA003612": {
@@ -999,7 +1022,7 @@
   "first_price": 22990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTHCF5C29A2033251": {
@@ -1008,12 +1031,13 @@
   "year": "2010",
   "make": "Lexus",
   "model": "IS 250",
-  "price": 8995,
+  "price": 8795,
   "miles": 143831,
   "url": "https://www.becksautogroup.com/details/used-2010-lexus-is-250/132481714",
   "first_price": 8995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTJAM7BX9M5268711": {
@@ -1027,7 +1051,7 @@
   "url": "https://www.becksautogroup.com/details/used-2021-lexus-gx-460/132510612",
   "first_price": 33995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTHKD5BHXG2271206": {
@@ -1036,12 +1060,12 @@
   "year": "2016",
   "make": "Lexus",
   "model": "CT 200h",
-  "price": 14990,
+  "price": 14995,
   "miles": 115065,
   "url": "https://www.becksautogroup.com/details/used-2016-lexus-ct-200h/128741881",
   "first_price": 14990,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTJAM7BX9L5265192": {
@@ -1056,7 +1080,7 @@
   "first_price": 34990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "58ABK1GG0HU068898": {
@@ -1070,7 +1094,7 @@
   "url": "https://www.becksautogroup.com/details/used-2017-lexus-es-350/132699246",
   "first_price": 20995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2T2SZMDA5NC355988": {
@@ -1085,7 +1109,7 @@
   "first_price": 38495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3MZBPADL5KM107590": {
@@ -1093,13 +1117,14 @@
   "lid": "130051029",
   "year": "2019",
   "make": "Mazda",
-  "model": "Mazda3 Sedan Preferred",
-  "price": 16995,
+  "model": "MAZDA3",
+  "price": 16795,
   "miles": 58527,
-  "url": "https://www.becksautogroup.com/details/used-2019-mazda-mazda3-sedan/130051029",
+  "url": "https://www.becksautogroup.com/details/used-2019-mazda-mazda3/130051029",
   "first_price": 16995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JM1FC351XJ0102427": {
@@ -1114,7 +1139,7 @@
   "first_price": 12995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JM3KFBCM9N1549819": {
@@ -1129,7 +1154,7 @@
   "first_price": 16995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JM3KFBCM6N1603108": {
@@ -1144,7 +1169,7 @@
   "first_price": 17795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WDDZF4KB5HA205871": {
@@ -1153,12 +1178,13 @@
   "year": "2017",
   "make": "Mercedes-Benz",
   "model": "E-Class E 300 4MATIC",
-  "price": 18495,
+  "price": 17995,
   "miles": 67625,
   "url": "https://www.becksautogroup.com/details/used-2017-mercedes-benz-e-class/131543874",
   "first_price": 18495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WDDUG6EB9KA477832": {
@@ -1167,12 +1193,13 @@
   "year": "2019",
   "make": "Mercedes-Benz",
   "model": "S-Class S 450 4MATIC",
-  "price": 29495,
+  "price": 27995,
   "miles": 70654,
   "url": "https://www.becksautogroup.com/details/used-2019-mercedes-benz-s-class/130623223",
   "first_price": 29495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGDA5HBXJB189274": {
@@ -1187,7 +1214,7 @@
   "first_price": 17490,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGFB4KB8LA065408": {
@@ -1196,12 +1223,12 @@
   "year": "2020",
   "make": "Mercedes-Benz",
   "model": "GLE GLE 350 4MATIC",
-  "price": 23990,
+  "price": 23995,
   "miles": 90628,
   "url": "https://www.becksautogroup.com/details/used-2020-mercedes-benz-gle/129184157",
   "first_price": 23990,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "W1K1K6HB0LF144470": {
@@ -1210,12 +1237,13 @@
   "year": "2020",
   "make": "Mercedes-Benz",
   "model": "E-Class E 450",
-  "price": 35995,
+  "price": 35990,
   "miles": 52128,
   "url": "https://www.becksautogroup.com/details/used-2020-mercedes-benz-e-class/130623222",
   "first_price": 35995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGFB4KB2NA829949": {
@@ -1224,12 +1252,13 @@
   "year": "2022",
   "make": "Mercedes-Benz",
   "model": "GLE GLE 350 4MATIC",
-  "price": 33995,
+  "price": 33795,
   "miles": 61823,
   "url": "https://www.becksautogroup.com/details/used-2022-mercedes-benz-gle/130797662",
   "first_price": 33995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "W1KAF4HB2SR257181": {
@@ -1244,7 +1273,7 @@
   "first_price": 34495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGFB4KB4LA283491": {
@@ -1259,7 +1288,7 @@
   "first_price": 21995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "W1NWH5AB3SX045047": {
@@ -1274,7 +1303,7 @@
   "first_price": 199495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGDA5HB1JB012001": {
@@ -1283,12 +1312,12 @@
   "year": "2018",
   "make": "Mercedes-Benz",
   "model": "GLE GLE 350 4MATIC",
-  "price": 13490,
+  "price": 13495,
   "miles": 154037,
   "url": "https://www.becksautogroup.com/details/used-2018-mercedes-benz-gle/129608682",
   "first_price": 13490,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "W1Y40CHY3MT061369": {
@@ -1303,7 +1332,7 @@
   "first_price": 24990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "W1Y40CHY8MT061495": {
@@ -1314,11 +1343,11 @@
   "model": "Sprinter 2500",
   "price": 23995,
   "miles": 119255,
-  "url": "https://www.becksautogroup.com/details/used-2021-mercedes-benz-sprinter/128233948",
+  "url": "https://www.becksautogroup.com/details/used-2021-mercedes-benz-sprinter-2500/128233948",
   "first_price": 24990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5N1DR3DJ6RC292031": {
@@ -1333,7 +1362,7 @@
   "first_price": 34995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WP1AB2A56JLB37625": {
@@ -1342,12 +1371,13 @@
   "year": "2018",
   "make": "Porsche",
   "model": "Macan S",
-  "price": 27995,
+  "price": 26995,
   "miles": 34467,
   "url": "https://www.becksautogroup.com/details/used-2018-porsche-macan/130540485",
   "first_price": 27995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C6SRFHP9TN172500": {
@@ -1362,7 +1392,7 @@
   "first_price": 61995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3C6LRVDGXPE505074": {
@@ -1377,7 +1407,7 @@
   "first_price": 23795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4S4BTADC0P3214890": {
@@ -1391,7 +1421,7 @@
   "url": "https://www.becksautogroup.com/details/used-2023-subaru-outback/132481711",
   "first_price": 24995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4S4BSAAC3J3352602": {
@@ -1407,7 +1437,7 @@
   "drops": 1,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "4S3GKAB64N3606696": {
   "vin": "4S3GKAB64N3606696",
@@ -1421,7 +1451,7 @@
   "first_price": 15795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JF1VBAL60N9033594": {
@@ -1436,7 +1466,7 @@
   "first_price": 26795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4S3GKAB60M3602899": {
@@ -1451,7 +1481,7 @@
   "first_price": 14490,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5YJ3E1EAXLF797644": {
@@ -1466,7 +1496,7 @@
   "first_price": 18795,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEAU5JR8N5256153": {
@@ -1475,12 +1505,13 @@
   "year": "2022",
   "make": "Toyota",
   "model": "4Runner TRD Sport",
-  "price": 38995,
+  "price": 38795,
   "miles": 43362,
   "url": "https://www.becksautogroup.com/details/used-2022-toyota-4runner/130259249",
   "first_price": 38995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDBCMFE8PJ005414": {
@@ -1489,12 +1520,13 @@
   "year": "2023",
   "make": "Toyota",
   "model": "Corolla Hybrid LE",
-  "price": 17953,
+  "price": 17795,
   "miles": 104204,
   "url": "https://www.becksautogroup.com/details/used-2023-toyota-corolla-hybrid/130540484",
   "first_price": 17953,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTMJFREV8HJ714959": {
@@ -1509,7 +1541,7 @@
   "first_price": 20995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDJRKEC5RS191983": {
@@ -1524,7 +1556,7 @@
   "first_price": 40995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TFUY5F16JX684441": {
@@ -1539,7 +1571,7 @@
   "first_price": 24495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEBU5JRXG5297147": {
@@ -1554,7 +1586,7 @@
   "first_price": 19745,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEAAAAH0MJ052865": {
@@ -1569,7 +1601,7 @@
   "first_price": 22995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4T1BF1FK4GU151928": {
@@ -1583,7 +1615,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-toyota-camry/125710122",
   "first_price": 12795,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDEBRBE5LJ029313": {
@@ -1592,12 +1624,13 @@
   "year": "2020",
   "make": "Toyota",
   "model": "Corolla Hybrid LE",
-  "price": 16995,
+  "price": 16495,
   "miles": 99264,
   "url": "https://www.becksautogroup.com/details/used-2020-toyota-corolla-hybrid/132148730",
   "first_price": 16995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEBU5JR4L5740564": {
@@ -1606,12 +1639,13 @@
   "year": "2020",
   "make": "Toyota",
   "model": "4Runner TRD Off-Road Premium",
-  "price": 37995,
+  "price": 36995,
   "miles": 68728,
   "url": "https://www.becksautogroup.com/details/used-2020-toyota-4runner/130259248",
   "first_price": 37995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5YFBURHE1JP802887": {
@@ -1626,7 +1660,7 @@
   "first_price": 11995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDYSKFC6RS121457": {
@@ -1635,12 +1669,13 @@
   "year": "2024",
   "make": "Toyota",
   "model": "Sienna XLE 7-Passenger",
-  "price": 39495,
+  "price": 37995,
   "miles": 80861,
   "url": "https://www.becksautogroup.com/details/used-2024-toyota-sienna/129968171",
   "first_price": 39495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5YFS4MCE0MP060657": {
@@ -1649,12 +1684,13 @@
   "year": "2021",
   "make": "Toyota",
   "model": "Corolla SE",
-  "price": 15995,
+  "price": 15495,
   "miles": 109739,
   "url": "https://www.becksautogroup.com/details/used-2021-toyota-corolla/129438589",
   "first_price": 15995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3TMCZ5AN3JM127494": {
@@ -1669,7 +1705,7 @@
   "first_price": 21995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTND4MBE0P3207465": {
@@ -1683,7 +1719,7 @@
   "url": "https://www.becksautogroup.com/details/used-2023-toyota-corolla-hatchback/132394339",
   "first_price": 18995,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDCSKFC4PS074551": {
@@ -1698,7 +1734,7 @@
   "first_price": 40990,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDGBRCH0LS507657": {
@@ -1713,7 +1749,7 @@
   "first_price": 25495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4T1BZ1HK0JU501065": {
@@ -1728,7 +1764,7 @@
   "first_price": 15742,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDYSKFCXPS094700": {
@@ -1743,7 +1779,7 @@
   "first_price": 31995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEAAAAH2MJ017289": {
@@ -1758,7 +1794,7 @@
   "first_price": 20495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDDZRFH8KS989089": {
@@ -1767,12 +1803,13 @@
   "year": "2019",
   "make": "Toyota",
   "model": "Highlander Limited Platinum",
-  "price": 21495,
+  "price": 21490,
   "miles": 151644,
   "url": "https://www.becksautogroup.com/details/used-2019-toyota-highlander/131384804",
   "first_price": 21495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEHT05J542067095": {
@@ -1781,12 +1818,13 @@
   "year": "2004",
   "make": "Toyota",
   "model": "Land Cruiser",
-  "price": 16995,
+  "price": 15995,
   "miles": 220194,
   "url": "https://www.becksautogroup.com/details/used-2004-toyota-land-cruiser/130732660",
   "first_price": 16995,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TBDT481X4S445984": {
@@ -1802,7 +1840,7 @@
   "drops": 1,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "4T1BD1FK0CU041488": {
   "vin": "4T1BD1FK0CU041488",
@@ -1810,12 +1848,13 @@
   "year": "2012",
   "make": "Toyota",
   "model": "Camry Hybrid XLE",
-  "price": 10495,
+  "price": 10490,
   "miles": 157579,
   "url": "https://www.becksautogroup.com/details/used-2012-toyota-camry-hybrid/131384803",
   "first_price": 10495,
+  "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDBY64A78S009620": {
@@ -1831,7 +1870,7 @@
   "drops": 1,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "5TFRX5GN1LX178187": {
   "vin": "5TFRX5GN1LX178187",
@@ -1845,7 +1884,7 @@
   "first_price": 13495,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3TMCZ5AN8JM128317": {
@@ -1860,7 +1899,7 @@
   "first_price": 16995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3VW4A7AT6CM633830": {
@@ -1875,7 +1914,7 @@
   "first_price": 10495,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "YV1612TM5F2362513": {
   "vin": "YV1612TM5F2362513",
@@ -1889,7 +1928,7 @@
   "first_price": 9490,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "7JRA22TM0LG038270": {
@@ -1904,7 +1943,7 @@
   "first_price": 18995,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDKN3DU9F1899520": {
@@ -1918,7 +1957,7 @@
   "url": "https://www.becksautogroup.com/details/used-2015-toyota-prius/133127786",
   "first_price": 12995,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "19UDE2F86LA006445": {
@@ -1932,7 +1971,7 @@
   "url": "https://www.becksautogroup.com/details/used-2020-acura-ilx/132949755",
   "first_price": 18995,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JHMCR6F52HC002768": {
@@ -1941,12 +1980,13 @@
   "year": "2017",
   "make": "Honda",
   "model": "Accord Hybrid EX-L",
-  "price": 15995,
+  "price": 15495,
   "miles": 108931,
   "url": "https://www.becksautogroup.com/details/used-2017-honda-accord-hybrid/133149525",
   "first_price": 15995,
+  "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5XYRKDLF7PG163516": {
@@ -1960,7 +2000,7 @@
   "url": "https://www.becksautogroup.com/details/used-2023-kia-sorento/133150882",
   "first_price": 31995,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1ZVHT82H575196104": {
@@ -1974,7 +2014,7 @@
   "url": "https://www.becksautogroup.com/details/used-2007-ford-mustang/133206323",
   "first_price": 18995,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDKN3DU5B1410587": {
@@ -1989,7 +2029,7 @@
   "first_price": 10995,
   "first_seen": "2026-11-04",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "1GCWGAFF9H1115872": {
   "vin": "1GCWGAFF9H1115872",
@@ -2002,7 +2042,7 @@
   "url": "https://www.becksautogroup.com/details/used-2017-chevrolet-express/133287964",
   "first_price": 15995,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDDZRFH6KS947567": {
@@ -2016,7 +2056,7 @@
   "url": "https://www.becksautogroup.com/details/used-2019-toyota-highlander/133287965",
   "first_price": 22864,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTMEB3FV8PD134973": {
@@ -2030,7 +2070,7 @@
   "url": "https://www.becksautogroup.com/details/used-2023-toyota-rav4-prime/133206324",
   "first_price": 29995,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2T1BURHE3HC936911": {
@@ -2044,7 +2084,7 @@
   "url": "https://www.becksautogroup.com/details/used-2017-toyota-corolla/133390879",
   "first_price": 12995,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4S3BNAN63K3020435": {
@@ -2058,7 +2098,7 @@
   "url": "https://www.becksautogroup.com/details/used-2019-subaru-legacy/133390884",
   "first_price": 14995,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JN1AZ4FH4GM910688": {
@@ -2072,7 +2112,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-nissan-370z/133488477",
   "first_price": 23995,
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4T1BK46K99U577453": {
@@ -2086,7 +2126,7 @@
   "url": "https://www.becksautogroup.com/details/used-2009-toyota-camry/133645314",
   "first_price": 9495,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J6RE4H73BL087020": {
@@ -2100,7 +2140,7 @@
   "url": "https://www.becksautogroup.com/details/used-2011-honda-cr-v/133645315",
   "first_price": 11995,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1C4BJWDG9FL666197": {
@@ -2115,7 +2155,7 @@
   "first_price": 17995,
   "drops": 1,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTJBM7FX5G5145393": {
@@ -2129,7 +2169,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-lexus-gx-460/133653585",
   "first_price": 22995,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WDDUG8FB5GA221561": {
@@ -2143,7 +2183,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-mercedes-benz-s-class/133645317",
   "first_price": 23995,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WA1LXBF77ND022774": {
@@ -2157,7 +2197,7 @@
   "url": "https://www.becksautogroup.com/details/used-2022-audi-q7/133645318",
   "first_price": 32995,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WAUF2AFC1FN022576": {
@@ -2171,7 +2211,7 @@
   "url": "https://www.becksautogroup.com/details/used-2015-audi-s6/133702339",
   "first_price": 19995,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBA5B3C54GG256133": {
@@ -2185,7 +2225,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-bmw-5-series/133702338",
   "first_price": 14995,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "55SWF4KB5JU245778": {
@@ -2199,7 +2239,7 @@
   "url": "https://www.becksautogroup.com/details/used-2018-mercedes-benz-c-class/133702337",
   "first_price": 12995,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4RALS2027RG011289": {
@@ -2212,22 +2252,8 @@
   "miles": null,
   "url": "https://www.becksautogroup.com/details/used-2024-interstate-enclosed-cargo-trailer/133736288",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
- },
- "2T3BF4DV5CW232548": {
-  "vin": "2T3BF4DV5CW232548",
-  "lid": "133880063",
-  "year": "2012",
-  "make": "Toyota",
-  "model": "RAV4",
-  "price": 11995,
-  "miles": 102867,
-  "url": "https://www.becksautogroup.com/details/used-2012-toyota-rav4/133880063",
-  "first_price": 11995,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-03",
-  "misses": 1
  },
  "WDCYC3HFXDX213677": {
   "vin": "WDCYC3HFXDX213677",
@@ -2240,7 +2266,7 @@
   "url": "https://www.becksautogroup.com/details/used-2013-mercedes-benz-g-class/133939874",
   "first_price": 42995,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "19XFB4F20DE000937": {
@@ -2249,12 +2275,13 @@
   "year": "2013",
   "make": "Honda",
   "model": "Civic Hybrid",
-  "price": 9995,
+  "price": 9990,
   "miles": 111926,
   "url": "https://www.becksautogroup.com/details/used-2013-honda-civic/133939872",
   "first_price": 9995,
+  "drops": 1,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5J6RM4H51GL120363": {
@@ -2268,7 +2295,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-honda-cr-v/133880064",
   "first_price": 16995,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBAJE7C34HG889454": {
@@ -2283,7 +2310,7 @@
   "first_price": 24995,
   "drops": 1,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "WBA4J1C58KBM13705": {
@@ -2299,7 +2326,7 @@
   "drops": 1,
   "first_seen": "2026-11-24",
   "last_seen": "2026-12-04",
-  "misses": 0
+  "misses": 1
  },
  "1HGCT2B86DA008530": {
   "vin": "1HGCT2B86DA008530",
@@ -2312,7 +2339,7 @@
   "url": "https://www.becksautogroup.com/details/used-2013-honda-accord/134008766",
   "first_price": 10995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2HGFB2F58DH547698": {
@@ -2326,7 +2353,7 @@
   "url": "https://www.becksautogroup.com/details/used-2013-honda-civic/134008767",
   "first_price": 9995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1HGCR2F50EA147553": {
@@ -2340,7 +2367,7 @@
   "url": "https://www.becksautogroup.com/details/used-2014-honda-accord/134008764",
   "first_price": 8995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2T2HZMDA9LC230094": {
@@ -2354,7 +2381,7 @@
   "url": "https://www.becksautogroup.com/details/used-2020-lexus-rx-350/134008768",
   "first_price": 32995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2T3RWRFV4MW121001": {
@@ -2368,7 +2395,7 @@
   "url": "https://www.becksautogroup.com/details/used-2021-toyota-rav4-hybrid/134008763",
   "first_price": 23995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3KPF24AD8ME273181": {
@@ -2382,7 +2409,7 @@
   "url": "https://www.becksautogroup.com/details/used-2021-kia-forte/134008761",
   "first_price": 15995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "3MW5R7J02N8C44732": {
@@ -2396,7 +2423,7 @@
   "url": "https://www.becksautogroup.com/details/used-2022-bmw-3-series/134008765",
   "first_price": 26995,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDKB20UX83382453": {
@@ -2410,7 +2437,7 @@
   "url": "https://www.becksautogroup.com/details/used-2008-toyota-prius/134132458",
   "first_price": 5995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2HGFA16369H334395": {
@@ -2424,7 +2451,7 @@
   "url": "https://www.becksautogroup.com/details/used-2009-honda-civic/134132456",
   "first_price": 10994,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTDKDTB37C1527067": {
@@ -2438,7 +2465,7 @@
   "url": "https://www.becksautogroup.com/details/used-2012-toyota-prius-c/134132451",
   "first_price": 8995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1HGCR2F86DA224919": {
@@ -2452,7 +2479,7 @@
   "url": "https://www.becksautogroup.com/details/used-2013-honda-accord/134132446",
   "first_price": 10995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1N4BL3AP1EC902293": {
@@ -2466,7 +2493,7 @@
   "url": "https://www.becksautogroup.com/details/used-2014-nissan-altima/134132445",
   "first_price": 9995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KMHDH4AE8EU029138": {
@@ -2480,7 +2507,7 @@
   "url": "https://www.becksautogroup.com/details/used-2014-hyundai-elantra/134132448",
   "first_price": 8995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JHMGK5H51GX017394": {
@@ -2494,7 +2521,7 @@
   "url": "https://www.becksautogroup.com/details/used-2016-honda-fit/134132447",
   "first_price": 11995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5NPD84LF6HH197806": {
@@ -2508,7 +2535,7 @@
   "url": "https://www.becksautogroup.com/details/used-2017-hyundai-elantra/134132452",
   "first_price": 12995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "4JGDA5HB9JB035316": {
@@ -2522,7 +2549,7 @@
   "url": "https://www.becksautogroup.com/details/used-2018-mercedes-benz-gle/134132444",
   "first_price": 17995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5UXCR6C54KLL04168": {
@@ -2536,7 +2563,7 @@
   "url": "https://www.becksautogroup.com/details/used-2019-bmw-x5/134132449",
   "first_price": 24995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "2HKRW2H56KH637966": {
@@ -2550,7 +2577,7 @@
   "url": "https://www.becksautogroup.com/details/used-2019-honda-cr-v/134132457",
   "first_price": 17995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "KL8CB6SA2LC413484": {
@@ -2564,7 +2591,7 @@
   "url": "https://www.becksautogroup.com/details/used-2020-chevrolet-spark/134132455",
   "first_price": 11995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "1N6BF0LY6MN811056": {
@@ -2578,7 +2605,7 @@
   "url": "https://www.becksautogroup.com/details/used-2021-nissan-nv/134132453",
   "first_price": 17995,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JM1BL1V84C1637735": {
@@ -2592,7 +2619,7 @@
   "url": "https://www.becksautogroup.com/details/used-2012-mazda-mazda3/134470096",
   "first_price": 6995,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "JTEBU5JR0H5453018": {
@@ -2606,7 +2633,7 @@
   "url": "https://www.becksautogroup.com/details/used-2017-toyota-4runner/134470097",
   "first_price": 28995,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
   "misses": 0
  },
  "5TDAAAB55TS117686": {
@@ -2620,7 +2647,105 @@
   "url": "https://www.becksautogroup.com/details/used-2026-toyota-grand-highlander/134470098",
   "first_price": 47500,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1HGFA16507L050312": {
+  "vin": "1HGFA16507L050312",
+  "lid": "134588087",
+  "year": "2007",
+  "make": "Honda",
+  "model": "Civic",
+  "price": 8995,
+  "miles": 70443,
+  "url": "https://www.becksautogroup.com/details/used-2007-honda-civic/134588087",
+  "first_price": 8995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "JTJBC1BA6D2067012": {
+  "vin": "JTJBC1BA6D2067012",
+  "lid": "134526347",
+  "year": "2013",
+  "make": "Lexus",
+  "model": "RX 450h",
+  "price": 11990,
+  "miles": 180532,
+  "url": "https://www.becksautogroup.com/details/used-2013-lexus-rx-450h/134526347",
+  "first_price": 11990,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1FATP8UH1G5295748": {
+  "vin": "1FATP8UH1G5295748",
+  "lid": "134526349",
+  "year": "2016",
+  "make": "Ford",
+  "model": "Mustang EcoBoost Premium",
+  "price": 12995,
+  "miles": 109132,
+  "url": "https://www.becksautogroup.com/details/used-2016-ford-mustang/134526349",
+  "first_price": 12995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "JHMGK5H75GX044082": {
+  "vin": "JHMGK5H75GX044082",
+  "lid": "134588101",
+  "year": "2016",
+  "make": "Honda",
+  "model": "Fit EX",
+  "price": 11995,
+  "miles": 96454,
+  "url": "https://www.becksautogroup.com/details/used-2016-honda-fit/134588101",
+  "first_price": 11995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "NM0LS7E72G1263940": {
+  "vin": "NM0LS7E72G1263940",
+  "lid": "134526354",
+  "year": "2016",
+  "make": "Ford",
+  "model": "Transit Connect XL",
+  "price": 13995,
+  "miles": 66517,
+  "url": "https://www.becksautogroup.com/details/used-2016-ford-transit-connect/134526354",
+  "first_price": 13995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1FTBR3X83MKA59856": {
+  "vin": "1FTBR3X83MKA59856",
+  "lid": "134526348",
+  "year": "2021",
+  "make": "Ford",
+  "model": "Transit 250",
+  "price": 23995,
+  "miles": 103107,
+  "url": "https://www.becksautogroup.com/details/used-2021-ford-transit/134526348",
+  "first_price": 23995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1FTBR1X83RKA21989": {
+  "vin": "1FTBR1X83RKA21989",
+  "lid": "134588099",
+  "year": "2024",
+  "make": "Ford",
+  "model": "Transit 250",
+  "price": 33995,
+  "miles": 44026,
+  "url": "https://www.becksautogroup.com/details/used-2024-ford-transit/134588099",
+  "first_price": 33995,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
   "misses": 0
  }
 }

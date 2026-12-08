@@ -4,10 +4,11 @@
   "year": "2024",
   "make": "Acura",
   "model": "Integra Type S Manual",
-  "price": 48900,
+  "price": 47900,
   "miles": 22178,
   "url": "https://cincyautomall.com/vdp/24341679/Used-2024-Acura-Integra-Type-S-Manual-for-sale-in-Fairfield-OH-45014",
   "first_price": 48900,
+  "drops": 1,
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -285,19 +286,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "1G6DR5RW4R0132352": {
-  "vin": "1G6DR5RW4R0132352",
-  "year": "2024",
-  "make": "Cadillac",
-  "model": "CT5-V 4dr Sdn",
-  "price": 46900,
-  "miles": 40692,
-  "url": "https://cincyautomall.com/vdp/24337327/Used-2024-Cadillac-CT5V-4dr-Sdn-for-sale-in-Fairfield-OH-45014",
-  "first_price": 46900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1G6DG5E56D0163436": {
   "vin": "1G6DG5E56D0163436",
   "year": "2013",
@@ -570,19 +558,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "1G1YW2DW4C5100324": {
-  "vin": "1G1YW2DW4C5100324",
-  "year": "2012",
-  "make": "Chevrolet",
-  "model": "Corvette 2dr Cpe Z16 Grand Sport w/3LT",
-  "price": 42900,
-  "miles": 17054,
-  "url": "https://cincyautomall.com/vdp/24084365/Used-2012-Chevrolet-Corvette-2dr-Cpe-Z16-Grand-Sport-w3LT-for-sale-in-Fairfield-OH-45014",
-  "first_price": 42900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1G1YB2D49S5108847": {
   "vin": "1G1YB2D49S5108847",
   "year": "2025",
@@ -661,19 +636,6 @@
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "2GNALCEK4H1614175": {
-  "vin": "2GNALCEK4H1614175",
-  "year": "2017",
-  "make": "Chevrolet",
-  "model": "Equinox FWD 4dr LT w/1LT",
-  "price": 7900,
-  "miles": 124526,
-  "url": "https://cincyautomall.com/vdp/24055589/Used-2017-Chevrolet-Equinox-FWD-4dr-LT-w1LT-for-sale-in-Fairfield-OH-45014",
-  "first_price": 7900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "2GNAXHEV9J6216299": {
   "vin": "2GNAXHEV9J6216299",
@@ -1362,7 +1324,7 @@
   "first_price": 13900,
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "1G1ZD5ST8KF140869": {
   "vin": "1G1ZD5ST8KF140869",
@@ -1434,10 +1396,11 @@
   "year": "2021",
   "make": "Chevrolet",
   "model": "Silverado 1500 4WD Reg Cab 140\" Work Truck",
-  "price": 23900,
+  "price": 22900,
   "miles": 14707,
   "url": "https://cincyautomall.com/vdp/24313563/Used-2021-Chevrolet-Silverado-1500-4WD-Reg-Cab-140-Work-Truck-for-sale-in-Fairfield-OH-45014",
   "first_price": 23900,
+  "drops": 1,
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -2960,8 +2923,8 @@
   "url": "https://cincyautomall.com/vdp/24328317/Used-2022-Hyundai-Tucson-SEL-AWD-for-sale-in-Fairfield-OH-45014",
   "first_price": 15900,
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
+  "last_seen": "2026-12-08",
+  "misses": 0
  },
  "5NMJBCAE7NH031358": {
   "vin": "5NMJBCAE7NH031358",
@@ -3470,19 +3433,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "KNDMB5C12M6661061": {
-  "vin": "KNDMB5C12M6661061",
-  "year": "2021",
-  "make": "Kia",
-  "model": "Sedona LX FWD",
-  "price": 11900,
-  "miles": 118412,
-  "url": "https://cincyautomall.com/vdp/24444217/Used-2021-Kia-Sedona-LX-FWD-for-sale-in-Fairfield-OH-45014",
-  "first_price": 11900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "5XYKWDA70FG579570": {
   "vin": "5XYKWDA70FG579570",
   "year": "2015",
@@ -3528,7 +3478,7 @@
   "make": "Kia",
   "model": "Soul 5dr Wgn Auto +",
   "price": 5800,
-  "miles": 152044,
+  "miles": 152068,
   "url": "https://cincyautomall.com/vdp/23987684/Used-2012-Kia-Soul-5dr-Wgn-Auto--for-sale-in-Fairfield-OH-45014",
   "first_price": 5800,
   "first_seen": "2026-10-28",
@@ -3625,19 +3575,6 @@
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "5XYK4CAF0PG041296": {
-  "vin": "5XYK4CAF0PG041296",
-  "year": "2023",
-  "make": "Kia",
-  "model": "Sportage SX AWD",
-  "price": 24900,
-  "miles": 34731,
-  "url": "https://cincyautomall.com/vdp/24425734/Used-2023-Kia-Sportage-SX-AWD-for-sale-in-Fairfield-OH-45014",
-  "first_price": 24900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "5XYP6DHC7LG044904": {
   "vin": "5XYP6DHC7LG044904",
@@ -4275,7 +4212,7 @@
   "first_price": 3900,
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "1N4AL3AP0EC125004": {
   "vin": "1N4AL3AP0EC125004",
@@ -4289,19 +4226,6 @@
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1N4BL4EV6KC213697": {
-  "vin": "1N4BL4EV6KC213697",
-  "year": "2019",
-  "make": "Nissan",
-  "model": "Altima 2.5 SL Sedan",
-  "price": 13900,
-  "miles": 71125,
-  "url": "https://cincyautomall.com/vdp/19966857/Used-2019-Nissan-Altima-25-SL-Sedan-for-sale-in-Fairfield-OH-45014",
-  "first_price": 13900,
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "1N4BL4DVXNN412262": {
   "vin": "1N4BL4DVXNN412262",
@@ -5100,10 +5024,11 @@
   "year": "2025",
   "make": "Toyota",
   "model": "Camry LE (Natl)",
-  "price": 24900,
+  "price": 23900,
   "miles": 75430,
   "url": "https://cincyautomall.com/vdp/24444223/Used-2025-Toyota-Camry-LE-Natl-for-sale-in-Fairfield-OH-45014",
   "first_price": 24900,
+  "drops": 1,
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -5613,7 +5538,7 @@
   "first_price": 10900,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "3GNAXKEG7PL145851": {
   "vin": "3GNAXKEG7PL145851",
@@ -5711,10 +5636,11 @@
   "year": "2021",
   "make": "Chevrolet",
   "model": "Tahoe 4WD 4dr Z71",
-  "price": 31900,
+  "price": 29900,
   "miles": 101372,
   "url": "https://cincyautomall.com/vdp/24453029/Used-2021-Chevrolet-Tahoe-4WD-4dr-Z71-for-sale-in-Fairfield-OH-45014",
   "first_price": 31900,
+  "drops": 1,
   "first_seen": "2026-10-31",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -5724,10 +5650,11 @@
   "year": "2011",
   "make": "Cadillac",
   "model": "DTS Professional 4dr Sdn Funeral Coach",
-  "price": 15900,
+  "price": 13900,
   "miles": 35555,
   "url": "https://cincyautomall.com/vdp/24453028/Used-2011-Cadillac-DTS-Professional-4dr-Sdn-Funeral-Coach-for-sale-in-Fairfield-OH-45014",
   "first_price": 15900,
+  "drops": 1,
   "first_seen": "2026-10-31",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -5848,19 +5775,6 @@
   "first_seen": "2026-11-07",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "5N1AT3AB4NC672691": {
-  "vin": "5N1AT3AB4NC672691",
-  "year": "2022",
-  "make": "Nissan",
-  "model": "Rogue AWD S",
-  "price": 15900,
-  "miles": 58184,
-  "url": "https://cincyautomall.com/vdp/24479137/Used-2022-Nissan-Rogue-AWD-S-for-sale-in-Fairfield-OH-45014",
-  "first_price": 15900,
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "5UXCW2C57K0E74000": {
   "vin": "5UXCW2C57K0E74000",
@@ -6005,19 +5919,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "5GAKRDKD1DJ239919": {
-  "vin": "5GAKRDKD1DJ239919",
-  "year": "2013",
-  "make": "Buick",
-  "model": "Enclave FWD 4dr Premium",
-  "price": 7900,
-  "miles": 94821,
-  "url": "https://cincyautomall.com/vdp/24492451/Used-2013-Buick-Enclave-FWD-4dr-Premium-for-sale-in-Fairfield-OH-45014",
-  "first_price": 7900,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "KNDCR3L14P5035596": {
   "vin": "KNDCR3L14P5035596",
   "year": "2023",
@@ -6095,19 +5996,6 @@
   "first_seen": "2026-11-14",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "5GRGN22UX7H112911": {
-  "vin": "5GRGN22UX7H112911",
-  "year": "2007",
-  "make": "HUMMER",
-  "model": "H2 4WD 4dr SUT",
-  "price": 16900,
-  "miles": 187473,
-  "url": "https://cincyautomall.com/vdp/24500440/Used-2007-HUMMER-H2-4WD-4dr-SUT-for-sale-in-Fairfield-OH-45014",
-  "first_price": 16900,
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "1G6AX5SX4H0189161": {
   "vin": "1G6AX5SX4H0189161",
@@ -6250,7 +6138,7 @@
   "first_price": 23900,
   "first_seen": "2026-11-18",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "7FART6H81LE002975": {
   "vin": "7FART6H81LE002975",
@@ -6420,19 +6308,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "5TFHW5F1XHX619187": {
-  "vin": "5TFHW5F1XHX619187",
-  "year": "2017",
-  "make": "Toyota",
-  "model": "Tundra 4WD Limited CrewMax 5.5' Bed 5.7L FFV (Natl)",
-  "price": 21900,
-  "miles": 161386,
-  "url": "https://cincyautomall.com/vdp/24514570/Used-2017-Toyota-Tundra-4WD-Limited-CrewMax-55-Bed-57L-FFV-Natl-for-sale-in-Fairfield-OH-45014",
-  "first_price": 21900,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1GCGSBEC5R1131830": {
   "vin": "1GCGSBEC5R1131830",
   "year": "2024",
@@ -6601,19 +6476,6 @@
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "JTMCY7AJ9J4070774": {
-  "vin": "JTMCY7AJ9J4070774",
-  "year": "2018",
-  "make": "Toyota",
-  "model": "Land Cruiser 4WD (Natl)",
-  "price": 88900,
-  "miles": 33848,
-  "url": "https://cincyautomall.com/vdp/24352269/Used-2018-Toyota-Land-Cruiser-4WD-Natl-for-sale-in-Fairfield-OH-45014",
-  "first_price": 88900,
-  "first_seen": "2026-11-26",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "5FNRL6H96JB028022": {
   "vin": "5FNRL6H96JB028022",
@@ -6837,19 +6699,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "4T1K61AK4NU047542": {
-  "vin": "4T1K61AK4NU047542",
-  "year": "2022",
-  "make": "Toyota",
-  "model": "Camry XSE Auto (Natl)",
-  "price": 23870,
-  "miles": 60361,
-  "url": "https://cincyautomall.com/vdp/24540928/Used-2022-Toyota-Camry-XSE-Auto-Natl-for-sale-in-Fairfield-OH-45014",
-  "first_price": 23870,
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1FMSK8DH3LGC57212": {
   "vin": "1FMSK8DH3LGC57212",
   "year": "2020",
@@ -6967,19 +6816,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "KMHD35LH7GU336086": {
-  "vin": "KMHD35LH7GU336086",
-  "year": "2016",
-  "make": "Hyundai",
-  "model": "Elantra GT 5dr HB Auto",
-  "price": 6900,
-  "miles": 96685,
-  "url": "https://cincyautomall.com/vdp/24549620/Used-2016-Hyundai-Elantra-GT-5dr-HB-Auto-for-sale-in-Fairfield-OH-45014",
-  "first_price": 6900,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1FT8W3DT4SED65276": {
   "vin": "1FT8W3DT4SED65276",
   "year": "2025",
@@ -7043,7 +6879,7 @@
   "first_price": 4900,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "3GTU9FED6MG437217": {
   "vin": "3GTU9FED6MG437217",
@@ -7056,7 +6892,7 @@
   "first_price": 38500,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "5UXUJ3C57KLG52107": {
   "vin": "5UXUJ3C57KLG52107",
@@ -7253,19 +7089,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "3GCUKREC9GG319289": {
-  "vin": "3GCUKREC9GG319289",
-  "year": "2016",
-  "make": "Chevrolet",
-  "model": "Silverado 1500 4WD Crew Cab 143.5\" LT w/1LT",
-  "price": 9900,
-  "miles": 204274,
-  "url": "https://cincyautomall.com/vdp/24557497/Used-2016-Chevrolet-Silverado-1500-4WD-Crew-Cab-1435-LT-w1LT-for-sale-in-Fairfield-OH-45014",
-  "first_price": 9900,
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "2C3CDZBT4HH640298": {
   "vin": "2C3CDZBT4HH640298",
   "year": "2017",
@@ -7392,6 +7215,199 @@
   "miles": 132591,
   "url": "https://cincyautomall.com/vdp/24561377/Used-2022-Toyota-Camry-Hybrid-LE-CVT-Natl-for-sale-in-Fairfield-OH-45014",
   "first_price": 15900,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3GNKBBRA7MS520969": {
+  "vin": "3GNKBBRA7MS520969",
+  "year": "2021",
+  "make": "Chevrolet",
+  "model": "Blazer FWD 4dr LT w/1LT",
+  "price": null,
+  "miles": 90555,
+  "url": "https://cincyautomall.com/vdp/24567127/Used-2021-Chevrolet-Blazer-FWD-4dr-LT-w1LT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3KPF54AD5KE032795": {
+  "vin": "3KPF54AD5KE032795",
+  "year": "2019",
+  "make": "Kia",
+  "model": "Forte EX IVT",
+  "price": null,
+  "miles": 83816,
+  "url": "https://cincyautomall.com/vdp/24567124/Used-2019-Kia-Forte-EX-IVT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3N1CP5CV0PL506523": {
+  "vin": "3N1CP5CV0PL506523",
+  "year": "2023",
+  "make": "Nissan",
+  "model": "Kicks SV FWD",
+  "price": null,
+  "miles": 83881,
+  "url": "https://cincyautomall.com/vdp/24567123/Used-2023-Nissan-Kicks-SV-FWD-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "5YFB4MDE0SP249675": {
+  "vin": "5YFB4MDE0SP249675",
+  "year": "2025",
+  "make": "Toyota",
+  "model": "Corolla LE CVT (Natl)",
+  "price": null,
+  "miles": 18369,
+  "url": "https://cincyautomall.com/vdp/24567125/Used-2025-Toyota-Corolla-LE-CVT-Natl-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3FA6P0HD4ER225547": {
+  "vin": "3FA6P0HD4ER225547",
+  "year": "2014",
+  "make": "Ford",
+  "model": "Fusion 4dr Sdn SE FWD",
+  "price": null,
+  "miles": 143295,
+  "url": "https://cincyautomall.com/vdp/24567121/Used-2014-Ford-Fusion-4dr-Sdn-SE-FWD-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "2GNFLEEK1H6303324": {
+  "vin": "2GNFLEEK1H6303324",
+  "year": "2017",
+  "make": "Chevrolet",
+  "model": "Equinox AWD 4dr LS",
+  "price": null,
+  "miles": 87331,
+  "url": "https://cincyautomall.com/vdp/24567118/Used-2017-Chevrolet-Equinox-AWD-4dr-LS-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "5YJYGAEE4MF188232": {
+  "vin": "5YJYGAEE4MF188232",
+  "year": "2021",
+  "make": "Tesla",
+  "model": "Model Y Long Range AWD",
+  "price": null,
+  "miles": 106067,
+  "url": "https://cincyautomall.com/vdp/24567129/Used-2021-Tesla-Model-Y-Long-Range-AWD-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1FTFW3L87RKD28965": {
+  "vin": "1FTFW3L87RKD28965",
+  "year": "2024",
+  "make": "Ford",
+  "model": "F-150 XLT 4WD SuperCrew 5.5' Box",
+  "price": null,
+  "miles": 156997,
+  "url": "https://cincyautomall.com/vdp/24567116/Used-2024-Ford-F150-XLT-4WD-SuperCrew-55-Box-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1G1ZD5ST3JF264840": {
+  "vin": "1G1ZD5ST3JF264840",
+  "year": "2018",
+  "make": "Chevrolet",
+  "model": "Malibu 4dr Sdn LT w/1LT",
+  "price": null,
+  "miles": 81609,
+  "url": "https://cincyautomall.com/vdp/24567114/Used-2018-Chevrolet-Malibu-4dr-Sdn-LT-w1LT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1GCHTCEA1N1248840": {
+  "vin": "1GCHTCEA1N1248840",
+  "year": "2022",
+  "make": "Chevrolet",
+  "model": "Colorado 4WD Ext Cab 128\" LT",
+  "price": null,
+  "miles": 114147,
+  "url": "https://cincyautomall.com/vdp/24567119/Used-2022-Chevrolet-Colorado-4WD-Ext-Cab-128-LT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3LN6L2G95ER826881": {
+  "vin": "3LN6L2G95ER826881",
+  "year": "2014",
+  "make": "Lincoln",
+  "model": "MKZ 4dr Sdn FWD",
+  "price": null,
+  "miles": 106601,
+  "url": "https://cincyautomall.com/vdp/24567126/Used-2014-Lincoln-MKZ-4dr-Sdn-FWD-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "1FTLR4FE6APA58832": {
+  "vin": "1FTLR4FE6APA58832",
+  "year": "2010",
+  "make": "Ford",
+  "model": "Ranger 4WD 4dr SuperCab 126\" XLT",
+  "price": null,
+  "miles": 48992,
+  "url": "https://cincyautomall.com/vdp/24567115/Used-2010-Ford-Ranger-4WD-4dr-SuperCab-126-XLT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "KMHLM4AG5PU619602": {
+  "vin": "KMHLM4AG5PU619602",
+  "year": "2023",
+  "make": "Hyundai",
+  "model": "Elantra SEL IVT",
+  "price": null,
+  "miles": 52995,
+  "url": "https://cincyautomall.com/vdp/24567128/Used-2023-Hyundai-Elantra-SEL-IVT-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "2HGFE1E57RH476570": {
+  "vin": "2HGFE1E57RH476570",
+  "year": "2024",
+  "make": "Honda",
+  "model": "Civic Si Manual",
+  "price": null,
+  "miles": 23880,
+  "url": "https://cincyautomall.com/vdp/24567117/Used-2024-Honda-Civic-Si-Manual-for-sale-in-Fairfield-OH-45014",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "4USDU53587LV34618": {
+  "vin": "4USDU53587LV34618",
+  "year": "2007",
+  "make": "BMW",
+  "model": "Z4 2dr Coupe 3.0si",
+  "price": 16540,
+  "miles": 74677,
+  "url": "https://cincyautomall.com/vdp/24567122/Used-2007-BMW-Z4-2dr-Coupe-30si-for-sale-in-Fairfield-OH-45014",
+  "first_price": 16540,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "3GTU2VEC6FG106579": {
+  "vin": "3GTU2VEC6FG106579",
+  "year": "2015",
+  "make": "GMC",
+  "model": "Sierra 1500 4WD Crew Cab 143.5\" SLT",
+  "price": null,
+  "miles": 204618,
+  "url": "https://cincyautomall.com/vdp/24567120/Used-2015-GMC-Sierra-1500-4WD-Crew-Cab-1435-SLT-for-sale-in-Fairfield-OH-45014",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08",
   "misses": 0

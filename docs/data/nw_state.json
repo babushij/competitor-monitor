@@ -150,20 +150,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "5UXFG2C59DL787686": {
-  "vin": "5UXFG2C59DL787686",
-  "year": "2013",
-  "make": "BMW",
-  "model": "X6 AWD 4dr xDrive35i USED",
-  "price": 6092,
-  "miles": 101260,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x6/awd-4dr-xdrive35i/2013/5UXFG2C59DL787686",
-  "first_price": 6592,
-  "drops": 1,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "WDC0G4KB1KV121489": {
   "vin": "WDC0G4KB1KV121489",
   "year": "2019",
@@ -314,19 +300,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "JM3TCADY0M0513417": {
-  "vin": "JM3TCADY0M0513417",
-  "year": "2021",
-  "make": "Mazda",
-  "model": "Cx-9 Grand Touring FWD USED",
-  "price": 17593,
-  "miles": 51240,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/mazda/cx-9/grand-touring-fwd/2021/JM3TCADY0M0513417",
-  "first_price": 17593,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "WBA7F0C58JGM23693": {
   "vin": "WBA7F0C58JGM23693",
   "year": "2018",
@@ -456,7 +429,7 @@
   "first_price": 14993,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-08",
-  "misses": 0
+  "misses": 1
  },
  "2C3CCAGGXKH611007": {
   "vin": "2C3CCAGGXKH611007",
@@ -834,10 +807,11 @@
   "year": "2018",
   "make": "Subaru",
   "model": "Crosstrek 2.0i Limited CVT USED",
-  "price": 14593,
+  "price": 14093,
   "miles": 88673,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/20i-limited-cvt/2018/JF2GTAMCXJH350403",
   "first_price": 14593,
+  "drops": 1,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -1484,19 +1458,6 @@
   "first_price": 11593,
   "first_seen": "2026-11-16",
   "last_seen": "2026-12-08",
-  "misses": 0
- },
- "3PCAJ5M36LF110317": {
-  "vin": "3PCAJ5M36LF110317",
-  "year": "2020",
-  "make": "INFINITI",
-  "model": "Qx50 LUXE AWD USED",
-  "price": 16093,
-  "miles": 89636,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/infiniti/qx50/luxe-awd/2020/3PCAJ5M36LF110317",
-  "first_price": 16093,
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-04",
   "misses": 1
  },
  "2HKRM3H48GH558731": {
@@ -1578,19 +1539,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "JF1VA1L64J8818378": {
-  "vin": "JF1VA1L64J8818378",
-  "year": "2018",
-  "make": "Subaru",
-  "model": "Wrx Limited CVT USED",
-  "price": 17593,
-  "miles": 62091,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/wrx/limited-cvt/2018/JF1VA1L64J8818378",
-  "first_price": 17593,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "3N1AB8DV3SY210817": {
   "vin": "3N1AB8DV3SY210817",
   "year": "2025",
@@ -1630,19 +1578,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "WA1LAAF79HD012327": {
-  "vin": "WA1LAAF79HD012327",
-  "year": "2017",
-  "make": "Audi",
-  "model": "Q7 3.0 TFSI Premium Plus USED",
-  "price": 16993,
-  "miles": 65867,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q7/30-tfsi-premium-plus/2017/WA1LAAF79HD012327",
-  "first_price": 16993,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "WDCTG4GB5LU024504": {
   "vin": "WDCTG4GB5LU024504",
   "year": "2020",
@@ -1655,19 +1590,6 @@
   "first_seen": "2026-11-24",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "WBA5M4C55ED183434": {
-  "vin": "WBA5M4C55ED183434",
-  "year": "2014",
-  "make": "BMW",
-  "model": "535I Gran Turismo 5dr 535i xDrive Gran Turismo AWD",
-  "price": 11593,
-  "miles": 91364,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/535i-gran-turismo/5dr-535i-xdrive-gran-turismo-awd/2014/WBA5M4C55ED183434",
-  "first_price": 11593,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "5XYP5DHC7LG082555": {
   "vin": "5XYP5DHC7LG082555",
@@ -1908,10 +1830,11 @@
   "year": "2019",
   "make": "Subaru",
   "model": "Crosstrek 2.0i Premium CVT USED",
-  "price": 14093,
+  "price": 13093,
   "miles": 111404,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/20i-premium-cvt/2019/JF2GTAEC2K8364702",
   "first_price": 14093,
+  "drops": 1,
   "first_seen": "2026-11-24",
   "last_seen": "2026-12-08",
   "misses": 0
@@ -1927,19 +1850,6 @@
   "first_price": 14593,
   "first_seen": "2026-11-24",
   "last_seen": "2026-12-08",
-  "misses": 0
- },
- "1N4BL4BV5KC201352": {
-  "vin": "1N4BL4BV5KC201352",
-  "year": "2019",
-  "make": "Nissan",
-  "model": "Altima 2.5 S Sedan USED",
-  "price": 11093,
-  "miles": 90477,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/altima/25-s-sedan/2019/1N4BL4BV5KC201352",
-  "first_price": 11093,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-04",
   "misses": 1
  },
  "1N4BL4CV7NN403553": {
@@ -2046,19 +1956,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "WA1HCCFS9JR033414": {
-  "vin": "WA1HCCFS9JR033414",
-  "year": "2018",
-  "make": "Audi",
-  "model": "Q3 2.0 TFSI Premium Plus FWD USED",
-  "price": 13093,
-  "miles": 72172,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q3/20-tfsi-premium-plus-fwd/2018/WA1HCCFS9JR033414",
-  "first_price": 13093,
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "WAUB4CF52JA038761": {
   "vin": "WAUB4CF52JA038761",
   "year": "2018",
@@ -2097,19 +1994,6 @@
   "first_seen": "2026-11-28",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1FM5K7D81JGB52401": {
-  "vin": "1FM5K7D81JGB52401",
-  "year": "2018",
-  "make": "Ford",
-  "model": "Explorer XLT FWD USED",
-  "price": 14093,
-  "miles": 88211,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/explorer/xlt-fwd/2018/1FM5K7D81JGB52401",
-  "first_price": 14093,
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "JF2SKAGC7KH435905": {
   "vin": "JF2SKAGC7KH435905",
@@ -2422,19 +2306,6 @@
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "4S4BSAKC4H3210333": {
-  "vin": "4S4BSAKC4H3210333",
-  "year": "2017",
-  "make": "Subaru",
-  "model": "Outback 2.5i Limited USED",
-  "price": 12593,
-  "miles": 95561,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/outback/25i-limited/2017/4S4BSAKC4H3210333",
-  "first_price": 12593,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "JTDEPRAE5LJ076795": {
   "vin": "JTDEPRAE5LJ076795",
@@ -2750,10 +2621,10 @@
   "vin": "3CZRU6H5XLM711814",
   "year": "2020",
   "make": "Honda",
-  "model": "Hr-V EX AWD CVT USED",
-  "price": 13593,
-  "miles": 115121,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/hr-v/ex-awd-cvt/2020/3CZRU6H5XLM711814",
+  "model": "Hr-V for sale",
+  "price": null,
+  "miles": null,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/hr-v/base/2020/3CZRU6H5XLM711814",
   "first_price": 13593,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08",
@@ -2807,6 +2678,32 @@
   "miles": 129591,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/prius/two-natl/2017/JTDKBRFU9H3574043",
   "first_price": 14093,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "4S4BRBCC6C3277752": {
+  "vin": "4S4BRBCC6C3277752",
+  "year": "2012",
+  "make": "Subaru",
+  "model": "Outback 4dr Wgn H4 Auto 2.5i Premium USED",
+  "price": 6993,
+  "miles": 125571,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/outback/4dr-wgn-h4-auto-25i-premium/2012/4S4BRBCC6C3277752",
+  "first_price": 6993,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "misses": 0
+ },
+ "JF2GPALC4G8240929": {
+  "vin": "JF2GPALC4G8240929",
+  "year": "2016",
+  "make": "Subaru",
+  "model": "Crosstrek 5dr CVT 2.0i Limited USED",
+  "price": 12993,
+  "miles": 89660,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/5dr-cvt-20i-limited/2016/JF2GPALC4G8240929",
+  "first_price": 12993,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08",
   "misses": 0

@@ -466,19 +466,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "5LMJJ3TT3LEL05372": {
-  "vin": "5LMJJ3TT3LEL05372",
-  "year": "2020",
-  "make": "Lincoln",
-  "model": "Navigator Black Label SUV 2020 Lincoln Navigator B",
-  "price": null,
-  "miles": 118110,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2020-lincoln-navigator-black-label-suv-8a97dbc62bfa644f9213167e1ebd8819",
-  "first_price": 24995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "WDD1K6FB7JF038176": {
   "vin": "WDD1K6FB7JF038176",
   "year": "2018",
@@ -1026,19 +1013,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "1C6RRFBG8NN109480": {
-  "vin": "1C6RRFBG8NN109480",
-  "year": "2022",
-  "make": "RAM",
-  "model": "1500 Big Horn Truck 2022 RAM 1500 Big Horn Truck V",
-  "price": null,
-  "miles": 86903,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2022-ram-1500-big-horn-truck-cac3e3d7d8cbfb4b86efa281cfb33bcd",
-  "first_price": 19995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1C6SRFMT2MN528371": {
   "vin": "1C6SRFMT2MN528371",
   "year": "2021",
@@ -1221,19 +1195,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1FTEW1EP4KFA18288": {
-  "vin": "1FTEW1EP4KFA18288",
-  "year": "2019",
-  "make": "Ford",
-  "model": "F-150 XL 4DR SUPER CREW 4X4 Truck 2019 Ford F-150",
-  "price": 17995,
-  "miles": 109515,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2019-ford-f-150-xl-4dr-super-crew-4x4-truck-f543fbdb2d43c743b5b100856a46cdb8",
-  "first_price": 17995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "1FTEW1EG8HKC35777": {
   "vin": "1FTEW1EG8HKC35777",
@@ -1929,19 +1890,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "3LN6L5E9XLR611336": {
-  "vin": "3LN6L5E9XLR611336",
-  "year": "2020",
-  "make": "Lincoln",
-  "model": "MKZ/Zephyr Reserve Sedan Sold 2020 Lincoln MKZ/Zep",
-  "price": 14995,
-  "miles": 58562,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2020-lincoln-mkz-zephyr-reserve-sedan-198529d50fedc4438ca0dd435c1fc478",
-  "first_price": 14995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "5LMCJ1D98MUL12356": {
   "vin": "5LMCJ1D98MUL12356",
   "year": "2021",
@@ -2265,19 +2213,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "5UXTR9C56KLD91706": {
-  "vin": "5UXTR9C56KLD91706",
-  "year": "2019",
-  "make": "BMW",
-  "model": "X3 xDrive30i SUV Sold 2019 BMW X3 xDrive30i SUV So",
-  "price": 13495,
-  "miles": 107310,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2019-bmw-x3-xdrive30i-suv-70551264242d4241bc19a8b86d1eb92c",
-  "first_price": 13495,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1C4RJFBG0JC505750": {
   "vin": "1C4RJFBG0JC505750",
   "year": "2018",
@@ -2381,19 +2316,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1FATP8UH3K5170873": {
-  "vin": "1FATP8UH3K5170873",
-  "year": "2019",
-  "make": "Ford",
-  "model": "Mustang EcoBoost Convertible Sold 2019 Ford Mustan",
-  "price": 13995,
-  "miles": 116446,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2019-ford-mustang-ecoboost-convertible-62a2a6b1c6d96a429cb3692aa7d07914",
-  "first_price": 12995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "1FAHP64A22Y100129": {
   "vin": "1FAHP64A22Y100129",
@@ -2748,20 +2670,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "3C6JR7DT3FG592027": {
-  "vin": "3C6JR7DT3FG592027",
-  "year": "2015",
-  "make": "RAM",
-  "model": "1500 Tradesman Truck Sold 2015 RAM 1500 Tradesman",
-  "price": 11200,
-  "miles": 60714,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2015-ram-1500-tradesman-truck-ad5d0256037a3442a444ca8ef09d3d0e",
-  "first_price": 11995,
-  "drops": 1,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "2C3CCAAG6KH548061": {
   "vin": "2C3CCAAG6KH548061",
   "year": "2019",
@@ -2971,19 +2879,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "1GCRCSE09DZ141198": {
-  "vin": "1GCRCSE09DZ141198",
-  "year": "2013",
-  "make": "Chevrolet",
-  "model": "Silverado 1500 LT 4DR EXTENDED CAB Truck 2013 Chev",
-  "price": 9995,
-  "miles": 133085,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2013-chevrolet-silverado-1500-lt-4dr-extended-cab-truck-a66315d372423e47b96ad8f95a02613b",
-  "first_price": 9995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1GCSCSE01AZ189341": {
   "vin": "1GCSCSE01AZ189341",
   "year": "2010",
@@ -3168,19 +3063,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "JTMDF4DV6AD031311": {
-  "vin": "JTMDF4DV6AD031311",
-  "year": "2010",
-  "make": "Toyota",
-  "model": "RAV4 Limited 4DR SUV AWD SUV 2010 Toyota RAV4 Limi",
-  "price": 9495,
-  "miles": 131876,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2010-toyota-rav4-limited-4dr-suv-awd-suv-89cb0892c488b44b96818ef1744eedb6",
-  "first_price": 9495,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "2G61P5S33D9222227": {
   "vin": "2G61P5S33D9222227",
   "year": "2013",
@@ -3206,20 +3088,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1GNUKBE04AR263712": {
-  "vin": "1GNUKBE04AR263712",
-  "year": "2010",
-  "make": "Chevrolet",
-  "model": "Tahoe LT SUV Sold 2010 Chevrolet Tahoe LT SUV Sold",
-  "price": 7995,
-  "miles": 147137,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2010-chevrolet-tahoe-lt-suv-a89f6dea35024f47b3ee7e1689c56411",
-  "first_price": 8995,
-  "drops": 1,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "2C4RC1CG2MR524064": {
   "vin": "2C4RC1CG2MR524064",
@@ -3391,19 +3259,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "1FTKR4EE6BPB22804": {
-  "vin": "1FTKR4EE6BPB22804",
-  "year": "2011",
-  "make": "Ford",
-  "model": "Ranger XLT Truck Sold 2011 Ford Ranger XLT Truck S",
-  "price": 7800,
-  "miles": 118966,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2011-ford-ranger-xlt-truck-4ca135c6a9504f4296a705b6e1907dba",
-  "first_price": 7995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "1FTYR14D47PA21883": {
   "vin": "1FTYR14D47PA21883",
@@ -4053,19 +3908,6 @@
   "last_seen": "2026-12-08",
   "misses": 0
  },
- "WDBUF87X68B333786": {
-  "vin": "WDBUF87X68B333786",
-  "year": "2008",
-  "make": "Mercedes-Benz",
-  "model": "E 350 4MATIC Sedan Sold 2008 Mercedes-Benz E 350 4",
-  "price": 4995,
-  "miles": 64932,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2008-mercedes-benz-e-350-4matic-sedan-243a8de493a4424eaaf750b803c6e45c",
-  "first_price": 4995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
- },
  "1G1PA5SHXF7248079": {
   "vin": "1G1PA5SHXF7248079",
   "year": "2015",
@@ -4390,19 +4232,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-08",
   "misses": 0
- },
- "JN8AZ2NE7L9252908": {
-  "vin": "JN8AZ2NE7L9252908",
-  "year": "2020",
-  "make": "INFINITI",
-  "model": "QX80 Luxe SUV 2020 INFINITI QX80 Luxe SUV",
-  "price": null,
-  "miles": 127663,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2020-infiniti-qx80-luxe-suv-014f03c8631d5748baa356ccae49ab9d",
-  "first_price": 16995,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-04",
-  "misses": 1
  },
  "5XXGT4L30HG130941": {
   "vin": "5XXGT4L30HG130941",
@@ -4731,10 +4560,10 @@
   "vin": "1C4RDHDG3TC194107",
   "year": "2026",
   "make": "Dodge",
-  "model": "Durango GT 4DR SUV SUV 2026 Dodge Durango GT 4DR S",
-  "price": 28495,
+  "model": "Durango GT SUV 2026 Dodge Durango GT SUV",
+  "price": null,
   "miles": 28916,
-  "url": "https://www.internationalautooutlet.com/vehicle-details/2026-dodge-durango-gt-4dr-suv-suv-8a3098c854af7142a5ba7c66c2a8837b",
+  "url": "https://www.internationalautooutlet.com/vehicle-details/2026-dodge-durango-gt-suv-8a3098c854af7142a5ba7c66c2a8837b",
   "first_price": 28495,
   "first_seen": "2026-11-16",
   "last_seen": "2026-12-08",
@@ -4834,7 +4663,7 @@
   "year": "2019",
   "make": "Toyota",
   "model": "Tacoma TRD Off-Road Truck 2019 Toyota Tacoma TRD O",
-  "price": 24995,
+  "price": null,
   "miles": 125250,
   "url": "https://www.internationalautooutlet.com/vehicle-details/2019-toyota-tacoma-trd-off-road-truck-dfaf6e5cfcedd549b8f45009e5911a04",
   "first_price": 24995,
@@ -5498,7 +5327,7 @@
   "vin": "5YFS4MCE5MP083951",
   "year": "2021",
   "make": "Toyota",
-  "model": "Corolla SE Sedan Recently Added",
+  "model": "Corolla SE Sedan Recently Added 2021 Toyota Coroll",
   "price": null,
   "miles": 34553,
   "url": "https://www.internationalautooutlet.com/vehicle-details/2021-toyota-corolla-se-sedan-0c898d0fa633a3479d1d8fd5e03c758e",
