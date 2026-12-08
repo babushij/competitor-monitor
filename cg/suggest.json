@@ -10,5 +10,537 @@
  "Mazda CX-3 Grand Touring": [
   "d2301",
   "CX-3"
+ ],
+ "Ford Fusion SEL": [
+  "d845",
+  "Fusion"
+ ],
+ "Volkswagen Tiguan 2.0T SE": [
+  "d1104",
+  "Tiguan"
+ ],
+ "Audi S5 quattro": [
+  "d1055",
+  "S5"
+ ],
+ "Hyundai SONATA Hybrid Limited": [
+  "d2107",
+  "Sonata Hybrid"
+ ],
+ "Chevrolet Colorado Work Truck": [
+  "d614",
+  "Colorado"
+ ],
+ "Subaru Outback Limited": [
+  "d380",
+  "Outback"
+ ],
+ "Ford F-550 Super Duty Crew Cab": [
+  "d341",
+  "F-250 Super Duty"
+ ],
+ "Ford F-150 XLT": [
+  "d337",
+  "F-150"
+ ],
+ "Chevrolet Express 2500": [
+  "d618",
+  "Express Cargo"
+ ],
+ "BMW X5 xDrive35i": [
+  "d393",
+  "X5"
+ ],
+ "Ford Fusion SE": [
+  "d845",
+  "Fusion"
+ ],
+ "Ford Focus SE": [
+  "d346",
+  "Focus"
+ ],
+ "Nissan Altima 2.5 S": [
+  "d237",
+  "Altima"
+ ],
+ "BMW 3 Series 328i": [
+  "d1512",
+  "3 Series"
+ ],
+ "Audi A8 quattro": [
+  "d29",
+  "A8"
+ ],
+ "Mitsubishi Outlander Sport LE": [
+  "d2093",
+  "Outlander Sport"
+ ],
+ "Jeep Wrangler Unlimited Rubicon 4xe": [
+  "d3134",
+  "Wrangler 4xe"
+ ],
+ "Nissan Altima 2.5 SR": [
+  "d237",
+  "Altima"
+ ],
+ "Cadillac CTS 2.0T Luxury": [
+  "d138",
+  "CTS"
+ ],
+ "GMC Canyon SLT": [
+  "d103",
+  "Canyon"
+ ],
+ "Honda Civic Touring": [
+  "d586",
+  "Civic"
+ ],
+ "BMW 5 Series 530i xDrive": [
+  "d1628",
+  "5 Series"
+ ],
+ "BMW 4 Series 430i xDrive": [
+  "d2244",
+  "4 Series"
+ ],
+ "Porsche Cayenne Base": [
+  "d410",
+  "Cayenne"
+ ],
+ "Lexus RX 350 F SPORT": [
+  "d2647",
+  "RX"
+ ],
+ "Chevrolet Camaro LS": [
+  "d606",
+  "Camaro"
+ ],
+ "Kia Soul !": [
+  "d2020",
+  "Soul"
+ ],
+ "Kia K5 GT-Line": [
+  "d3092",
+  "K5"
+ ],
+ "Subaru Outback 2.5i Limited": [
+  "d380",
+  "Outback"
+ ],
+ "Jeep Grand Cherokee Limited": [
+  "d490",
+  "Grand Cherokee"
+ ],
+ "Ford EcoSport SE": [
+  "d2506",
+  "EcoSport"
+ ],
+ "Nissan Altima 2.5 SL": [
+  "d237",
+  "Altima"
+ ],
+ "Audi A4 2.0T quattro Premium Plus": [
+  "d25",
+  "A4"
+ ],
+ "Chevrolet Cruze LS": [
+  "d2076",
+  "Cruze"
+ ],
+ "Toyota Highlander Hybrid Limited": [
+  "d757",
+  "Highlander Hybrid"
+ ],
+ "Audi A6 quattro Sport Prem Plus 45 TFSI": [
+  "d27",
+  "A6"
+ ],
+ "Nissan Rogue Sport SV": [
+  "d2513",
+  "Rogue Sport"
+ ],
+ "Hyundai TUCSON Limited": [
+  "d98",
+  "Tucson"
+ ],
+ "BMW X3 xDrive35i": [
+  "d392",
+  "X3"
+ ],
+ "Chevrolet Trax LT": [
+  "d2272",
+  "Trax"
+ ],
+ "GMC Terrain SLE": [
+  "d2042",
+  "Terrain"
+ ],
+ "Audi A8 L 4.0T quattro": [
+  "d29",
+  "A8"
+ ],
+ "Chevrolet Equinox LT": [
+  "d616",
+  "Equinox"
+ ],
+ "Toyota RAV4 Hybrid XLE": [
+  "d306",
+  "RAV4"
+ ],
+ "Jeep Compass Latitude": [
+  "d905",
+  "Compass"
+ ],
+ "BMW 2 Series 228i Gran Coupe": [
+  "d2262",
+  "2 Series"
+ ],
+ "Polestar 2 Long Range Dual Motor Request": [
+  "d3036",
+  "2"
+ ],
+ "Chevrolet Cruze LT Auto": [
+  "d2076",
+  "Cruze"
+ ],
+ "Honda Civic LX": [
+  "d586",
+  "Civic"
+ ],
+ "Hyundai KONA SEL": [
+  "d2663",
+  "Kona"
+ ],
+ "Honda Civic Sport": [
+  "d586",
+  "Civic"
+ ],
+ "Subaru Crosstrek Premium": [
+  "d2387",
+  "Crosstrek"
+ ],
+ "Honda Accord EX-L V6": [
+  "d585",
+  "Accord"
+ ],
+ "Mazda Mazda6 Touring Request": [
+  "d215",
+  "MAZDA6"
+ ],
+ "Audi A5 Sportback quattro Premium 45 TFSI": [
+  "d2508",
+  "A5 Sportback"
+ ],
+ "Chevrolet Malibu LT": [
+  "d622",
+  "Malibu"
+ ],
+ "Kia Forte LX": [
+  "d2043",
+  "Forte"
+ ],
+ "GMC Sierra 1500 Base": [
+  "d116",
+  "Sierra 1500"
+ ],
+ "Ford Fusion Hybrid SE": [
+  "d2702",
+  "Fusion Hybrid"
+ ],
+ "Lexus RX 350 Base": [
+  "d2647",
+  "RX"
+ ],
+ "Cadillac XT4 Premium Luxury": [
+  "d2673",
+  "XT4"
+ ],
+ "Ford Explorer Limited": [
+  "d334",
+  "Explorer"
+ ],
+ "Nissan Frontier SV": [
+  "d240",
+  "Frontier"
+ ],
+ "Volvo XC60 T5 Dynamic": [
+  "d1629",
+  "XC60"
+ ],
+ "Hyundai ELANTRA GLS Request": [
+  "d92",
+  "Elantra"
+ ],
+ "Nissan Murano SV": [
+  "d243",
+  "Murano"
+ ],
+ "Ford F-150 XL Request": [
+  "d337",
+  "F-150"
+ ],
+ "GMC Yukon Denali": [
+  "d130",
+  "Yukon"
+ ],
+ "Chevrolet Blazer EV LT": [
+  "d3351",
+  "Blazer EV"
+ ],
+ "Cadillac XT5 Luxury": [
+  "d2393",
+  "XT5"
+ ],
+ "Toyota Camry LE": [
+  "d292",
+  "Camry"
+ ],
+ "Subaru Crosstrek 2.0i Premium": [
+  "d2387",
+  "Crosstrek"
+ ],
+ "Kia Soul +": [
+  "d2020",
+  "Soul"
+ ],
+ "Subaru Legacy Base": [
+  "d378",
+  "Legacy"
+ ],
+ "Kia Sorento S": [
+  "d162",
+  "Sorento"
+ ],
+ "Ford E-Series E-150": [
+  "d2384",
+  "E-Series"
+ ],
+ "Toyota Tacoma SR5": [
+  "d311",
+  "Tacoma"
+ ],
+ "Nissan Pathfinder SV": [
+  "d245",
+  "Pathfinder"
+ ],
+ "Lexus ES 350 Base": [
+  "d2720",
+  "ES"
+ ],
+ "Honda CR-V Hybrid Sport": [
+  "d3002",
+  "CR-V Hybrid"
+ ],
+ "Honda Odyssey Sport-L": [
+  "d592",
+  "Odyssey"
+ ],
+ "Chevrolet Express 2500 Request": [
+  "d617",
+  "Express"
+ ],
+ "Hyundai SONATA SE": [
+  "d96",
+  "Sonata"
+ ],
+ "Alfa Romeo Giulia Base": [
+  "d1751",
+  "Romeo Giulia"
+ ],
+ "Chevrolet Blazer LT Request": [
+  "d602",
+  "Blazer"
+ ],
+ "Honda Pilot EX-L": [
+  "d594",
+  "Pilot"
+ ],
+ "BMW X1 xDrive28i Request": [
+  "d2160",
+  "X1"
+ ],
+ "Toyota Tundra Grade Request": [
+  "d313",
+  "Tundra"
+ ],
+ "Nissan NV 2500 HD S": [
+  "d2188",
+  "NV Cargo"
+ ],
+ "Nissan Rogue SV": [
+  "d1047",
+  "Rogue"
+ ],
+ "Chevrolet Colorado LT": [
+  "d614",
+  "Colorado"
+ ],
+ "BMW X3 xDrive30i Request": [
+  "d392",
+  "X3"
+ ],
+ "Honda Civic Sport Touring": [
+  "d586",
+  "Civic"
+ ],
+ "Chevrolet Tahoe LT": [
+  "d639",
+  "Tahoe"
+ ],
+ "Toyota Camry Hybrid LE": [
+  "d2908",
+  "Camry Hybrid"
+ ],
+ "Mercedes-Benz E-Class E 300 4MATIC": [
+  "d76",
+  "E-Class"
+ ],
+ "Dodge Challenger GT": [
+  "d894",
+  "Challenger"
+ ],
+ "Ford C-MAX Energi SEL": [
+  "d1315",
+  "C-Max Energi"
+ ],
+ "Ram 1500 Big Horn": [
+  "d2110",
+  "1500"
+ ],
+ "Ford Transit 250": [
+  "d3091",
+  "Transit Chassis"
+ ],
+ "Toyota Camry SE Nightshade": [
+  "d292",
+  "Camry"
+ ],
+ "Land Rover Range Rover Velar P250 S": [
+  "d2558",
+  "Rover Range Rover Velar"
+ ],
+ "Ram 2500 Tradesman": [
+  "d2102",
+  "2500"
+ ],
+ "Chevrolet Silverado 1500 LT": [
+  "d630",
+  "Silverado 1500"
+ ],
+ "Honda Civic EX-L": [
+  "d586",
+  "Civic"
+ ],
+ "Honda CR-V EX": [
+  "d589",
+  "CR-V"
+ ],
+ "Buick Regal GS": [
+  "d277",
+  "Regal"
+ ],
+ "Honda Odyssey EX-L": [
+  "d592",
+  "Odyssey"
+ ],
+ "Ford F-150 XL": [
+  "d337",
+  "F-150"
+ ],
+ "GMC Yukon XL Denali": [
+  "d132",
+  "Yukon XL"
+ ],
+ "Subaru Legacy 2.5i Premium Request": [
+  "d378",
+  "Legacy"
+ ],
+ "Ford F-250 Super Duty XLT": [
+  "d341",
+  "F-250 Super Duty"
+ ],
+ "Subaru Outback Premium": [
+  "d380",
+  "Outback"
+ ],
+ "Honda Accord Sport": [
+  "d585",
+  "Accord"
+ ],
+ "Chevrolet Equinox LT Request": [
+  "d616",
+  "Equinox"
+ ],
+ "Chevrolet Express 3500": [
+  "d618",
+  "Express Cargo"
+ ],
+ "Chevrolet Silverado 2500HD Work Truck": [
+  "d634",
+  "Silverado 2500HD"
+ ],
+ "Honda Odyssey EX-L Request": [
+  "d592",
+  "Odyssey"
+ ],
+ "Jeep Wrangler Sport": [
+  "d494",
+  "Wrangler"
+ ],
+ "Ford Expedition XLT": [
+  "d333",
+  "Expedition"
+ ],
+ "Chevrolet Malibu LS Request": [
+  "d622",
+  "Malibu"
+ ],
+ "Polestar 2 Long Range Dual Motor": [
+  "d3036",
+  "2"
+ ],
+ "Jeep Grand Cherokee WK Limited": [
+  "d490",
+  "Grand Cherokee"
+ ],
+ "Ford Escape SE": [
+  "d330",
+  "Escape"
+ ],
+ "Nissan Kicks SR": [
+  "d2660",
+  "Kicks"
+ ],
+ "Nissan Altima 2.5 SV Request": [
+  "d237",
+  "Altima"
+ ],
+ "Toyota Corolla LE": [
+  "d3154",
+  "Corolla Cross"
+ ],
+ "Ram ProMaster City Tradesman Request": [
+  "d2279",
+  "ProMaster City"
+ ],
+ "Chevrolet Traverse LT Leather": [
+  "d1521",
+  "Traverse"
+ ],
+ "Chevrolet Suburban LT": [
+  "d638",
+  "Suburban"
+ ],
+ "Jeep Wrangler Sport Request": [
+  "d494",
+  "Wrangler"
+ ],
+ "Honda Odyssey Touring": [
+  "d592",
+  "Odyssey"
+ ],
+ "Chevrolet Trax LT Request": [
+  "d2272",
+  "Trax"
  ]
 }
