@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       limit: {description: "cars to test (blank = all)", required: false, default: ""}
+      stocks: {description: "only these stock #s, comma separated (blank = all)", required: false, default: ""}
 permissions: {contents: write}
 jobs:
   run:
@@ -17,7 +18,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install playwright && playwright install --with-deps chromium
       - run: python cg_free.py
-        env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}", LIMIT: "${{ inputs.limit }}"}
+        env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}", LIMIT: "${{ inputs.limit }}", STOCKS: "${{ inputs.stocks }}"}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
           git add cg docs/data/cg.json && git commit -m "cargurus check $(date +%F)" || true
