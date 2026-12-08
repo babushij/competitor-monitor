@@ -16,7 +16,7 @@ def call(provider,cap,opts,tries=3):
     raise err
 DRV={"4WD","AWD","FWD","RWD","2WD","4X4","4X2","4MATIC","XDRIVE","QUATTRO","SH-AWD"}
 def norm(t): return " ".join(w for w in re.sub(r"[^A-Z0-9 .\-/]"," ",(t or "").upper()).split() if w not in DRV)
-mine=json.load(open("docs/data/mine.json"))
+mine=json.load(open("docs/data/mine.json")) or json.load(open("cg/mine_dec2.json"))
 A=[c for c in mine.values() if (c.get("stock") or "").upper().startswith("A")]
 if os.environ.get("LIMIT"): A=A[:int(os.environ["LIMIT"])]
 os.makedirs("cg",exist_ok=True)
