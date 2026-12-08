@@ -1,0 +1,21 @@
+name: cargurus-check
+on:
+  workflow_dispatch:
+    inputs:
+      limit: {description: "cars to test (blank = all)", required: false, default: ""}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python cg_check.py
+        env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}", LIMIT: "${{ inputs.limit }}"}
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add cg && git commit -m "cargurus check $(date +%F)" || true
+          git pull --rebase -X theirs origin main || true
+          git push
