@@ -50,7 +50,8 @@ def scrape_linkcards(page, d, key):
     old = json.loads(sf.read_text()) if sf.exists() else {}
     lid2vin = {v.get("lid"): k for k, v in old.items() if v.get("lid")}
     looked = 0
-    page.goto(d["url"], wait_until="domcontentloaded", timeout=120000); page.wait_for_timeout(7000)
+    page.goto(d["url"], wait_until="domcontentloaded", timeout=120000)
+    wait_cards(page, f"a[href*='{d['linkcards']}']")
     set_sort(page, "ascendingDateCreated")
     cars, seen = {}, set()
     for n in range(1, 40):
@@ -83,7 +84,7 @@ def scrape_linkcards(page, d, key):
                 if el.is_visible(): nxt = el; break
             if nxt: break
         if not nxt: break
-        try: nxt.click(); page.wait_for_timeout(5000)
+        try: nxt.click(); page.wait_for_timeout(9000)
         except Exception as e: print("  next failed", e); break
     print(f"  {d['name']}: {looked} VIN lookups")
     return cars
@@ -181,6 +182,12 @@ CFS_JS = """() => [...document.querySelectorAll('li.vehicle-snapshot')].map(c =>
           info: vals.join(' | ')};
 })"""
 
+def wait_cards(page, sel):
+    # these sites now fill in their car list a few seconds after load: wait for the cards, not a fixed time
+    try: page.wait_for_selector(sel, timeout=45000)
+    except Exception as e: print("  cards never appeared:", sel)
+    page.wait_for_timeout(3000)
+
 def set_sort(page, value):
     for sel in page.query_selector_all("select"):
         try:
@@ -196,7 +203,8 @@ def scrape_cfs(page, d, key):
     sf = DATA / f"{key}_state.json"
     old = json.loads(sf.read_text()) if sf.exists() else {}
     lid2vin = {v.get("lid"): k for k, v in old.items() if v.get("lid")}
-    page.goto(d["url"], wait_until="domcontentloaded", timeout=120000); page.wait_for_timeout(6000)
+    page.goto(d["url"], wait_until="domcontentloaded", timeout=120000)
+    wait_cards(page, ".vehicle-snapshot")
     set_sort(page, "YearOldest")
     rows = {}
     for n in range(1, 40):
@@ -212,7 +220,7 @@ def scrape_cfs(page, d, key):
                 if el.is_visible(): nxt = el; break
             if nxt: break
         if not nxt: break
-        try: nxt.click(); page.wait_for_timeout(5000)
+        try: nxt.click(); page.wait_for_timeout(9000)
         except Exception as e: print("  next failed", e); break
     cars, looked = {}, 0
     for lid, r in rows.items():
@@ -385,6 +393,7 @@ def update(key, name, cars):
 
 def still_listed(page, c):
     try:
+        if not str(c.get("url","")).startswith("http"): return None
         r = page.goto(c["url"], wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(3000)
         if r is None or r.status >= 400: return False
@@ -438,6 +447,8 @@ def scrape_mine(page):
                 print("  stock lookup failed", vin, e); st = ""
         prev = old.get(vin, {})
         out[vin] = {**c, "stock": st, "first_seen": prev.get("first_seen", TODAY), "last_seen": TODAY}
+    if len(out) < 0.5 * max(len(old), 1):
+        print(f"Mine: only {len(out)} cars, keeping previous list"); return
     mf.write_text(json.dumps(out, indent=1))
     print(f"Mine: {len(out)} cars, {sum(1 for c in out.values() if c['stock'].startswith('A'))} A-stock")
 
