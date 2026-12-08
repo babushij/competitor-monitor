@@ -42,7 +42,7 @@ th{background:#1e293b;position:sticky;top:0}
 <header>Competitor Sold Tracker</header>
 <div class="nav">
 <button data-go="top">Summary</button><button data-go="topmk">Top makes &amp; models</button><button data-go="montbl">Monthly</button>
-<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="mvm">My cars vs market</button><button data-go="cgb">CarGurus</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
+<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="mvm">My cars vs market</button><button data-go="cgb">CarGurus</button><button data-go="nt3">Not in top 3</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
 
 <div class="rng" id="rng"></div>
 <div class="cards">
@@ -66,6 +66,9 @@ th{background:#1e293b;position:sticky;top:0}
 <div style="color:#94a3b8;font-size:12px">100 mi of Fairfield · year ±1 · miles ±10,000 · same trim · best deal first, featured skipped. Click a car to see the top 3 in its search.</div>
 <div class="cgt" id="cgtiles"></div><div class="cgf" id="cgf"></div>
 <div style="overflow-x:auto"><table><thead><tr><th>Stock</th><th>Vehicle</th><th>Competing</th><th>Position</th><th>Rating</th><th>My $ vs market</th><th>#1 dealer</th><th>#1 $ vs market</th><th>Drop to match #1</th></tr></thead><tbody id="cgb"></tbody></table></div></div></div>
+<div class="mon" style="margin-top:12px"><div class="box"><h3>Not in top 3 <span id="nt3sum" style="color:#94a3b8;font-weight:400;font-size:12px"></span></h3>
+<div style="color:#94a3b8;font-size:12px">My A cars ranked 4th or lower. Sorted by smallest drop to reach #1. CarGurus: cut needed to match that car's discount below market. Cars.com (cars CarGurus doesn't rate): $1 under that car's price. $0 = already priced better — they rank higher on miles/year.</div>
+<div style="overflow-x:auto"><table><thead><tr><th>Site</th><th>Stock</th><th>Vehicle</th><th>Position</th><th>My price</th><th>Drop to #1</th><th>Drop to #2</th><th>Drop to #3</th><th>#1 dealer</th><th>#1 price</th></tr></thead><tbody id="nt3"></tbody></table></div></div></div>
 <div style="height:12px"></div><div id="chip"></div>
 <div class="ctl"><select id="dealer"><option value="">All dealers</option></select>
 <input id="q" placeholder="Search make, model, VIN"></div>
@@ -86,6 +89,7 @@ async function load(){
  try{drops=await (await fetch("data/price_drops.json?"+Date.now())).json();}catch(e){}
  try{mine=await (await fetch("data/mine.json?"+Date.now())).json();}catch(e){}
  try{cg=await (await fetch("data/cg.json?"+Date.now())).json();}catch(e){}
+ try{ccm=await (await fetch("data/carscom.json?"+Date.now())).json();}catch(e){}
  inv.textContent=tot; invd.innerHTML=parts.join(" · "); render();
 }
 const RANGES=[["7 days",7],["30 days",30],["90 days",90],["Year to date","ytd"],["Last year","ly"],["All","all"]];
@@ -97,7 +101,7 @@ function bounds(){const t=new Date(),y=t.getFullYear(),iso=d=>d.toISOString().sl
 document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sk===k)sdir=-sdir; else{sk=k;sdir=1;} render();});
 
 function tc(s){return (s||"").trim().toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());}
-let cg=null,cgk='behind',cgOpen={},mine={},allMk=false,allMd=false,pick=null, lot=[], drops=[];
+let ccm=null,cg=null,cgk='behind',cgOpen={},mine={},allMk=false,allMd=false,pick=null, lot=[], drops=[];
 function topList(list,keyf,n,kind){const m={};for(const s of list){const k=keyf(s);if(!k.trim())continue;(m[k]=m[k]||{n:0,p:0,c:0}).n++;if(s.price){m[k].p+=s.price;m[k].c++;}}
  return Object.entries(m).sort((a,b)=>b[1].n-a[1].n).slice(0,n).map(([k,v])=>`<tr data-kind="${kind}" data-k="${k}" class="${pick&&pick.kind==kind&&pick.k==k?"sel":""}"><td>${k}</td><td>${v.n}</td><td>${v.c?"$"+Math.round(v.p/v.c).toLocaleString():"–"}</td></tr>`).join("");}
 const mkKey=s=>tc(s.make), mdKey=s=>tc(s.make)+" "+tc((s.model||"").split(" ")[0]);
@@ -171,6 +175,26 @@ function renderCG(){
   }
   return h;}).join("")||'<tr><td colspan="9" style="color:#94a3b8">No cars in this group</td></tr>';
 }
+function renderNT3(){
+ if(!cg){nt3.innerHTML='<tr><td colspan="10" style="color:#94a3b8">No results yet</td></tr>';return;}
+ const $=v=>v==null?"–":"$"+Math.round(v).toLocaleString(), R=[], cc={};
+ ((ccm&&ccm.cars)||[]).forEach(r=>cc[r.stock]=r);
+ for(const r of cg.cars){
+  const c=cc[r.stock];
+  if(c&&!r.my_market){ if(c.note||!c.position||c.position<=3)continue;
+   const t=c.top3.filter(x=>!x.mine).slice(0,3);
+   R.push({site:"Cars.com",stock:c.stock,car:c.car,url:c.my_url,pos:c.position,m:c.matches,price:c.price,t,d:t.map(x=>c.price?c.price-(x.price-1):null)});continue;}
+  if(!r.position||r.position<=3)continue;
+  const p=r.cg_price||r.my_price, mm=r.my_market, t=(r.top3||[]).filter(x=>!x.mine).slice(0,3);
+  R.push({site:"CarGurus",stock:r.stock,car:r.car,url:r.my_url,pos:r.position,m:r.matches,price:p,t,d:t.map(x=>p&&mm&&x.market?Math.round(p-(mm-(x.market-x.price))):null)});
+ }
+ const g=x=>{const d=x.d[0];return d==null?2:d>0?0:1;};
+ R.sort((a,b)=>g(a)-g(b)||((a.d[0]||0)-(b.d[0]||0)));
+ const cut=R.filter(x=>g(x)==0).length, already=R.filter(x=>g(x)==1).length;
+ nt3sum.textContent=`· ${R.length} cars · ${cut} need a price cut · ${already} already priced below #1 · ${R.length-cut-already} no price/market`;
+ const cell=v=>v==null?"<td>–</td>":v<=0?'<td style="color:#4ade80">$0</td>':`<td style="color:#f87171">${$(v)}</td>`;
+ nt3.innerHTML=R.map(x=>`<tr><td>${x.site}</td><td>${x.stock}</td><td><a style="color:#38bdf8" href="${x.url||"#"}" target="_blank">${x.car}</a></td><td>${x.pos} of ${x.m}</td><td>${x.price?$(x.price):"No price"}</td>${[0,1,2].map(i=>cell(x.d[i])).join("")}<td>${x.t[0]?`<a style="color:#38bdf8" href="${x.t[0].url}" target="_blank">${x.t[0].dealer}</a>`:"–"}</td><td>${x.t[0]?$(x.t[0].price):"–"}</td></tr>`).join("")||'<tr><td colspan="10" style="color:#94a3b8">None</td></tr>';
+}
 document.addEventListener("click",e=>{const b=e.target.closest("#cgf button");if(b){cgk=b.dataset.cg;renderCG();return;}
  if(e.target.closest("a"))return; const tr=e.target.closest("#cgb tr.car");if(tr){cgOpen[tr.dataset.s]=!cgOpen[tr.dataset.s];renderCG();}});
 function render(){
@@ -183,7 +207,7 @@ function render(){
  const cmp=(x,y,k)=>{let p=x[k],r=y[k]; if(typeof p==="string"||typeof r==="string"){p=String(p??"").toLowerCase();r=String(r??"").toLowerCase();} else{p=p??0;r=r??0;} return p<r?-1:p>r?1:0;};
  list.sort((x,y)=>{let c=cmp(x,y,sk)*sdir; for(const k of (THEN[sk]||[])){if(c)break; c=cmp(x,y,k);} return c;});
  document.querySelectorAll("th[data-k]").forEach(th=>{th.textContent=th.textContent.replace(/ [▲▼]$/,"")+(th.dataset.k===sk?(sdir>0?" ▲":" ▼"):"");});
- c7.textContent=list.length; renderExtras(list); renderMore(list); renderMine(); renderCG();
+ c7.textContent=list.length; renderExtras(list); renderMore(list); renderMine(); renderCG(); renderNT3();
  const avg=k=>{const v=list.map(s=>s[k]).filter(x=>k==="days_listed"?x!=null:x>0);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;};
  cd.textContent=avg("days_listed"); cp.textContent="$"+avg("price").toLocaleString();
  const shown=pick?list.filter(s=>(pick.kind=="mk"?mkKey(s):mdKey(s))==pick.k):list;
