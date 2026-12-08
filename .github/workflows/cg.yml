@@ -1,4 +1,4 @@
-name: cargurus-check
+name: cargurus-check (free)
 on:
   workflow_dispatch:
     inputs:
@@ -7,12 +7,12 @@ permissions: {contents: write}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python cg_check.py
+      - run: python cg_free.py
         env: {FIRECRAWL_API_KEY: "${{ secrets.FIRECRAWL_API_KEY }}", LIMIT: "${{ inputs.limit }}"}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
