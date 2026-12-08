@@ -22,12 +22,12 @@ def getjson(pg,url):
             err=e; time.sleep(5*(t+1))
     raise err
 def model_id(pg,c):
-    q="v2|"+f'{c["make"]} {c["model"]}'
+    q="v3|"+f'{c["make"]} {c["model"]}'
     if q in cache: return cache[q]
     d=getjson(pg,B+"/api/vehicle-discovery-service/v2/search/suggestions?"+urllib.parse.urlencode({"query":f'{c["year"]} {q}',"countryCode":"UNITED_STATES","locale":"en_US","newOrUsed":"USED","origin":"SRP","devicePlatform":"DESKTOP"}))
     # pick the model whose name best matches ours (so "RAV4 Hybrid" beats "RAV4"), never one with extra words we don't have
     mkf=c["make"].lower(); mk=mkf.split()[0]; words=set(re.sub(r"[^a-z0-9 ]"," ",c["model"].lower().replace("-","")).split())
-    best=None; first=None
+    cands={}; first=None; base=(re.sub(r"[^a-z0-9 ]"," ",c["model"].lower().replace("-","")).split() or [""])[0]
     for s in (d.get("data") or {}).get("results",[]):
         f=s.get("filterCriteria") or {}; e=f.get("entityId") or ""; lab=(s.get("label") or "").lower()
         if DBG: print("  sugg",c["stock"],e,lab,flush=True)
@@ -35,15 +35,20 @@ def model_id(pg,c):
         if first is None: first=e
         lw=[w for w in re.sub(r"[^a-z0-9 ]"," ",lab.replace(mkf,"").replace("-","")).split() if w not in (mk,str(c["year"]))]
         extra=[w for w in lw if w not in words]; hit=sum(1 for w in lw if w in words)
-        sc=(hit-2*len(extra),-len(lw))
-        if best is None or sc>best[0]: best=(sc,e,lab)
-    ent=best[1] if best and best[0][0]>0 else first
-    if DBG: print("  chose",c["stock"],best,flush=True)
-    cache[q]=ent; return ent
+        sc=(base in lw,hit-2*len(extra),-len(lw))
+        if e not in cands or sc>cands[e][0]: cands[e]=(sc,lab)
+    ranked=[e for e,v in sorted(cands.items(),key=lambda kv:kv[1][0],reverse=True) if v[0][0] or v[0][1]>0][:3] or ([first] if first else [])
+    if DBG: print("  chose",c["stock"],[(e,cands[e]) for e in ranked],flush=True)
+    cache[q]=ranked; return ranked
 def run(pg,c):
     out={"stock":c["stock"],"car":f'{c["year"]} {c["make"]} {c["model"]}',"vin":c["vin"],"miles":c.get("miles"),"my_price":c.get("price")}
-    ent=model_id(pg,c)
-    if not ent: out["note"]="model not found on CarGurus"; return out
+    ents=model_id(pg,c)
+    if isinstance(ents,str): ents=[ents]
+    if not ents: out["note"]="model not found on CarGurus"; return out
+    for k,ent in enumerate(ents):   # try next-best model match if our car isn't in this one
+        out2=search(pg,c,dict(out),ent)
+        if out2.get("position") or k==len(ents)-1: return out2
+def search(pg,c,out,ent):
     y=int(c["year"]); mi=c.get("miles") or 0
     p={"zip":ZIP,"distance":RAD,"entitySelectingHelper.selectedEntity":ent,"startYear":y-1,"endYear":y+1,"sortType":"DEAL_SCORE","sortDir":"ASC",
        "inventorySearchWidgetType":"AUTO","shopByTypes":"NEAR_BY","maxResults":24}
