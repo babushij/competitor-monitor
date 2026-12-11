@@ -67,8 +67,8 @@ th{background:#1e293b;position:sticky;top:0}
 <div class="cgt" id="cgtiles"></div><div class="cgf" id="cgf"></div>
 <div style="overflow-x:auto"><table><thead><tr><th>Stock</th><th>Vehicle</th><th>Competing</th><th>Position</th><th>Rating</th><th>My $ vs market</th><th>#1 dealer</th><th>#1 $ vs market</th><th>Drop to match #1</th><th>My price</th><th>Cost</th><th>Spread</th><th>Spread if #1</th></tr></thead><tbody id="cgb"></tbody></table></div></div></div>
 <div class="mon" style="margin-top:12px"><div class="box"><h3>Not in top 3 <span id="nt3sum" style="color:#94a3b8;font-weight:400;font-size:12px"></span></h3>
-<div style="color:#94a3b8;font-size:12px">My A cars ranked 4th or lower. Sorted by smallest drop to reach #1. CarGurus: cut needed to match that car's discount below market. Cars.com (cars CarGurus doesn't rate): $1 under that car's price. $0 = already priced better — they rank higher on miles/year.</div>
-<div style="overflow-x:auto"><table><thead><tr><th>Site</th><th>Stock</th><th>Vehicle</th><th>Position</th><th>My price</th><th>Drop to #1</th><th>Drop to #2</th><th>Drop to #3</th><th>#1 dealer</th><th>#1 price</th><th>Cost</th><th>Spread</th><th>Spread if #1</th></tr></thead><tbody id="nt3"></tbody></table></div></div></div>
+<div style="color:#94a3b8;font-size:12px">My A cars ranked 4th or lower. CarGurus ranks by deal rating first (Great, Good, Fair), then other factors. Drops are estimates (≈): CarGurus = match that car's discount below market; Cars.com = $1 under its price. "Needs … rating" = that car has a better rating even though you're already further below market; CarGurus sets the cutoff. "Not price" = same rating, ranked ahead on other factors. The small label under each drop is that car's rating.</div>
+<div style="overflow-x:auto"><table><thead><tr><th>Site</th><th>Stock</th><th>Vehicle</th><th>Position</th><th>My price</th><th>My rating</th><th>Drop to #1</th><th>Drop to #2</th><th>Drop to #3</th><th>#1 dealer</th><th>#1 price</th><th>Cost</th><th>Spread</th><th>Spread if #1</th></tr></thead><tbody id="nt3"></tbody></table></div></div></div>
 <div style="height:12px"></div><div id="chip"></div>
 <div class="ctl"><select id="dealer"><option value="">All dealers</option></select>
 <input id="q" placeholder="Search make, model, VIN"></div>
@@ -187,24 +187,32 @@ function renderCG(){
   return h;}).join("")||'<tr><td colspan="13" style="color:#94a3b8">No cars in this group</td></tr>';
 }
 function renderNT3(){
- if(!cg){nt3.innerHTML='<tr><td colspan="10" style="color:#94a3b8">No results yet</td></tr>';return;}
+ if(!cg){nt3.innerHTML='<tr><td colspan="14" style="color:#94a3b8">No results yet</td></tr>';return;}
  const $=v=>v==null?"–":"$"+Math.round(v).toLocaleString(), R=[], cc={};
+ const RK={GREAT_PRICE:0,GOOD_PRICE:1,FAIR_PRICE:2,HIGH_PRICE:3,POOR_PRICE:3,OVERPRICED:4,"Great Deal":0,"Good Deal":1,"Fair Deal":2,"High Price":3,"Overpriced":4};
+ const RN=["Great","Good","Fair","High","Overpriced"];
+ const rk=v=>v in RK?RK[v]:null, rn=v=>{const k=rk(v);return k==null?"No rating":RN[k];};
  ((ccm&&ccm.cars)||[]).forEach(r=>cc[r.stock]=r);
  for(const r of cg.cars){
   const c=cc[r.stock];
   if(c&&!r.my_market){ if(c.note||!c.position||c.position<=3)continue;
    const t=c.top3.filter(x=>!x.mine).slice(0,3);
-   R.push({site:"Cars.com",stock:c.stock,car:c.car,url:c.my_url,pos:c.position,m:c.matches,price:c.price,t,d:t.map(x=>c.price?c.price-(x.price-1):null)});continue;}
+   R.push({site:"Cars.com",stock:c.stock,car:c.car,url:c.my_url,pos:c.position,m:c.matches,price:c.price,my:c.badge,t:t.map(x=>({...x,rt:x.badge})),d:t.map(x=>c.price?c.price-(x.price-1):null)});continue;}
   if(!r.position||r.position<=3)continue;
   const p=r.cg_price||r.my_price, mm=r.my_market, t=(r.top3||[]).filter(x=>!x.mine).slice(0,3);
-  R.push({site:"CarGurus",stock:r.stock,car:r.car,url:r.my_url,pos:r.position,m:r.matches,price:p,t,d:t.map(x=>p&&mm&&x.market?Math.round(p-(mm-(x.market-x.price))):null)});
+  R.push({site:"CarGurus",stock:r.stock,car:r.car,url:r.my_url,pos:r.position,m:r.matches,price:p,my:r.my_rating,t:t.map(x=>({...x,rt:x.rating})),d:t.map(x=>p&&mm&&x.market?Math.round(p-(mm-(x.market-x.price))):null)});
  }
- const g=x=>{const d=x.d[0];return d==null?2:d>0?0:1;};
+ R.forEach(x=>{x.k=x.t.map((t,i)=>{const d=x.d[i];if(d==null||!x.price)return"none";if(d>0)return"cut";return (rk(t.rt)!=null&&rk(x.my)!=null&&rk(t.rt)<rk(x.my))?"rating":"other";});});
+ const g=x=>({cut:0,rating:1,other:2,none:3})[x.k[0]||"none"];
  R.sort((a,b)=>g(a)-g(b)||((a.d[0]||0)-(b.d[0]||0)));
- const cut=R.filter(x=>g(x)==0).length, already=R.filter(x=>g(x)==1).length;
- nt3sum.textContent=`· ${R.length} cars · ${cut} need a price cut · ${already} already priced below #1 · ${R.length-cut-already} no price/market`;
- const cell=v=>v==null?"<td>–</td>":v<=0?'<td style="color:#4ade80">$0</td>':`<td style="color:#f87171">${$(v)}</td>`;
- nt3.innerHTML=R.map(x=>`<tr><td>${x.site}</td><td>${x.stock}</td><td><a style="color:#38bdf8" href="${x.url||"#"}" target="_blank">${x.car}</a></td><td>${x.pos} of ${x.m}</td><td>${x.price?$(x.price):"No price"}</td>${[0,1,2].map(i=>cell(x.d[i])).join("")}<td>${x.t[0]?`<a style="color:#38bdf8" href="${x.t[0].url}" target="_blank">${x.t[0].dealer}</a>`:"–"}</td><td>${x.t[0]?$(x.t[0].price):"–"}</td>${(()=>{const c=costs[x.stock],s=spr(x.price,c);return `<td>${c!=null?$(c):"–"}</td>${sprCell(s)}${sprCell(s!=null&&x.d[0]!=null?s-Math.max(x.d[0],0):null)}`;})()}</tr>`).join("")||'<tr><td colspan="13" style="color:#94a3b8">None</td></tr>';
+ const n=k=>R.filter(x=>(x.k[0]||"none")==k).length;
+ nt3sum.textContent=`· ${R.length} cars · ${n("cut")} price cut may help · ${n("rating")} need a better rating · ${n("other")} same rating, not price · ${n("none")} no price/market`;
+ const cell=(x,i)=>{const t=x.t[i],k=x.k[i];if(!t)return"<td>–</td>";const tag=`<div style="color:#94a3b8;font-size:11px">${rn(t.rt)}</div>`;
+  if(k=="cut")return `<td style="color:#f87171">≈${$(x.d[i])}${tag}</td>`;
+  if(k=="rating")return `<td style="color:#fbbf24">Needs ${rn(t.rt)} rating${tag}</td>`;
+  if(k=="other")return `<td style="color:#94a3b8">Not price${tag}</td>`;
+  return `<td>–${tag}</td>`;};
+ nt3.innerHTML=R.map(x=>`<tr><td>${x.site}</td><td>${x.stock}</td><td><a style="color:#38bdf8" href="${x.url||"#"}" target="_blank">${x.car}</a></td><td>${x.pos} of ${x.m}</td><td>${x.price?$(x.price):"No price"}</td><td>${rn(x.my)}</td>${[0,1,2].map(i=>cell(x,i)).join("")}<td>${x.t[0]?`<a style="color:#38bdf8" href="${x.t[0].url}" target="_blank">${x.t[0].dealer}</a>`:"–"}</td><td>${x.t[0]?$(x.t[0].price):"–"}</td>${(()=>{const c=costs[x.stock],s=spr(x.price,c);return `<td>${c!=null?$(c):"–"}</td>${sprCell(s)}${sprCell(s!=null&&x.k[0]=="cut"?s-x.d[0]:null)}`;})()}</tr>`).join("")||'<tr><td colspan="14" style="color:#94a3b8">None</td></tr>';
 }
 document.addEventListener("click",e=>{const b=e.target.closest("#cgf button");if(b){cgk=b.dataset.cg;renderCG();return;}
  if(e.target.closest("a"))return; const tr=e.target.closest("#cgb tr.car");if(tr){cgOpen[tr.dataset.s]=!cgOpen[tr.dataset.s];renderCG();}});
