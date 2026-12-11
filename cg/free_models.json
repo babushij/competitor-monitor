@@ -874,5 +874,37 @@
   "d488",
   "d490",
   "d3108"
+ ],
+ "v3|BMW 5 Series 535i xDrive": [
+  "d1628",
+  "d2075"
+ ],
+ "v3|Ram ProMaster City Tradesman": [
+  "d2279",
+  "d2229",
+  "d3023"
+ ],
+ "v3|BMW X3 M40i": [
+  "d392",
+  "d2847"
+ ],
+ "v3|Lexus NX 300 Base": [
+  "d2616",
+  "d2294"
+ ],
+ "v3|Tesla Model Y Performance": [
+  "d3044",
+  "d2475",
+  "d2132"
+ ],
+ "v3|Tesla Model Y Long Range": [
+  "d3044",
+  "d2475",
+  "d2132"
+ ],
+ "v3|Jeep Cherokee Trailhawk": [
+  "d488",
+  "d490",
+  "d3108"
  ]
 }
