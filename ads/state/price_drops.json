@@ -232,5 +232,356 @@
   "previous": 20994,
   "new": 20694,
   "reduced": 300
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WA1LFAFP3BA046113",
+  "stock": "D251244",
+  "ymm": "2011 Audi Q5 2.0T quattro Premium Plus",
+  "previous": 8999,
+  "new": 8499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1G1ZG5ST2SF139501",
+  "stock": "D260118",
+  "ymm": "2025 Chevrolet Malibu RS",
+  "previous": 18499,
+  "new": 17999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBA4A7C54FD414623",
+  "stock": "D260484",
+  "ymm": "2015 BMW 4 Series 428i xDrive Gran Coupe",
+  "previous": 11499,
+  "new": 10999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1G1ZE5ST6GF285977",
+  "stock": "D260486R",
+  "ymm": "2016 Chevrolet Malibu LT",
+  "previous": 8499,
+  "new": 7999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1G1ZD5ST4JF248758",
+  "stock": "D260620R",
+  "ymm": "2018 Chevrolet Malibu LT",
+  "previous": 8999,
+  "new": 8499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JTKKU10469J035776",
+  "stock": "D260678",
+  "ymm": "2009 Scion xD Base",
+  "previous": 6999,
+  "new": 6499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1GCWGAFF3H1105757",
+  "stock": "D260539",
+  "ymm": "2017 Chevrolet Express 2500",
+  "previous": 12999,
+  "new": 12499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WAUENCF58KA076264",
+  "stock": "D260729",
+  "ymm": "2019 Audi A5 Sportback quattro Premium Plus 45 TFSI",
+  "previous": 18999,
+  "new": 18499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBA8E1C52JA180267",
+  "stock": "D260730",
+  "ymm": "2018 BMW 3 Series 330e iPerformance",
+  "previous": 12499,
+  "new": 11999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1G1PC5SB9E7289890",
+  "stock": "D260452",
+  "ymm": "2014 Chevrolet Cruze 1LT Auto",
+  "previous": 6499,
+  "new": 5999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WA1LGAFE3ED016060",
+  "stock": "D260789",
+  "ymm": "2014 Audi Q7 3.0T quattro Premium Plus",
+  "previous": 10499,
+  "new": 9999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBSBR93455PK08254",
+  "stock": "D21007",
+  "ymm": "2005 BMW M3 Base",
+  "previous": 15999,
+  "new": 15499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "5UXKR0C51J0X89135",
+  "stock": "D260787",
+  "ymm": "2018 BMW X5 xDrive35i",
+  "previous": 15499,
+  "new": 14999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JTKKU10418J030953",
+  "stock": "D260901",
+  "ymm": "2008 Scion xD Base",
+  "previous": 6499,
+  "new": 5999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "KL8CD6SAXMC743448",
+  "stock": "D260800",
+  "ymm": "2021 Chevrolet Spark 1LT CVT",
+  "previous": 9499,
+  "new": 8999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JF1GPAC66D2880296",
+  "stock": "D260907",
+  "ymm": "2013 Subaru Impreza 2.0i Premium",
+  "previous": 7499,
+  "new": 6999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WA1LGAFE7FD003670",
+  "stock": "D260945R",
+  "ymm": "2015 Audi Q7 3.0T quattro Premium Plus",
+  "previous": 10999,
+  "new": 10499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "KL4CJBSB3HB203785",
+  "stock": "D2600945R",
+  "ymm": "2017 Buick Encore Preferred II",
+  "previous": 11499,
+  "new": 10999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "YV4062PN0P1948931",
+  "stock": "D260943",
+  "ymm": "2023 Volvo XC90 B6 Plus Bright Theme 7P",
+  "previous": 25999,
+  "new": 25499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1FTFW1E85NFA54301",
+  "stock": "D260942",
+  "ymm": "2022 Ford F-150 XLT",
+  "previous": 33499,
+  "new": 32999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "3C6LRVDG0ME530853",
+  "stock": "D260929",
+  "ymm": "2021 Ram ProMaster 2500 159 WB",
+  "previous": 23999,
+  "new": 23499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1FMCU0GD1HUE69852",
+  "stock": "D460951R",
+  "ymm": "2017 Ford Escape SE",
+  "previous": 7499,
+  "new": 6999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBY33AW09PFP30805",
+  "stock": "D260961",
+  "ymm": "2023 BMW i4 M50 Gran Coupe",
+  "previous": 35499,
+  "new": 34999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "2FMPK4AP0GBB70214",
+  "stock": "D260930",
+  "ymm": "2016 Ford Edge Sport",
+  "previous": 9499,
+  "new": 8999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "2FTRX17293CA07347",
+  "stock": "D261029",
+  "ymm": "2003 Ford F-150 XLT",
+  "previous": 6999,
+  "new": 6499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JTKJF5C73B3000707",
+  "stock": "D261041",
+  "ymm": "2011 Scion tC Base",
+  "previous": 7999,
+  "new": 7499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "YV4A22PL2M1751611",
+  "stock": "D261050",
+  "ymm": "2021 Volvo XC90 T6 Inscription 7-Passenger",
+  "previous": 24499,
+  "new": 23999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1GYS4BEF0DR126392",
+  "stock": "D261060",
+  "ymm": "2013 Cadillac Escalade Luxury",
+  "previous": 13999,
+  "new": 13499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JTKJF5C79F3089978",
+  "stock": "D261105",
+  "ymm": "2015 Scion tC Base",
+  "previous": 8999,
+  "new": 8499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1GTHK23638F193231",
+  "stock": "D161054R",
+  "ymm": "2008 GMC Sierra 2500HD SLT",
+  "previous": 15999,
+  "new": 15499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "3N63M0YN6FK723805",
+  "stock": "D261033",
+  "ymm": "2015 Chevrolet City Express LS",
+  "previous": 11499,
+  "new": 10999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "5TDBK3EH0AS027992",
+  "stock": "D261117T",
+  "ymm": "2010 Toyota Highlander Base",
+  "previous": 5395,
+  "new": 4895,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBA3B5C52FP652773",
+  "stock": "D261131",
+  "ymm": "2015 BMW 3 Series 328i xDrive",
+  "previous": 10999,
+  "new": 10499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "KMHLM4DJ2SU171626",
+  "stock": "D261129",
+  "ymm": "2025 Hyundai ELANTRA Hybrid SEL Sport",
+  "previous": 21499,
+  "new": 20999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "2S3DA217X86111083",
+  "stock": "D261106",
+  "ymm": "2008 Suzuki XL7 Premium",
+  "previous": 10999,
+  "new": 9999,
+  "reduced": 1000
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "JF2SJAFCXGH462608",
+  "stock": "D261104",
+  "ymm": "2016 Subaru Forester 2.5i Premium",
+  "previous": 10499,
+  "new": 9999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "WBACH3342YLF71988",
+  "stock": "D261135",
+  "ymm": "2000 BMW Z3 2.8",
+  "previous": 10999,
+  "new": 10499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "1FMCU9GX3EUC84177",
+  "stock": "D261154",
+  "ymm": "2014 Ford Escape SE",
+  "previous": 8999,
+  "new": 8499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-13",
+  "vin": "5UXTR9C57KLP90752",
+  "stock": "D261202",
+  "ymm": "2019 BMW X3 xDrive30i",
+  "previous": 15999,
+  "new": 15499,
+  "reduced": 500
  }
 ]
