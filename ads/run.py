@@ -15,11 +15,10 @@ DRY_RUN = True
 TODAY = datetime.datetime.now(ZoneInfo("America/New_York")).date()
 STATE = ROOT / "ads" / "state"
 FEATURES = [("apple carplay", "Apple CarPlay"), ("android auto", "Android Auto"), ("third row", "Third-row seating"),
-    ("leather", "Leather seats"), ("heated front seat", "Heated seats"), ("navigation", "Navigation"),
+    ("leather seats", "Leather seats"), ("leather-trimmed seats", "Leather seats"), ("leather upholstery", "Leather seats"), ("heated front seat", "Heated seats"), ("heated driver seat", "Heated seats"), ("navigation", "Navigation"),
     ("moonroof", "Sunroof"), ("sunroof", "Sunroof"), ("remote start", "Remote start"), ("adaptive cruise", "Adaptive cruise"),
-    ("blind spot", "Blind-spot monitoring"), ("four wheel drive", "4WD"), ("4wd", "4WD"), ("all wheel drive", "AWD"),
-    ("awd", "AWD"), ("backup camera", "Backup camera"), ("rearview camera", "Backup camera"), ("bluetooth", "Bluetooth"),
-    ("tow", "Towing package")]
+    ("blind spot", "Blind-spot monitoring"), ("four wheel drive", "4WD"), ("all wheel drive", "AWD"), ("backup camera", "Backup camera"), ("rearview camera", "Backup camera"), ("bluetooth", "Bluetooth"),
+    ("towing package", "Towing package"), ("trailer hitch", "Trailer hitch")]
 
 def check(page, c):
     """Open the car's page: still listed? gallery photo count, advertised price, highlights."""
