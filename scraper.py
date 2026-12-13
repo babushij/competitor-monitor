@@ -453,19 +453,20 @@ def scrape_mine(page):
     print(f"Mine: {len(out)} cars, {sum(1 for c in out.values() if c['stock'].startswith('A'))} A-stock")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-with sync_playwright() as p:
-    browser = p.chromium.launch()
-    def fresh():
-        return browser.new_context(user_agent=UA, viewport={"width":1366,"height":900}, ignore_https_errors=True).new_page()
-    for key, d in DEALERS.items():
-        page = fresh()           # own tab per dealer so one site's error can't break the next
-        try: update(key, d["name"], scrape(page, d, key))
-        except Exception as e: print(f"{d['name']} FAILED: {e}")
-        finally: page.context.close()
-    page = fresh()
-    try: scrape_mine(page)
-    except Exception as e: print("mine FAILED", e)
-    finally: page.context.close()
-    page = fresh()
-    try: verify_sold(page)
-    except Exception as e: print("verify FAILED", e)
+if __name__ == "__main__":   # lets ads/run.py reuse the parsers without running every scrape
+  with sync_playwright() as p:
+      browser = p.chromium.launch()
+      def fresh():
+          return browser.new_context(user_agent=UA, viewport={"width":1366,"height":900}, ignore_https_errors=True).new_page()
+      for key, d in DEALERS.items():
+          page = fresh()           # own tab per dealer so one site's error can't break the next
+          try: update(key, d["name"], scrape(page, d, key))
+          except Exception as e: print(f"{d['name']} FAILED: {e}")
+          finally: page.context.close()
+      page = fresh()
+      try: scrape_mine(page)
+      except Exception as e: print("mine FAILED", e)
+      finally: page.context.close()
+      page = fresh()
+      try: verify_sold(page)
+      except Exception as e: print("verify FAILED", e)

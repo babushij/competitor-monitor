@@ -1,0 +1,192 @@
+[
+ {
+  "date": "2026-12-04",
+  "vin": "1C4HJXFN5JW196558",
+  "stock": "A240829",
+  "ymm": "2018 Jeep Wrangler Unlimited Rubicon",
+  "previous": 26994,
+  "new": 25994,
+  "reduced": 1000,
+  "last_drop": "2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "vin": "1C4NJPFA2HD204038",
+  "stock": "A260508T",
+  "ymm": "2017 Jeep Patriot Latitude",
+  "previous": 6494,
+  "new": 5894,
+  "reduced": 600,
+  "last_drop": "2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "vin": "1GTN1LEC4HZ102867",
+  "stock": "A260811",
+  "ymm": "2017 GMC Sierra 1500 Base",
+  "previous": 10990,
+  "new": 9994,
+  "reduced": 996,
+  "last_drop": "2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "vin": "4T1C11AK3RU863425",
+  "stock": "A260814",
+  "ymm": "2024 Toyota Camry LE",
+  "previous": 23994,
+  "new": 22994,
+  "reduced": 1000,
+  "last_drop": "2026-12-04"
+ },
+ {
+  "date": "2026-12-04",
+  "vin": "KNDJP3A59G7346870",
+  "stock": "A260824",
+  "ymm": "2016 Kia Soul +",
+  "previous": 7994,
+  "new": 7494,
+  "reduced": 500,
+  "last_drop": "2026-12-04"
+ },
+ {
+  "date": "2026-12-08",
+  "vin": "2G1FE1E31E9268291",
+  "stock": "A230625",
+  "ymm": "2014 Chevrolet Camaro LS",
+  "previous": 10494,
+  "new": 9994,
+  "reduced": 500,
+  "last_drop": "2026-12-08"
+ },
+ {
+  "date": "2026-12-08",
+  "vin": "KL77LHE25RC244685",
+  "stock": "A260219",
+  "ymm": "2024 Chevrolet Trax LT",
+  "previous": 17894,
+  "new": 17194,
+  "reduced": 700,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-10",
+  "vin": "WBAJA7C53JWA74058",
+  "stock": "A241049",
+  "ymm": "2018 BMW 5 Series 530i xDrive",
+  "previous": 14994,
+  "new": 14494,
+  "reduced": 500,
+  "last_drop": "2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "vin": "1GNSKNKD1MR216478",
+  "stock": "A261006",
+  "ymm": "2021 Chevrolet Tahoe LT",
+  "previous": 26994,
+  "new": 26494,
+  "reduced": 500,
+  "last_drop": "2026-12-10"
+ },
+ {
+  "date": "2026-12-10",
+  "vin": "3N8AP6DB2SL324060",
+  "stock": "A261135",
+  "ymm": "2025 Nissan Kicks SR",
+  "previous": 20994,
+  "new": 20494,
+  "reduced": 500,
+  "last_drop": "2026-12-10"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "MAJ3S2FE2MC397369",
+  "stock": "A250516",
+  "ymm": "2021 Ford EcoSport S",
+  "previous": 9994,
+  "new": 9594,
+  "reduced": 400,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "5XXG64J25NG095147",
+  "stock": "A250621",
+  "ymm": "2022 Kia K5 GT-Line",
+  "previous": 20994,
+  "new": 19994,
+  "reduced": 1000,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "1C4RJFBG6MC646598",
+  "stock": "A250720",
+  "ymm": "2021 Jeep Grand Cherokee Limited",
+  "previous": 16994,
+  "new": 16494,
+  "reduced": 500,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "2HGFE2F59NH534368",
+  "stock": "A260608",
+  "ymm": "2022 Honda Civic Sport",
+  "previous": 20494,
+  "new": 20294,
+  "reduced": 200,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "1FTEW1EBXNKE64770",
+  "stock": "A260813",
+  "ymm": "2022 Ford F-150 XLT",
+  "previous": 22444,
+  "new": 21994,
+  "reduced": 450,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "1GCHSCEA9N1250239",
+  "stock": "A260937",
+  "ymm": "2022 Chevrolet Colorado LT",
+  "previous": 15394,
+  "new": 14994,
+  "reduced": 400,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "5N1AT2MV6KC770262",
+  "stock": "A261021",
+  "ymm": "2019 Nissan Rogue SV",
+  "previous": 9994,
+  "new": 9494,
+  "reduced": 500,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "1FMCU0GDXHUD52416",
+  "stock": "A261127",
+  "ymm": "2017 Ford Escape SE",
+  "previous": 8894,
+  "new": 7994,
+  "reduced": 900,
+  "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-11",
+  "vin": "5YFB4MDE6TP381101",
+  "stock": "A261137",
+  "ymm": "2026 Toyota Corolla LE",
+  "previous": 20994,
+  "new": 20694,
+  "reduced": 300,
+  "last_drop": "2026-12-11"
+ }
+]
