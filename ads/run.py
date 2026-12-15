@@ -1,7 +1,7 @@
 """Daily ad engine run (DRY RUN: posts nothing, connects nothing).
 1) refresh own inventory (scraper.scrape_mine)  2) snapshot + price history + price-drop queue
 3) check today's picks on the website (listed, photos, price)  4) write ads/preview.md with today's 5 and the next 6 days."""
-import json, re, sys, copy, datetime, pathlib, shutil, tempfile
+import json, re, sys, time, copy, datetime, pathlib, shutil, tempfile
 from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "ads"))
@@ -39,15 +39,23 @@ def check(page, c):
     return {"listed": listed, "photos": photos, "ad_price": shown or ad, "fee": FEE, "features": feats[:5], "price_note": PRICE_NOTE}
 
 def main():
+    prev = ROOT / "ads" / "preview.md"
+    if prev.exists() and TODAY.strftime('%a %b %-d, %Y') in prev.read_text().splitlines()[0]:
+        print("Today's run already done; nothing to do"); return   # backup schedule slots skip once a run succeeded
     e = Engine(STATE)
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_context(user_agent=scraper.UA, viewport={"width": 1366, "height": 900}, ignore_https_errors=True).new_page()
-        scraper.scrape_mine(page)
-        mine = json.loads((ROOT / "docs/data/mine.json").read_text())
-        fresh = [c for c in mine.values() if c.get("last_seen") == scraper.TODAY]
-        if len(fresh) < 0.5 * len(mine):
-            print("Inventory read failed today; keeping yesterday's state, no picks"); return
+        for attempt in range(1, 4):            # the site sometimes loads no cards; try 3 times, 5 minutes apart
+            scraper.scrape_mine(page)
+            mine = json.loads((ROOT / "docs/data/mine.json").read_text())
+            fresh = [c for c in mine.values() if c.get("last_seen") == scraper.TODAY]
+            if len(fresh) >= 0.5 * len(mine): break
+            print(f"Inventory read failed (try {attempt} of 3)")
+            if attempt < 3: time.sleep(300)
+        else:
+            browser.close()
+            sys.exit("Inventory read failed 3 times; keeping yesterday's state, no picks")   # red run, so it gets noticed
         e.ingest({v: c for v, c in mine.items() if c.get("last_seen") == scraper.TODAY}, TODAY.isoformat())
         # today's picks, each checked on the website first
         details, picks = {}, []

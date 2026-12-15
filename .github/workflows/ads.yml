@@ -1,6 +1,9 @@
 name: ads (dry run)
 on:
-  schedule: [{cron: "0 11 * * *"}]   # every day, 6 AM Eastern
+  schedule:   # 6 AM Eastern, with 8 AM and 11 AM backups; a backup skips once a run has succeeded that day
+    - cron: "0 11 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: repo-write, cancel-in-progress: false}
