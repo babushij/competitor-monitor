@@ -35,7 +35,7 @@
   "my_market": 7262,
   "my_rating": "OVERPRICED",
   "my_url": "https://www.cargurus.com/details/315800106",
-  "days": 1869,
+  "days": 1872,
   "my_below": -1732
  },
  {
@@ -86,7 +86,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/342174824",
-  "days": 1509
+  "days": 1512
  },
  {
   "stock": "A220610",
@@ -123,7 +123,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/332492477",
-  "days": 1641
+  "days": 1644
  },
  {
   "stock": "A220629",
@@ -173,7 +173,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/333018516",
-  "days": 1634
+  "days": 1637
  },
  {
   "stock": "A220630",
@@ -223,7 +223,7 @@
   "my_market": 10157,
   "my_rating": "OVERPRICED",
   "my_url": "https://www.cargurus.com/details/361286819",
-  "days": 1252,
+  "days": 1255,
   "my_below": -1837,
   "price_to_match_1": 9071,
   "drop_needed": 2923
@@ -288,7 +288,7 @@
   "my_market": 26657,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/458469135",
-  "days": 93,
+  "days": 96,
   "my_below": 1663,
   "price_to_match_1": 25774,
   "drop_needed": -780
@@ -316,6 +316,18 @@
     "mine": false
    },
    {
+    "dealer": "Savvy Auto Sales",
+    "city": "Columbus, OH",
+    "year": 2017,
+    "trim": "Work Truck Extended Cab LB 4WD",
+    "miles": 111593,
+    "price": 12972.0,
+    "market": 14703,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466664119",
+    "mine": false
+   },
+   {
     "dealer": "Automotive Connection",
     "city": "Fairfield, OH",
     "year": 2018,
@@ -326,18 +338,6 @@
     "rating": "NA",
     "url": "https://www.cargurus.com/details/343810267",
     "mine": true
-   },
-   {
-    "dealer": "Savvy Auto Sales",
-    "city": "Columbus, OH",
-    "year": 2017,
-    "trim": "Work Truck Extended Cab LB 4WD",
-    "miles": 111593,
-    "price": null,
-    "market": 14703,
-    "rating": "NA",
-    "url": "https://www.cargurus.com/details/466664119",
-    "mine": false
    }
   ],
   "top_dealer": "PureDrive",
@@ -348,12 +348,12 @@
   "top_url": "https://www.cargurus.com/details/463146696",
   "top_miles": 107931,
   "top_below": 164,
-  "position": 2,
+  "position": 3,
   "cg_price": 13994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/343810267",
-  "days": 1487
+  "days": 1490
  },
  {
   "stock": "A220814",
@@ -362,21 +362,9 @@
   "miles": 34818,
   "my_price": 31395,
   "trim_used": "LIMITED",
-  "matches": 3,
-  "competitors": 2,
+  "matches": 2,
+  "competitors": 1,
   "top3": [
-   {
-    "dealer": "Jeff Wyler Toyota of Clarksville",
-    "city": "Clarksville, IN",
-    "year": 2020,
-    "trim": "Limited AWD",
-    "miles": 34817,
-    "price": 21656.0,
-    "market": 24176,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/463036230",
-    "mine": false
-   },
    {
     "dealer": "Andy Mohr Chrysler Dodge Jeep Ram",
     "city": "Indianapolis, IN",
@@ -402,20 +390,20 @@
     "mine": true
    }
   ],
-  "top_dealer": "Jeff Wyler Toyota of Clarksville",
-  "top_city": "Clarksville, IN",
-  "top_price": 21656.0,
-  "top_market": 24176,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/463036230",
-  "top_miles": 34817,
-  "top_below": 2520,
-  "position": 3,
+  "top_dealer": "Andy Mohr Chrysler Dodge Jeep Ram",
+  "top_city": "Indianapolis, IN",
+  "top_price": 24755.0,
+  "top_market": 24443,
+  "top_rating": "FAIR_PRICE",
+  "top_url": "https://www.cargurus.com/details/449646435",
+  "top_miles": 29409,
+  "top_below": -312,
+  "position": 2,
   "cg_price": 31395.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/432091644",
-  "days": 398
+  "days": 401
  },
  {
   "stock": "A230230",
@@ -452,7 +440,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/350815422",
-  "days": 1387
+  "days": 1390
  },
  {
   "stock": "A230519",
@@ -461,33 +449,9 @@
   "miles": 101553,
   "my_price": 18994,
   "trim_used": "XLT SUPERCREW",
-  "matches": 26,
-  "competitors": 25,
+  "matches": 24,
+  "competitors": 23,
   "top3": [
-   {
-    "dealer": "Dobbs Hyundai of Columbus",
-    "city": "Columbus, OH",
-    "year": 2018,
-    "trim": "XLT SuperCrew 4WD",
-    "miles": 106956,
-    "price": 18971.0,
-    "market": 21196,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/462374382",
-    "mine": false
-   },
-   {
-    "dealer": "Bill Gaddis Chrysler Dodge Jeep Ram",
-    "city": "Muncie, IN",
-    "year": 2018,
-    "trim": "XLT SuperCrew 4WD",
-    "miles": 93460,
-    "price": 23495.0,
-    "market": 24239,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466100930",
-    "mine": false
-   },
    {
     "dealer": "Toyota of Madison",
     "city": "Madison, IN",
@@ -499,25 +463,49 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465806432",
     "mine": false
+   },
+   {
+    "dealer": "Tim Short AutoPlaza",
+    "city": "Lexington, KY",
+    "year": 2018,
+    "trim": "XLT SuperCrew 4WD",
+    "miles": 102030,
+    "price": 20988.0,
+    "market": 22699,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/460199770",
+    "mine": false
+   },
+   {
+    "dealer": "Indy Auto Man - Westfield",
+    "city": "Westfield, IN",
+    "year": 2018,
+    "trim": "XLT SuperCrew 4WD",
+    "miles": 95469,
+    "price": 21995.0,
+    "market": 23310,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466360592",
+    "mine": false
    }
   ],
-  "top_dealer": "Dobbs Hyundai of Columbus",
-  "top_city": "Columbus, OH",
-  "top_price": 18971.0,
-  "top_market": 21196,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/462374382",
-  "top_miles": 106956,
-  "top_below": 2225,
-  "position": 19,
+  "top_dealer": "Toyota of Madison",
+  "top_city": "Madison, IN",
+  "top_price": 22540.0,
+  "top_market": 23592,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/465806432",
+  "top_miles": 100999,
+  "top_below": 1052,
+  "position": 15,
   "cg_price": 18994.0,
   "my_market": 19720,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/357163562",
-  "days": 1305,
+  "days": 1308,
   "my_below": 726,
-  "price_to_match_1": 17495,
-  "drop_needed": 1499
+  "price_to_match_1": 18668,
+  "drop_needed": 326
  },
  {
   "stock": "A230523",
@@ -542,6 +530,18 @@
     "mine": true
    },
    {
+    "dealer": "Forman Auto Sales",
+    "city": "Franklin, OH",
+    "year": 2018,
+    "trim": "2500 RWD",
+    "miles": 121012,
+    "price": 16294.0,
+    "market": 17023,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/454409858",
+    "mine": false
+   },
+   {
     "dealer": "Mike Albert Sales & Service",
     "city": "Cincinnati, OH",
     "year": 2019,
@@ -551,18 +551,6 @@
     "market": 15000,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/459102932",
-    "mine": false
-   },
-   {
-    "dealer": "Prestige Motors",
-    "city": "Lexington, KY",
-    "year": 2018,
-    "trim": "2500 RWD",
-    "miles": 108502,
-    "price": 12995.0,
-    "market": 14890,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466577686",
     "mine": false
    }
   ],
@@ -579,7 +567,7 @@
   "my_market": 14855,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/365818998",
-  "days": 1196,
+  "days": 1199,
   "my_below": 2861
  },
  {
@@ -618,7 +606,7 @@
   "my_market": 20183,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/363739798",
-  "days": 1221,
+  "days": 1224,
   "my_below": 1189
  },
  {
@@ -681,7 +669,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/364839327",
-  "days": 1207
+  "days": 1210
  },
  {
   "stock": "A220420",
@@ -690,8 +678,8 @@
   "miles": 81787,
   "my_price": 12994,
   "trim_used": "SE",
-  "matches": 5,
-  "competitors": 4,
+  "matches": 6,
+  "competitors": 5,
   "top3": [
    {
     "dealer": "AVJ Auto Enterprise LLC",
@@ -711,22 +699,22 @@
     "year": 2018,
     "trim": "SE",
     "miles": 73901,
-    "price": 8799.0,
+    "price": 8794.0,
     "market": 9366,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/455799899",
     "mine": false
    },
    {
-    "dealer": "iAuto",
-    "city": "Cincinnati, OH",
+    "dealer": "Great Lakes Honda of Fishers",
+    "city": "Fishers, IN",
     "year": 2017,
     "trim": "SE",
-    "miles": 74913,
-    "price": 8695.0,
-    "market": 9104,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/412144515",
+    "miles": 80068,
+    "price": 7997.0,
+    "market": 8914,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466794745",
     "mine": false
    }
   ],
@@ -738,12 +726,12 @@
   "top_url": "https://www.cargurus.com/details/466132352",
   "top_miles": 73000,
   "top_below": 2776,
-  "position": 4,
+  "position": 5,
   "cg_price": 12994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/365106068",
-  "days": 1204
+  "days": 1207
  },
  {
   "stock": "A230833",
@@ -780,7 +768,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/365464101",
-  "days": 1199
+  "days": 1202
  },
  {
   "stock": "A231112",
@@ -798,7 +786,7 @@
     "year": 2019,
     "trim": "Sport 4WD",
     "miles": 36737,
-    "price": 13975.0,
+    "price": 13646.0,
     "market": 14745,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/463939781",
@@ -809,8 +797,8 @@
     "city": "Saint Marys, OH",
     "year": 2020,
     "trim": "Sport 4WD",
-    "miles": 54013,
-    "price": 13864.0,
+    "miles": 54179,
+    "price": 13777.0,
     "market": 15174,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/463640960",
@@ -831,21 +819,21 @@
   ],
   "top_dealer": "Performance Honda",
   "top_city": "Fairfield, OH",
-  "top_price": 13975.0,
+  "top_price": 13646.0,
   "top_market": 14745,
   "top_rating": "GOOD_PRICE",
   "top_url": "https://www.cargurus.com/details/463939781",
   "top_miles": 36737,
-  "top_below": 770,
+  "top_below": 1099,
   "position": 3,
   "cg_price": 12494.0,
   "my_market": 14396,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/418116613",
-  "days": 557,
+  "days": 560,
   "my_below": 1902,
-  "price_to_match_1": 13626,
-  "drop_needed": -1132
+  "price_to_match_1": 13297,
+  "drop_needed": -803
  },
  {
   "stock": "A221101",
@@ -854,8 +842,8 @@
   "miles": 95050,
   "my_price": 8994,
   "trim_used": "328I SEDAN",
-  "matches": 3,
-  "competitors": 2,
+  "matches": 4,
+  "competitors": 3,
   "top3": [
    {
     "dealer": "Car Planet",
@@ -882,16 +870,16 @@
     "mine": false
    },
    {
-    "dealer": "Automotive Connection",
-    "city": "Fairfield, OH",
-    "year": 2012,
-    "trim": "328i Sedan RWD",
-    "miles": 95050,
-    "price": 8994.0,
-    "market": 8090,
-    "rating": "POOR_PRICE",
-    "url": "https://www.cargurus.com/details/372778940",
-    "mine": true
+    "dealer": "Make A Deal Auto Sales",
+    "city": "Jeffersonville, IN",
+    "year": 2011,
+    "trim": "328i xDrive Sedan AWD",
+    "miles": 87294,
+    "price": 8995.0,
+    "market": 8666,
+    "rating": "NA",
+    "url": "https://www.cargurus.com/details/466857810",
+    "mine": false
    }
   ],
   "top_dealer": "Car Planet",
@@ -902,12 +890,12 @@
   "top_url": "https://www.cargurus.com/details/463329998",
   "top_miles": 98112,
   "top_below": 730,
-  "position": 3,
+  "position": 4,
   "cg_price": 8994.0,
   "my_market": 8090,
   "my_rating": "POOR_PRICE",
   "my_url": "https://www.cargurus.com/details/372778940",
-  "days": 1108,
+  "days": 1111,
   "my_below": -904,
   "price_to_match_1": 7360,
   "drop_needed": 1634
@@ -948,7 +936,7 @@
   "my_market": 11232,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/368380857",
-  "days": 1164,
+  "days": 1167,
   "my_below": 233
  },
  {
@@ -986,7 +974,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/376044638",
-  "days": 1064
+  "days": 1067
  },
  {
   "stock": "A240548",
@@ -1003,7 +991,7 @@
     "city": "Cincinnati, OH",
     "year": 2021,
     "trim": "Rubicon 4WD",
-    "miles": 32333,
+    "miles": 32334,
     "price": 23900.0,
     "market": 27127,
     "rating": "GREAT_PRICE",
@@ -1016,7 +1004,7 @@
     "year": 2022,
     "trim": "Rubicon 4WD",
     "miles": 18567,
-    "price": 25086.0,
+    "price": 24837.0,
     "market": 28351,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/444021502",
@@ -1027,8 +1015,8 @@
     "city": "Indianapolis, IN",
     "year": 2022,
     "trim": "Rubicon 4WD",
-    "miles": 30630,
-    "price": 27078.0,
+    "miles": 30659,
+    "price": 27560.0,
     "market": 27064,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/461071988",
@@ -1041,14 +1029,14 @@
   "top_market": 27127,
   "top_rating": "GREAT_PRICE",
   "top_url": "https://www.cargurus.com/details/466206389",
-  "top_miles": 32333,
+  "top_miles": 32334,
   "top_below": 3227,
   "position": 4,
   "cg_price": 35494.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/387141077",
-  "days": 927
+  "days": 930
  },
  {
   "stock": "A220918",
@@ -1085,7 +1073,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/388888289",
-  "days": 907
+  "days": 910
  },
  {
   "stock": "A240307",
@@ -1122,7 +1110,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/389664762",
-  "days": 896
+  "days": 899
  },
  {
   "stock": "A240903",
@@ -1160,7 +1148,7 @@
   "my_market": 20725,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/395232475",
-  "days": 828,
+  "days": 831,
   "my_below": 731
  },
  {
@@ -1198,7 +1186,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/395891818",
-  "days": 821
+  "days": 824
  },
  {
   "stock": "A241033",
@@ -1235,7 +1223,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/461442719",
-  "days": 60
+  "days": 63
  },
  {
   "stock": "A241049",
@@ -1297,7 +1285,7 @@
   "my_market": 15387,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/429005804",
-  "days": 433,
+  "days": 436,
   "my_below": 893,
   "price_to_match_1": 14475,
   "drop_needed": 19
@@ -1362,7 +1350,7 @@
   "my_market": 9716,
   "my_rating": "POOR_PRICE",
   "my_url": "https://www.cargurus.com/details/401247917",
-  "days": 757,
+  "days": 760,
   "my_below": -1278,
   "price_to_match_1": 9428,
   "drop_needed": 1566
@@ -1415,7 +1403,7 @@
   "my_market": 19147,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/421032431",
-  "days": 523,
+  "days": 526,
   "my_below": 2153,
   "price_to_match_1": 17820,
   "drop_needed": -826
@@ -1468,7 +1456,7 @@
   "my_market": 10458,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/411758768",
-  "days": 630,
+  "days": 633,
   "my_below": 964
  },
  {
@@ -1531,7 +1519,7 @@
   "my_market": 16700,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/458251526",
-  "days": 97,
+  "days": 100,
   "my_below": 706,
   "price_to_match_1": 14657,
   "drop_needed": 1337
@@ -1543,8 +1531,8 @@
   "miles": 109024,
   "my_price": 11994,
   "trim_used": "XLT",
-  "matches": 13,
-  "competitors": 12,
+  "matches": 14,
+  "competitors": 13,
   "top3": [
    {
     "dealer": "True Value Motors LLC",
@@ -1596,7 +1584,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/412880001",
-  "days": 618
+  "days": 621
  },
  {
   "stock": "A250433",
@@ -1658,7 +1646,7 @@
   "my_market": 11403,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/414496801",
-  "days": 598,
+  "days": 601,
   "my_below": 1909
  },
  {
@@ -1697,7 +1685,7 @@
   "my_market": 20997,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/415847593",
-  "days": 584,
+  "days": 587,
   "my_below": 3003
  },
  {
@@ -1736,7 +1724,7 @@
   "my_market": 11052,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/418828594",
-  "days": 549,
+  "days": 552,
   "my_below": 1058
  },
  {
@@ -1750,15 +1738,15 @@
   "competitors": 15,
   "top3": [
    {
-    "dealer": "Crace Auto",
-    "city": "Greenwood, IN",
-    "year": 2020,
-    "trim": "LX FWD",
-    "miles": 74225,
-    "price": 11250.0,
-    "market": 13635,
+    "dealer": "Auto Boutique - Columbus",
+    "city": "Columbus, OH",
+    "year": 2019,
+    "trim": "Base FWD",
+    "miles": 61830,
+    "price": 9545.0,
+    "market": 12315,
     "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/461851980",
+    "url": "https://www.cargurus.com/details/466528015",
     "mine": false
    },
    {
@@ -1786,20 +1774,20 @@
     "mine": false
    }
   ],
-  "top_dealer": "Crace Auto",
-  "top_city": "Greenwood, IN",
-  "top_price": 11250.0,
-  "top_market": 13635,
+  "top_dealer": "Auto Boutique - Columbus",
+  "top_city": "Columbus, OH",
+  "top_price": 9545.0,
+  "top_market": 12315,
   "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/461851980",
-  "top_miles": 74225,
-  "top_below": 2385,
+  "top_url": "https://www.cargurus.com/details/466528015",
+  "top_miles": 61830,
+  "top_below": 2770,
   "position": 12,
   "cg_price": 10994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/418828589",
-  "days": 549
+  "days": 552
  },
  {
   "stock": "A250621",
@@ -1836,15 +1824,15 @@
     "mine": false
    },
    {
-    "dealer": "Coughlin Kia of Dublin",
-    "city": "Dublin, OH",
-    "year": 2023,
+    "dealer": "Indy Auto Man",
+    "city": "Indianapolis, IN",
+    "year": 2022,
     "trim": "GT-Line FWD",
-    "miles": 54775,
-    "price": 21900.0,
-    "market": 22852,
+    "miles": 65773,
+    "price": 19500.0,
+    "market": 20216,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/463257192",
+    "url": "https://www.cargurus.com/details/466505163",
     "mine": false
    }
   ],
@@ -1861,7 +1849,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/418828582",
-  "days": 549
+  "days": 552
  },
  {
   "stock": "A250707",
@@ -1923,7 +1911,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/421200697",
-  "days": 521
+  "days": 524
  },
  {
   "stock": "A250720",
@@ -1948,6 +1936,18 @@
     "mine": true
    },
    {
+    "dealer": "Indy Auto Man",
+    "city": "Indianapolis, IN",
+    "year": 2021,
+    "trim": "Limited 4WD",
+    "miles": 98361,
+    "price": 18210.0,
+    "market": 19070,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/450618544",
+    "mine": false
+   },
+   {
     "dealer": "Cronin Chrysler Dodge Jeep RAM",
     "city": "Lebanon, OH",
     "year": 2020,
@@ -1957,18 +1957,6 @@
     "market": 18143,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465286899",
-    "mine": false
-   },
-   {
-    "dealer": "CarMax Columbus Sawmill",
-    "city": "Columbus, OH",
-    "year": 2021,
-    "trim": "Limited 4WD",
-    "miles": 83861,
-    "price": 19998.0,
-    "market": 21060,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/464480152",
     "mine": false
    }
   ],
@@ -1985,7 +1973,7 @@
   "my_market": 18994,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/422373993",
-  "days": 507,
+  "days": 510,
   "my_below": 2500
  },
  {
@@ -2011,6 +1999,18 @@
     "mine": false
    },
    {
+    "dealer": "Beechmont Ford Inc.",
+    "city": "Cincinnati, OH",
+    "year": 2021,
+    "trim": "SE FWD",
+    "miles": 21036,
+    "price": 15989.0,
+    "market": 17097,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/465991363",
+    "mine": false
+   },
+   {
     "dealer": "Kerns Ford Lincoln and Truck Center",
     "city": "Saint Marys, OH",
     "year": 2020,
@@ -2020,18 +2020,6 @@
     "market": 14281,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465240580",
-    "mine": false
-   },
-   {
-    "dealer": "Beechmont Ford Inc.",
-    "city": "Cincinnati, OH",
-    "year": 2021,
-    "trim": "SE FWD",
-    "miles": 21036,
-    "price": 16699.0,
-    "market": 17097,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/465991363",
     "mine": false
    }
   ],
@@ -2048,7 +2036,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/422373995",
-  "days": 507
+  "days": 510
  },
  {
   "stock": "A250731",
@@ -2057,8 +2045,8 @@
   "miles": 27364,
   "my_price": 19894,
   "trim_used": "2.5 SL",
-  "matches": 12,
-  "competitors": 11,
+  "matches": 13,
+  "competitors": 12,
   "top3": [
    {
     "dealer": "Auto Boutique - Columbus",
@@ -2085,15 +2073,15 @@
     "mine": false
    },
    {
-    "dealer": "Unlimited Motors - Westfield",
-    "city": "Westfield, IN",
-    "year": 2023,
+    "dealer": "Craig and Landreth Clarksville",
+    "city": "Clarksville, IN",
+    "year": 2024,
     "trim": "2.5 SL FWD",
-    "miles": 28792,
-    "price": 20695.0,
-    "market": 21694,
+    "miles": 33039,
+    "price": 21800.0,
+    "market": 23004,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/460572382",
+    "url": "https://www.cargurus.com/details/455901435",
     "mine": false
    }
   ],
@@ -2105,12 +2093,12 @@
   "top_url": "https://www.cargurus.com/details/462220263",
   "top_miles": 34839,
   "top_below": 3315,
-  "position": 8,
+  "position": 9,
   "cg_price": 19894.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/423509487",
-  "days": 494
+  "days": 497
  },
  {
   "stock": "A250820",
@@ -2160,7 +2148,7 @@
   "my_market": 8483,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/421262124",
-  "days": 520,
+  "days": 523,
   "my_below": 489
  },
  {
@@ -2198,7 +2186,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/429323887",
-  "days": 429
+  "days": 432
  },
  {
   "stock": "A251003R",
@@ -2235,7 +2223,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/429431445",
-  "days": 428
+  "days": 431
  },
  {
   "stock": "A251005R",
@@ -2265,7 +2253,7 @@
     "year": 2022,
     "trim": "GT-Line FWD",
     "miles": 60106,
-    "price": 19381.0,
+    "price": 18998.0,
     "market": 20804,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/464302002",
@@ -2297,7 +2285,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/429857373",
-  "days": 423
+  "days": 426
  },
  {
   "stock": "A251024",
@@ -2306,8 +2294,8 @@
   "miles": 63281,
   "my_price": 28994,
   "trim_used": "SR V6 DOUBLE CAB",
-  "matches": 4,
-  "competitors": 3,
+  "matches": 5,
+  "competitors": 4,
   "top3": [
    {
     "dealer": "Savvy Auto Sales",
@@ -2334,15 +2322,15 @@
     "mine": true
    },
    {
-    "dealer": "Jeff Wyler Eastgate Chevrolet",
-    "city": "Batavia, OH",
+    "dealer": "Cincy AutoMall",
+    "city": "Fairfield, OH",
     "year": 2022,
     "trim": "SR V6 Double Cab 4WD",
-    "miles": 59681,
-    "price": 40976.0,
-    "market": 32971,
-    "rating": "OUTLIER",
-    "url": "https://www.cargurus.com/details/465490709",
+    "miles": 66784,
+    "price": 29900.0,
+    "market": 31470,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466814836",
     "mine": false
    }
   ],
@@ -2359,7 +2347,7 @@
   "my_market": 31341,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/448392546",
-  "days": 207,
+  "days": 210,
   "my_below": 2347,
   "price_to_match_1": 29020,
   "drop_needed": -26
@@ -2400,7 +2388,7 @@
   "my_market": 25122,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/431697956",
-  "days": 402,
+  "days": 405,
   "my_below": 1628
  },
  {
@@ -2439,7 +2427,7 @@
   "my_market": 21774,
   "my_rating": "POOR_PRICE",
   "my_url": "https://www.cargurus.com/details/431697953",
-  "days": 402,
+  "days": 405,
   "my_below": -720
  },
  {
@@ -2449,8 +2437,8 @@
   "miles": 22870,
   "my_price": 16494,
   "trim_used": "SV",
-  "matches": 1,
-  "competitors": 0,
+  "matches": 2,
+  "competitors": 1,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -2463,6 +2451,18 @@
     "rating": "NA",
     "url": "https://www.cargurus.com/details/432172624",
     "mine": true
+   },
+   {
+    "dealer": "DriveTime of West Columbus",
+    "city": "Columbus, OH",
+    "year": 2020,
+    "trim": "SV AWD",
+    "miles": 23092,
+    "price": 20295.0,
+    "market": 18766,
+    "rating": "POOR_PRICE",
+    "url": "https://www.cargurus.com/details/466744282",
+    "mine": false
    }
   ],
   "top_dealer": "Automotive Connection",
@@ -2477,7 +2477,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/432172624",
-  "days": 396
+  "days": 399
  },
  {
   "stock": "A251116",
@@ -2539,7 +2539,7 @@
   "my_market": 23294,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/432844097",
-  "days": 388,
+  "days": 391,
   "my_below": 800,
   "price_to_match_1": 21104,
   "drop_needed": 1390
@@ -2555,6 +2555,18 @@
   "competitors": 1,
   "top3": [
    {
+    "dealer": "Prestige Motor Sales",
+    "city": "Maineville, OH",
+    "year": 2012,
+    "trim": "xDrive35i",
+    "miles": 140738,
+    "price": 6500.0,
+    "market": 7524,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/462876721",
+    "mine": false
+   },
+   {
     "dealer": "Automotive Connection",
     "city": "Fairfield, OH",
     "year": 2011,
@@ -2565,35 +2577,25 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/439223082",
     "mine": true
-   },
-   {
-    "dealer": "Prestige Motor Sales",
-    "city": "Maineville, OH",
-    "year": 2012,
-    "trim": "xDrive35i",
-    "miles": 140738,
-    "price": 6999.0,
-    "market": 7524,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/462876721",
-    "mine": false
    }
   ],
-  "top_dealer": "Automotive Connection",
-  "top_city": "Fairfield, OH",
-  "top_price": 5994.0,
-  "top_market": 6234,
-  "top_rating": "FAIR_PRICE",
-  "top_url": "https://www.cargurus.com/details/439223082",
-  "top_miles": 150255,
-  "top_below": 240,
-  "position": 1,
+  "top_dealer": "Prestige Motor Sales",
+  "top_city": "Maineville, OH",
+  "top_price": 6500.0,
+  "top_market": 7524,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/462876721",
+  "top_miles": 140738,
+  "top_below": 1024,
+  "position": 2,
   "cg_price": 5994.0,
   "my_market": 6234,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/439223082",
-  "days": 309,
-  "my_below": 240
+  "days": 312,
+  "my_below": 240,
+  "price_to_match_1": 5210,
+  "drop_needed": 784
  },
  {
   "stock": "A260219",
@@ -2606,15 +2608,15 @@
   "competitors": 79,
   "top3": [
    {
-    "dealer": "Penske Chevrolet",
+    "dealer": "CarMax Indianapolis",
     "city": "Indianapolis, IN",
     "year": 2025,
     "trim": "LT FWD",
-    "miles": 40404,
-    "price": 18877.0,
-    "market": 20157,
+    "miles": 39864,
+    "price": 18998.0,
+    "market": 20300,
     "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/459787144",
+    "url": "https://www.cargurus.com/details/466718351",
     "mine": false
    },
    {
@@ -2642,23 +2644,23 @@
     "mine": false
    }
   ],
-  "top_dealer": "Penske Chevrolet",
+  "top_dealer": "CarMax Indianapolis",
   "top_city": "Indianapolis, IN",
-  "top_price": 18877.0,
-  "top_market": 20157,
+  "top_price": 18998.0,
+  "top_market": 20300,
   "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/459787144",
-  "top_miles": 40404,
-  "top_below": 1280,
+  "top_url": "https://www.cargurus.com/details/466718351",
+  "top_miles": 39864,
+  "top_below": 1302,
   "position": 2,
   "cg_price": 17194.0,
   "my_market": 18945,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/439581677",
-  "days": 304,
+  "days": 307,
   "my_below": 1751,
-  "price_to_match_1": 17665,
-  "drop_needed": -471
+  "price_to_match_1": 17643,
+  "drop_needed": -449
  },
  {
   "stock": "A240911",
@@ -2708,7 +2710,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/440927731",
-  "days": 288
+  "days": 291
  },
  {
   "stock": "A210638",
@@ -2746,7 +2748,7 @@
   "my_market": 15948,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/441347485",
-  "days": 284,
+  "days": 287,
   "my_below": -46
  },
  {
@@ -2756,8 +2758,8 @@
   "miles": 114441,
   "my_price": 7994,
   "trim_used": "LT",
-  "matches": 24,
-  "competitors": 23,
+  "matches": 23,
+  "competitors": 22,
   "top3": [
    {
     "dealer": "Unlimited Auto Group",
@@ -2804,12 +2806,12 @@
   "top_url": "https://www.cargurus.com/details/451833379",
   "top_miles": 123313,
   "top_below": 2169,
-  "position": 14,
+  "position": 13,
   "cg_price": 7994.0,
   "my_market": 8546,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/441462682",
-  "days": 283,
+  "days": 286,
   "my_below": 552,
   "price_to_match_1": 6377,
   "drop_needed": 1617
@@ -2821,8 +2823,8 @@
   "miles": 104488,
   "my_price": 10994,
   "trim_used": "1.5T LT",
-  "matches": 29,
-  "competitors": 28,
+  "matches": 30,
+  "competitors": 29,
   "top3": [
    {
     "dealer": "Dan Cummins Chevrolet Buick of Georgetown",
@@ -2849,15 +2851,15 @@
     "mine": false
    },
    {
-    "dealer": "Marshall Chevrolet",
-    "city": "Carrollton, KY",
-    "year": 2018,
+    "dealer": "Indy Auto Man - Westfield",
+    "city": "Westfield, IN",
+    "year": 2019,
     "trim": "1.5T LT FWD",
-    "miles": 103884,
-    "price": 11161.0,
-    "market": 12197,
+    "miles": 113770,
+    "price": 10832.0,
+    "market": 11319,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/461977035",
+    "url": "https://www.cargurus.com/details/436330513",
     "mine": false
    }
   ],
@@ -2869,12 +2871,12 @@
   "top_url": "https://www.cargurus.com/details/459892915",
   "top_miles": 95048,
   "top_below": 2794,
-  "position": 6,
+  "position": 8,
   "cg_price": 10994.0,
   "my_market": 11976,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/442111984",
-  "days": 276,
+  "days": 279,
   "my_below": 982,
   "price_to_match_1": 9182,
   "drop_needed": 1812
@@ -2939,7 +2941,7 @@
   "my_market": 11638,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/446147627",
-  "days": 232,
+  "days": 235,
   "my_below": 2044
  },
  {
@@ -2949,8 +2951,8 @@
   "miles": 26597,
   "my_price": 27994,
   "trim_used": "2500 136 HIGH ROOF CARGO VAN",
-  "matches": 3,
-  "competitors": 2,
+  "matches": 2,
+  "competitors": 1,
   "top3": [
    {
     "dealer": "Chesrown Chevrolet GMC of Sidney",
@@ -2975,18 +2977,6 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/446176041",
     "mine": true
-   },
-   {
-    "dealer": "Mark Wahlberg Chevrolet",
-    "city": "Columbus, OH",
-    "year": 2023,
-    "trim": "2500 136 High Roof Cargo Van FWD",
-    "miles": 33824,
-    "price": 30590.0,
-    "market": 30060,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/445040452",
-    "mine": false
    }
   ],
   "top_dealer": "Chesrown Chevrolet GMC of Sidney",
@@ -3002,7 +2992,7 @@
   "my_market": 30034,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/446176041",
-  "days": 232,
+  "days": 235,
   "my_below": 2040,
   "price_to_match_1": 27668,
   "drop_needed": 326
@@ -3030,15 +3020,15 @@
     "mine": true
    },
    {
-    "dealer": "Dan Cummins Ford Lincoln",
-    "city": "Nicholasville, KY",
+    "dealer": "American Imports",
+    "city": "Indianapolis, IN",
     "year": 2016,
-    "trim": "Latitude",
-    "miles": 116464,
-    "price": 7250.0,
-    "market": 7804,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/463084232",
+    "trim": "Latitude 4WD",
+    "miles": 118000,
+    "price": 4995.0,
+    "market": 7412,
+    "rating": "NA",
+    "url": "https://www.cargurus.com/details/459172447",
     "mine": false
    },
    {
@@ -3067,7 +3057,7 @@
   "my_market": 7324,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/447894867",
-  "days": 213,
+  "days": 216,
   "my_below": 1430
  },
  {
@@ -3130,7 +3120,7 @@
   "my_market": 29319,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/448006528",
-  "days": 212,
+  "days": 215,
   "my_below": 1825,
   "price_to_match_1": 26950,
   "drop_needed": 544
@@ -3142,8 +3132,8 @@
   "miles": 45473,
   "my_price": 17494,
   "trim_used": "LATITUDE",
-  "matches": 27,
-  "competitors": 26,
+  "matches": 28,
+  "competitors": 27,
   "top3": [
    {
     "dealer": "Marshall Ford",
@@ -3195,7 +3185,7 @@
   "my_market": 19283,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/448608157",
-  "days": 205,
+  "days": 208,
   "my_below": 1789,
   "price_to_match_1": 17221,
   "drop_needed": 273
@@ -3260,7 +3250,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/448608150",
-  "days": 205
+  "days": 208
  },
  {
   "stock": "A260526",
@@ -3269,8 +3259,8 @@
   "miles": 41722,
   "my_price": null,
   "trim_used": "LONG RANGE DUAL MOTOR FASTBACK",
-  "matches": 3,
-  "competitors": 2,
+  "matches": 2,
+  "competitors": 1,
   "top3": [
    {
     "dealer": "Sulys Motorsports",
@@ -3282,18 +3272,6 @@
     "market": 20315,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/442944971",
-    "mine": false
-   },
-   {
-    "dealer": "Walt Sweeney Ford",
-    "city": "Cincinnati, OH",
-    "year": 2022,
-    "trim": "Long Range Dual Motor Fastback AWD",
-    "miles": 32318,
-    "price": 19998.0,
-    "market": 20137,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/465931722",
     "mine": false
    },
    {
@@ -3317,12 +3295,12 @@
   "top_url": "https://www.cargurus.com/details/442944971",
   "top_miles": 32825,
   "top_below": 316,
-  "position": 3,
+  "position": 2,
   "cg_price": null,
   "my_market": 19140,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/449141476",
-  "days": 199
+  "days": 202
  },
  {
   "stock": "A260605",
@@ -3353,7 +3331,7 @@
     "trim": "LX FWD",
     "miles": 41801,
     "price": 17545.0,
-    "market": 18610,
+    "market": 18431,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/466538890",
     "mine": false
@@ -3372,7 +3350,7 @@
   "my_market": 17738,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/449921724",
-  "days": 191,
+  "days": 194,
   "my_below": 2244
  },
  {
@@ -3382,8 +3360,8 @@
   "miles": 42270,
   "my_price": 17494,
   "trim_used": "SEL",
-  "matches": 26,
-  "competitors": 25,
+  "matches": 28,
+  "competitors": 27,
   "top3": [
    {
     "dealer": "Dan Cummins Chrysler Dodge Jeep Ram of Paris",
@@ -3435,7 +3413,7 @@
   "my_market": 18408,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/449921721",
-  "days": 191,
+  "days": 194,
   "my_below": 914,
   "price_to_match_1": 16701,
   "drop_needed": 793
@@ -3495,12 +3473,12 @@
   "top_url": "https://www.cargurus.com/details/460968896",
   "top_miles": 72545,
   "top_below": 1586,
-  "position": 5,
+  "position": 6,
   "cg_price": 20294.0,
   "my_market": 21271,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/449921729",
-  "days": 191,
+  "days": 194,
   "my_below": 977,
   "price_to_match_1": 19685,
   "drop_needed": 609
@@ -3512,8 +3490,8 @@
   "miles": 52656,
   "my_price": 21994,
   "trim_used": "PREMIUM",
-  "matches": 12,
-  "competitors": 11,
+  "matches": 10,
+  "competitors": 9,
   "top3": [
    {
     "dealer": "Bill Estes Toyota",
@@ -3521,10 +3499,22 @@
     "year": 2024,
     "trim": "Premium AWD",
     "miles": 53184,
-    "price": 21366.0,
+    "price": 21028.0,
     "market": 23036,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/446423009",
+    "mine": false
+   },
+   {
+    "dealer": "Neil Huffman Honda",
+    "city": "Clarksville, IN",
+    "year": 2024,
+    "trim": "Premium AWD",
+    "miles": 43883,
+    "price": 23935.0,
+    "market": 24489,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466016876",
     "mine": false
    },
    {
@@ -3538,34 +3528,22 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/466103395",
     "mine": false
-   },
-   {
-    "dealer": "Busam Subaru",
-    "city": "Fairfield, OH",
-    "year": 2023,
-    "trim": "Premium AWD",
-    "miles": 57958,
-    "price": 21987.0,
-    "market": 21937,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/456011246",
-    "mine": false
    }
   ],
   "top_dealer": "Bill Estes Toyota",
   "top_city": "Indianapolis, IN",
-  "top_price": 21366.0,
+  "top_price": 21028.0,
   "top_market": 23036,
   "top_rating": "GREAT_PRICE",
   "top_url": "https://www.cargurus.com/details/446423009",
   "top_miles": 53184,
-  "top_below": 1670,
-  "position": 10,
+  "top_below": 2008,
+  "position": 9,
   "cg_price": 21994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/449921722",
-  "days": 191
+  "days": 194
  },
  {
   "stock": "A260614",
@@ -3627,7 +3605,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/450426124",
-  "days": 185
+  "days": 188
  },
  {
   "stock": "A260618",
@@ -3636,8 +3614,8 @@
   "miles": 83722,
   "my_price": 25994,
   "trim_used": "XLE PREMIUM",
-  "matches": 5,
-  "competitors": 4,
+  "matches": 4,
+  "competitors": 3,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -3657,7 +3635,7 @@
     "year": 2022,
     "trim": "XLE Premium AWD",
     "miles": 76750,
-    "price": 30269.0,
+    "price": 30262.0,
     "market": 29809,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/451655458",
@@ -3689,7 +3667,7 @@
   "my_market": 28290,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/450426126",
-  "days": 185,
+  "days": 188,
   "my_below": 2296
  },
  {
@@ -3728,7 +3706,7 @@
   "my_market": 14226,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/451052548",
-  "days": 178,
+  "days": 181,
   "my_below": 2232
  },
  {
@@ -3767,7 +3745,7 @@
   "my_market": 12155,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/451052553",
-  "days": 178,
+  "days": 181,
   "my_below": 661
  },
  {
@@ -3806,7 +3784,7 @@
   "my_market": 25133,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/451052554",
-  "days": 178,
+  "days": 181,
   "my_below": -861
  },
  {
@@ -3869,7 +3847,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/452862949",
-  "days": 157
+  "days": 160
  },
  {
   "stock": "A260705",
@@ -3906,7 +3884,7 @@
   "my_market": 16360,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/452438603",
-  "days": 163
+  "days": 166
  },
  {
   "stock": "A260706",
@@ -3944,7 +3922,7 @@
   "my_market": 17037,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/452862956",
-  "days": 157,
+  "days": 160,
   "my_below": 2043
  },
  {
@@ -4002,12 +3980,12 @@
   "top_url": "https://www.cargurus.com/details/425803071",
   "top_miles": 90982,
   "top_below": 2719,
-  "position": 12,
+  "position": 11,
   "cg_price": 12494.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/452862948",
-  "days": 157
+  "days": 160
  },
  {
   "stock": "A260712",
@@ -4057,7 +4035,7 @@
   "my_market": 18076,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/452976437",
-  "days": 156,
+  "days": 159,
   "my_below": 1082
  },
  {
@@ -4096,7 +4074,7 @@
   "my_market": 10678,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/453303696",
-  "days": 151,
+  "days": 154,
   "my_below": 684
  },
  {
@@ -4159,7 +4137,7 @@
   "my_market": 13408,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/453340345",
-  "days": 151,
+  "days": 154,
   "my_below": 1414
  },
  {
@@ -4210,7 +4188,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/453441802",
-  "days": 150
+  "days": 153
  },
  {
   "stock": "A260719",
@@ -4267,12 +4245,12 @@
   "top_url": "https://www.cargurus.com/details/448137575",
   "top_miles": 68902,
   "top_below": 3222,
-  "position": 7,
+  "position": 6,
   "cg_price": 17394.0,
   "my_market": 19116,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/453441806",
-  "days": 150,
+  "days": 153,
   "my_below": 1722,
   "price_to_match_1": 15894,
   "drop_needed": 1500
@@ -4313,7 +4291,7 @@
   "my_market": 7689,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/453610714",
-  "days": 148,
+  "days": 151,
   "my_below": 1695
  },
  {
@@ -4352,7 +4330,7 @@
   "my_market": 12339,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/454693882",
-  "days": 135,
+  "days": 138,
   "my_below": 345
  },
  {
@@ -4362,8 +4340,8 @@
   "miles": 64173,
   "my_price": 16494,
   "trim_used": "TITANIUM",
-  "matches": 4,
-  "competitors": 3,
+  "matches": 5,
+  "competitors": 4,
   "top3": [
    {
     "dealer": "Indy Auto Man - Westfield",
@@ -4371,7 +4349,7 @@
     "year": 2020,
     "trim": "Titanium AWD",
     "miles": 55992,
-    "price": 17570.0,
+    "price": 17300.0,
     "market": 18348,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/454753882",
@@ -4404,21 +4382,21 @@
   ],
   "top_dealer": "Indy Auto Man - Westfield",
   "top_city": "Westfield, IN",
-  "top_price": 17570.0,
+  "top_price": 17300.0,
   "top_market": 18348,
   "top_rating": "GOOD_PRICE",
   "top_url": "https://www.cargurus.com/details/454753882",
   "top_miles": 55992,
-  "top_below": 778,
+  "top_below": 1048,
   "position": 2,
   "cg_price": 16494.0,
   "my_market": 17846,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/454693897",
-  "days": 135,
+  "days": 138,
   "my_below": 1352,
-  "price_to_match_1": 17068,
-  "drop_needed": -574
+  "price_to_match_1": 16798,
+  "drop_needed": -304
  },
  {
   "stock": "A260734",
@@ -4427,8 +4405,8 @@
   "miles": 26965,
   "my_price": 40494,
   "trim_used": "SR5 CREWMAX CAB",
-  "matches": 18,
-  "competitors": 17,
+  "matches": 19,
+  "competitors": 18,
   "top3": [
    {
     "dealer": "Kerry Toyota",
@@ -4448,7 +4426,7 @@
     "year": 2024,
     "trim": "SR5 CrewMax Cab 4WD",
     "miles": 35173,
-    "price": 37995.0,
+    "price": 37990.0,
     "market": 40364,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/459231180",
@@ -4460,7 +4438,7 @@
     "year": 2024,
     "trim": "SR5 CrewMax Cab 4WD",
     "miles": 24518,
-    "price": 37606.0,
+    "price": 37566.0,
     "market": 40753,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/449439247",
@@ -4475,12 +4453,12 @@
   "top_url": "https://www.cargurus.com/details/457014418",
   "top_miles": 23502,
   "top_below": 2340,
-  "position": 4,
+  "position": 5,
   "cg_price": 40494.0,
   "my_market": 41632,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/454854997",
-  "days": 134,
+  "days": 137,
   "my_below": 1138,
   "price_to_match_1": 39292,
   "drop_needed": 1202
@@ -4521,7 +4499,7 @@
   "my_market": 28726,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/455258343",
-  "days": 129,
+  "days": 132,
   "my_below": 1232
  },
  {
@@ -4560,7 +4538,7 @@
   "my_market": 15707,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/455258345",
-  "days": 129,
+  "days": 132,
   "my_below": 2713
  },
  {
@@ -4591,7 +4569,7 @@
     "year": 2022,
     "trim": "SV AWD",
     "miles": 72743,
-    "price": 21968.0,
+    "price": 21955.0,
     "market": 18988,
     "rating": "OVERPRICED",
     "url": "https://www.cargurus.com/details/464908332",
@@ -4611,7 +4589,7 @@
   "my_market": 19638,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/455505165",
-  "days": 127,
+  "days": 130,
   "my_below": 1644
  },
  {
@@ -4674,7 +4652,7 @@
   "my_market": 27145,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/455969712",
-  "days": 121,
+  "days": 124,
   "my_below": 3151,
   "price_to_match_1": 25429,
   "drop_needed": -1435
@@ -4739,7 +4717,7 @@
   "my_market": 15163,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/455969711",
-  "days": 121,
+  "days": 124,
   "my_below": 1669,
   "price_to_match_1": 14364,
   "drop_needed": -870
@@ -4751,8 +4729,8 @@
   "miles": 27525,
   "my_price": 22994,
   "trim_used": "LE",
-  "matches": 14,
-  "competitors": 13,
+  "matches": 13,
+  "competitors": 12,
   "top3": [
    {
     "dealer": "Drive Direct",
@@ -4767,27 +4745,27 @@
     "mine": false
    },
    {
-    "dealer": "Jeff Wyler Toyota of Clarksville",
-    "city": "Clarksville, IN",
+    "dealer": "Hubler Toyota",
+    "city": "Indianapolis, IN",
     "year": 2025,
     "trim": "LE FWD",
-    "miles": 36220,
-    "price": 23152.0,
-    "market": 25451,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/459932819",
+    "miles": 31497,
+    "price": 25750.0,
+    "market": 26348,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/456420454",
     "mine": false
    },
    {
-    "dealer": "Kings Toyota",
-    "city": "Cincinnati, OH",
-    "year": 2024,
+    "dealer": "Unlimited Motors - Westfield",
+    "city": "Westfield, IN",
+    "year": 2023,
     "trim": "LE FWD",
-    "miles": 17902,
-    "price": 25700.0,
-    "market": 26507,
+    "miles": 34547,
+    "price": 22595.0,
+    "market": 23113,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466568158",
+    "url": "https://www.cargurus.com/details/457375305",
     "mine": false
    }
   ],
@@ -4799,12 +4777,12 @@
   "top_url": "https://www.cargurus.com/details/463414509",
   "top_miles": 22396,
   "top_below": 1719,
-  "position": 5,
+  "position": 4,
   "cg_price": 22994.0,
   "my_market": 23866,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/455969720",
-  "days": 121,
+  "days": 124,
   "my_below": 872,
   "price_to_match_1": 22147,
   "drop_needed": 847
@@ -4816,9 +4794,21 @@
   "miles": 86112,
   "my_price": 7494,
   "trim_used": "(any)",
-  "matches": 9,
-  "competitors": 8,
+  "matches": 10,
+  "competitors": 9,
   "top3": [
+   {
+    "dealer": "Whitewater Motors Inc. - West Harrison",
+    "city": "West Harrison, IN",
+    "year": 2017,
+    "trim": "Base",
+    "miles": 83431,
+    "price": 8844.0,
+    "market": 9378,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/448850511",
+    "mine": false
+   },
    {
     "dealer": "Auto Discount Mall ",
     "city": "Anderson, IN",
@@ -4842,37 +4832,25 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/456556505",
     "mine": true
-   },
-   {
-    "dealer": "Whitewater Motors Inc. - West Harrison",
-    "city": "West Harrison, IN",
-    "year": 2017,
-    "trim": "Base",
-    "miles": 83431,
-    "price": 9844.0,
-    "market": 9378,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/448850511",
-    "mine": false
    }
   ],
-  "top_dealer": "Auto Discount Mall ",
-  "top_city": "Anderson, IN",
-  "top_price": 9995.0,
-  "top_market": 10675,
+  "top_dealer": "Whitewater Motors Inc. - West Harrison",
+  "top_city": "West Harrison, IN",
+  "top_price": 8844.0,
+  "top_market": 9378,
   "top_rating": "GOOD_PRICE",
-  "top_url": "https://www.cargurus.com/details/463146475",
-  "top_miles": 84631,
-  "top_below": 680,
-  "position": 2,
+  "top_url": "https://www.cargurus.com/details/448850511",
+  "top_miles": 83431,
+  "top_below": 534,
+  "position": 3,
   "cg_price": 7494.0,
   "my_market": 9333,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/456556505",
-  "days": 114,
+  "days": 117,
   "my_below": 1839,
-  "price_to_match_1": 8653,
-  "drop_needed": -1159
+  "price_to_match_1": 8799,
+  "drop_needed": -1305
  },
  {
   "stock": "A250114",
@@ -4909,7 +4887,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/456489421",
-  "days": 115
+  "days": 118
  },
  {
   "stock": "A260840",
@@ -4947,7 +4925,7 @@
   "my_market": 11752,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/457124779",
-  "days": 108,
+  "days": 111,
   "my_below": 758
  },
  {
@@ -4957,8 +4935,8 @@
   "miles": 118247,
   "my_price": 21994,
   "trim_used": "XLT SUPERCREW",
-  "matches": 33,
-  "competitors": 32,
+  "matches": 32,
+  "competitors": 31,
   "top3": [
    {
     "dealer": "Performance Chrysler Jeep Dodge Ram-Grove City",
@@ -5010,7 +4988,7 @@
   "my_market": 23037,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/457124780",
-  "days": 108,
+  "days": 111,
   "my_below": 1043,
   "price_to_match_1": 18832,
   "drop_needed": 3162
@@ -5075,7 +5053,7 @@
   "my_market": 18188,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/457124782",
-  "days": 108,
+  "days": 111,
   "my_below": 1194
  },
  {
@@ -5114,7 +5092,7 @@
   "my_market": 7964,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/457902953",
-  "days": 100,
+  "days": 103,
   "my_below": 1970
  },
  {
@@ -5177,7 +5155,7 @@
   "my_market": 34040,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/458063177",
-  "days": 99,
+  "days": 102,
   "my_below": 1046,
   "price_to_match_1": 33499,
   "drop_needed": -505
@@ -5189,8 +5167,8 @@
   "miles": 75344,
   "my_price": 22494,
   "trim_used": "SV",
-  "matches": 5,
-  "competitors": 4,
+  "matches": 6,
+  "competitors": 5,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -5242,7 +5220,7 @@
   "my_market": 23636,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/458063178",
-  "days": 99,
+  "days": 102,
   "my_below": 1142
  },
  {
@@ -5281,7 +5259,7 @@
   "my_market": 14086,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/458387844",
-  "days": 94,
+  "days": 97,
   "my_below": 2092
  },
  {
@@ -5312,7 +5290,7 @@
     "year": 2025,
     "trim": "Sport AWD",
     "miles": 53393,
-    "price": 29626.0,
+    "price": 29500.0,
     "market": 30655,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/463856405",
@@ -5344,7 +5322,7 @@
   "my_market": 29181,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/458692045",
-  "days": 91,
+  "days": 94,
   "my_below": 1187,
   "price_to_match_1": 27260,
   "drop_needed": 734
@@ -5409,7 +5387,7 @@
   "my_market": 19095,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/459019899",
-  "days": 87,
+  "days": 90,
   "my_below": 601,
   "price_to_match_1": 19005,
   "drop_needed": -511
@@ -5421,8 +5399,8 @@
   "miles": 123840,
   "my_price": null,
   "trim_used": "2500",
-  "matches": 12,
-  "competitors": 11,
+  "matches": 13,
+  "competitors": 12,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -5437,6 +5415,18 @@
     "mine": false
    },
    {
+    "dealer": "Automotive Solutions",
+    "city": "Louisville, KY",
+    "year": 2021,
+    "trim": "2500 RWD",
+    "miles": 131160,
+    "price": 14995.0,
+    "market": 16392,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466857336",
+    "mine": false
+   },
+   {
     "dealer": "Mike Albert Sales & Service",
     "city": "Cincinnati, OH",
     "year": 2021,
@@ -5446,18 +5436,6 @@
     "market": 16213,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/458997062",
-    "mine": false
-   },
-   {
-    "dealer": "Mike Albert Sales & Service",
-    "city": "Cincinnati, OH",
-    "year": 2020,
-    "trim": "2500 RWD",
-    "miles": 132980,
-    "price": 14549.0,
-    "market": 15706,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/447454285",
     "mine": false
    }
   ],
@@ -5469,12 +5447,12 @@
   "top_url": "https://www.cargurus.com/details/365818998",
   "top_miles": 116444,
   "top_below": 2861,
-  "position": 10,
+  "position": 12,
   "cg_price": null,
   "my_market": 15345,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/459317275",
-  "days": 84
+  "days": 87
  },
  {
   "stock": "A260919R",
@@ -5483,21 +5461,9 @@
   "miles": 107612,
   "my_price": 11994,
   "trim_used": "SE",
-  "matches": 6,
-  "competitors": 5,
+  "matches": 5,
+  "competitors": 4,
   "top3": [
-   {
-    "dealer": "Dixie Motors",
-    "city": "Fairfield, OH",
-    "year": 2020,
-    "trim": "SE FWD",
-    "miles": 109798,
-    "price": 10900.0,
-    "market": 12306,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/466532490",
-    "mine": false
-   },
    {
     "dealer": "Automotive Connection",
     "city": "Fairfield, OH",
@@ -5521,87 +5487,35 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/461340516",
     "mine": false
+   },
+   {
+    "dealer": "Reliable Automotive",
+    "city": "Crestwood, KY",
+    "year": 2022,
+    "trim": "SE FWD",
+    "miles": 102190,
+    "price": 8900.0,
+    "market": null,
+    "rating": "NA",
+    "url": "https://www.cargurus.com/details/464088125",
+    "mine": false
    }
   ],
-  "top_dealer": "Dixie Motors",
+  "top_dealer": "Automotive Connection",
   "top_city": "Fairfield, OH",
-  "top_price": 10900.0,
-  "top_market": 12306,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/466532490",
-  "top_miles": 109798,
-  "top_below": 1406,
-  "position": 2,
+  "top_price": 11994.0,
+  "top_market": 12754,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/459317278",
+  "top_miles": 107612,
+  "top_below": 760,
+  "position": 1,
   "cg_price": 11994.0,
   "my_market": 12754,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/459317278",
-  "days": 84,
-  "my_below": 760,
-  "price_to_match_1": 11348,
-  "drop_needed": 646
- },
- {
-  "stock": "A260505",
-  "car": "2025 Buick Envista Sport Touring",
-  "vin": "KL47LBEP9SB190793",
-  "miles": 3188,
-  "my_price": 23994,
-  "trim_used": "SPORT TOURING",
-  "matches": 263,
-  "competitors": 262,
-  "top3": [
-   {
-    "dealer": "Coughlin Chevrolet Buick GMC of Chillicothe",
-    "city": "Chillicothe, OH",
-    "year": 2026,
-    "trim": "Sport Touring FWD",
-    "miles": 707,
-    "price": 26988.0,
-    "market": 28758,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/459312066",
-    "mine": false
-   },
-   {
-    "dealer": "Dave Arbogast Buick GMC",
-    "city": "Troy, OH",
-    "year": 2026,
-    "trim": "Sport Touring FWD",
-    "miles": 4975,
-    "price": 27748.0,
-    "market": 28435,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/465474003",
-    "mine": false
-   },
-   {
-    "dealer": "Quantrell Auto Group",
-    "city": "Lexington, KY",
-    "year": 2025,
-    "trim": "Sport Touring FWD",
-    "miles": 11184,
-    "price": 24479.0,
-    "market": 26072,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/461944678",
-    "mine": false
-   }
-  ],
-  "top_dealer": "Coughlin Chevrolet Buick GMC of Chillicothe",
-  "top_city": "Chillicothe, OH",
-  "top_price": 26988.0,
-  "top_market": 28758,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/459312066",
-  "top_miles": 707,
-  "top_below": 1770,
-  "position": 5,
-  "cg_price": 23994.0,
-  "my_market": null,
-  "my_rating": "NA",
-  "my_url": "https://www.cargurus.com/details/447317904",
-  "days": 220
+  "days": 87,
+  "my_below": 760
  },
  {
   "stock": "A260930",
@@ -5610,8 +5524,8 @@
   "miles": 114533,
   "my_price": 8994,
   "trim_used": "LT",
-  "matches": 10,
-  "competitors": 9,
+  "matches": 11,
+  "competitors": 10,
   "top3": [
    {
     "dealer": "Sunset Motors",
@@ -5626,6 +5540,18 @@
     "mine": false
    },
    {
+    "dealer": "Tom O'Brien Chrysler Jeep Dodge Ram - Greenwood",
+    "city": "Greenwood, IN",
+    "year": 2018,
+    "trim": "LT FWD",
+    "miles": 104761,
+    "price": 9988.0,
+    "market": 11223,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466760645",
+    "mine": false
+   },
+   {
     "dealer": "Automotive Solutions",
     "city": "Louisville, KY",
     "year": 2018,
@@ -5635,18 +5561,6 @@
     "market": 10723,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/463498082",
-    "mine": false
-   },
-   {
-    "dealer": "Tom Wood Volkswagen Noblesville",
-    "city": "Noblesville, IN",
-    "year": 2018,
-    "trim": "LT FWD",
-    "miles": 112768,
-    "price": 10100.0,
-    "market": 11498,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/464185668",
     "mine": false
    }
   ],
@@ -5658,12 +5572,12 @@
   "top_url": "https://www.cargurus.com/details/466024096",
   "top_miles": 118000,
   "top_below": 355,
-  "position": 6,
+  "position": 7,
   "cg_price": 8994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/459553880",
-  "days": 81
+  "days": 84
  },
  {
   "stock": "A240829",
@@ -5681,7 +5595,7 @@
     "year": 2019,
     "trim": "Unlimited Rubicon 4WD",
     "miles": 49572,
-    "price": 27998.0,
+    "price": 27548.0,
     "market": 29248,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465931956",
@@ -5693,7 +5607,7 @@
     "year": 2017,
     "trim": "Unlimited Rubicon 4WD",
     "miles": 42597,
-    "price": 24888.0,
+    "price": 24442.0,
     "market": 25141,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/464350497",
@@ -5714,21 +5628,21 @@
   ],
   "top_dealer": "Walt Sweeney Ford",
   "top_city": "Cincinnati, OH",
-  "top_price": 27998.0,
+  "top_price": 27548.0,
   "top_market": 29248,
   "top_rating": "GOOD_PRICE",
   "top_url": "https://www.cargurus.com/details/465931956",
   "top_miles": 49572,
-  "top_below": 1250,
+  "top_below": 1700,
   "position": 3,
   "cg_price": 25994.0,
   "my_market": 26951,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/459620284",
-  "days": 80,
+  "days": 83,
   "my_below": 957,
-  "price_to_match_1": 25701,
-  "drop_needed": 293
+  "price_to_match_1": 25251,
+  "drop_needed": 743
  },
  {
   "stock": "A260922",
@@ -5790,7 +5704,7 @@
   "my_market": 16208,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/459666242",
-  "days": 80,
+  "days": 83,
   "my_below": 2214
  },
  {
@@ -5800,9 +5714,21 @@
   "miles": 58972,
   "my_price": null,
   "trim_used": "2LT",
-  "matches": 23,
-  "competitors": 22,
+  "matches": 22,
+  "competitors": 21,
   "top3": [
+   {
+    "dealer": "Bexley Motorcar Co.",
+    "city": "Columbus, OH",
+    "year": 2022,
+    "trim": "2LT AWD",
+    "miles": 62177,
+    "price": 19950.0,
+    "market": 20629,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/459318412",
+    "mine": false
+   },
    {
     "dealer": "Joseph Toyota of Cincinnati",
     "city": "Cincinnati, OH",
@@ -5816,44 +5742,32 @@
     "mine": false
    },
    {
-    "dealer": "Chevrolet of Troy",
-    "city": "Troy, OH",
-    "year": 2022,
-    "trim": "2LT AWD",
-    "miles": 64731,
-    "price": 19998.0,
-    "market": 20577,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/464289148",
-    "mine": false
-   },
-   {
-    "dealer": "Gem City Auto Group",
-    "city": "Brookville, OH",
-    "year": 2022,
+    "dealer": "Jake Sweeney Chevrolet",
+    "city": "Cincinnati, OH",
+    "year": 2023,
     "trim": "2LT FWD",
-    "miles": 61818,
-    "price": 19410.0,
-    "market": 20000,
+    "miles": 60211,
+    "price": 20000.0,
+    "market": 21119,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/463754975",
+    "url": "https://www.cargurus.com/details/460943046",
     "mine": false
    }
   ],
-  "top_dealer": "Joseph Toyota of Cincinnati",
-  "top_city": "Cincinnati, OH",
-  "top_price": 20294.0,
-  "top_market": 21080,
+  "top_dealer": "Bexley Motorcar Co.",
+  "top_city": "Columbus, OH",
+  "top_price": 19950.0,
+  "top_market": 20629,
   "top_rating": "GOOD_PRICE",
-  "top_url": "https://www.cargurus.com/details/460246130",
-  "top_miles": 52323,
-  "top_below": 786,
-  "position": 17,
+  "top_url": "https://www.cargurus.com/details/459318412",
+  "top_miles": 62177,
+  "top_below": 679,
+  "position": 18,
   "cg_price": null,
   "my_market": 20693,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/459666252",
-  "days": 80
+  "days": 83
  },
  {
   "stock": "A260925",
@@ -5915,7 +5829,7 @@
   "my_market": 16297,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/459666250",
-  "days": 80,
+  "days": 83,
   "my_below": 2303,
   "price_to_match_1": 14910,
   "drop_needed": -916
@@ -5927,8 +5841,8 @@
   "miles": 66506,
   "my_price": 23494,
   "trim_used": "XLT SUPERCREW",
-  "matches": 10,
-  "competitors": 9,
+  "matches": 9,
+  "competitors": 8,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -5943,18 +5857,6 @@
     "mine": true
    },
    {
-    "dealer": "Tim Short Chrysler Dodge Jeep RAM of Morehead",
-    "city": "Morehead, KY",
-    "year": 2018,
-    "trim": "XLT SuperCrew 4WD",
-    "miles": 69038,
-    "price": 25311.0,
-    "market": 26514,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466675974",
-    "mine": false
-   },
-   {
     "dealer": "Drive In Motors",
     "city": "Lexington, KY",
     "year": 2019,
@@ -5964,6 +5866,18 @@
     "market": 28578,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465306173",
+    "mine": false
+   },
+   {
+    "dealer": "Haag Ford",
+    "city": "Greendale, IN",
+    "year": 2020,
+    "trim": "XLT SuperCrew 4WD",
+    "miles": 70363,
+    "price": 27459.0,
+    "market": 28246,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/462198409",
     "mine": false
    }
   ],
@@ -5980,7 +5894,7 @@
   "my_market": 26574,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/459666243",
-  "days": 80,
+  "days": 83,
   "my_below": 3080
  },
  {
@@ -5990,21 +5904,9 @@
   "miles": 113374,
   "my_price": null,
   "trim_used": "XDRIVE28I",
-  "matches": 4,
-  "competitors": 3,
+  "matches": 3,
+  "competitors": 2,
   "top3": [
-   {
-    "dealer": "Kings Kia",
-    "city": "Cincinnati, OH",
-    "year": 2018,
-    "trim": "xDrive28i AWD",
-    "miles": 109670,
-    "price": 11100.0,
-    "market": 11940,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466552910",
-    "mine": false
-   },
    {
     "dealer": "House of Cars Louisville LLC",
     "city": "Louisville, KY",
@@ -6028,33 +5930,34 @@
     "rating": "NA",
     "url": "https://www.cargurus.com/details/459666246",
     "mine": true
+   },
+   {
+    "dealer": "Indy Motors",
+    "city": "Indianapolis, IN",
+    "year": 2017,
+    "trim": "xDrive28i AWD",
+    "miles": 113463,
+    "price": 10995.0,
+    "market": 10592,
+    "rating": "POOR_PRICE",
+    "url": "https://www.cargurus.com/details/466631755",
+    "mine": false
    }
   ],
-  "top_dealer": "Kings Kia",
-  "top_city": "Cincinnati, OH",
-  "top_price": 11100.0,
-  "top_market": 11940,
-  "top_rating": "GOOD_PRICE",
-  "top_url": "https://www.cargurus.com/details/466552910",
-  "top_miles": 109670,
-  "top_below": 840,
-  "position": 3,
+  "top_dealer": "House of Cars Louisville LLC",
+  "top_city": "Louisville, KY",
+  "top_price": 10995.0,
+  "top_market": 11393,
+  "top_rating": "FAIR_PRICE",
+  "top_url": "https://www.cargurus.com/details/464271876",
+  "top_miles": 116212,
+  "top_below": 398,
+  "position": 2,
   "cg_price": null,
   "my_market": 10800,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/459666246",
-  "days": 80
- },
- {
-  "stock": "A260929",
-  "car": "2010 Toyota Tundra Grade Request",
-  "vin": "5TFUM5F17AX008379",
-  "miles": 220340,
-  "my_price": null,
-  "trim_used": "(any)",
-  "matches": 0,
-  "competitors": 0,
-  "note": "no matching cars"
+  "days": 83
  },
  {
   "stock": "A260924R",
@@ -6104,7 +6007,7 @@
   "my_market": 5746,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/459849005",
-  "days": 78,
+  "days": 81,
   "my_below": -248
  },
  {
@@ -6118,18 +6021,6 @@
   "competitors": 1,
   "top3": [
    {
-    "dealer": "South Dayton Toyota",
-    "city": "Miamisburg, OH",
-    "year": 2025,
-    "trim": "Sport-L FWD",
-    "miles": 68147,
-    "price": 30490.0,
-    "market": 31761,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/457030495",
-    "mine": false
-   },
-   {
     "dealer": "Automotive Connection",
     "city": "Fairfield, OH",
     "year": 2025,
@@ -6140,25 +6031,35 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/459881096",
     "mine": true
+   },
+   {
+    "dealer": "South Dayton Toyota",
+    "city": "Miamisburg, OH",
+    "year": 2025,
+    "trim": "Sport-L FWD",
+    "miles": 68147,
+    "price": 29990.0,
+    "market": 31761,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/457030495",
+    "mine": false
    }
   ],
-  "top_dealer": "South Dayton Toyota",
-  "top_city": "Miamisburg, OH",
-  "top_price": 30490.0,
-  "top_market": 31761,
+  "top_dealer": "Automotive Connection",
+  "top_city": "Fairfield, OH",
+  "top_price": 28994.0,
+  "top_market": 30503,
   "top_rating": "GOOD_PRICE",
-  "top_url": "https://www.cargurus.com/details/457030495",
-  "top_miles": 68147,
-  "top_below": 1271,
-  "position": 2,
+  "top_url": "https://www.cargurus.com/details/459881096",
+  "top_miles": 71937,
+  "top_below": 1509,
+  "position": 1,
   "cg_price": 28994.0,
   "my_market": 30503,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/459881096",
-  "days": 78,
-  "my_below": 1509,
-  "price_to_match_1": 29232,
-  "drop_needed": -238
+  "days": 81,
+  "my_below": 1509
  },
  {
   "stock": "A260935",
@@ -6196,7 +6097,7 @@
   "my_market": 10973,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/459881097",
-  "days": 78,
+  "days": 81,
   "my_below": 979
  },
  {
@@ -6259,7 +6160,7 @@
   "my_market": 16226,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/459881098",
-  "days": 78,
+  "days": 81,
   "my_below": 1732
  },
  {
@@ -6298,7 +6199,7 @@
   "my_market": 13505,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/460185906",
-  "days": 74,
+  "days": 77,
   "my_below": 1511
  },
  {
@@ -6308,8 +6209,8 @@
   "miles": 67360,
   "my_price": 14994,
   "trim_used": "LT EXTENDED CAB",
-  "matches": 11,
-  "competitors": 10,
+  "matches": 12,
+  "competitors": 11,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -6361,7 +6262,7 @@
   "my_market": 16834,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/460267820",
-  "days": 73,
+  "days": 76,
   "my_below": 1840
  },
  {
@@ -6387,18 +6288,6 @@
     "mine": true
    },
    {
-    "dealer": "DriveTime of Lexington",
-    "city": "Lexington, KY",
-    "year": 2022,
-    "trim": "LT FWD with 1LT",
-    "miles": 104260,
-    "price": 15995.0,
-    "market": 15781,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/464262409",
-    "mine": false
-   },
-   {
     "dealer": "Ray Skillman Chevrolet",
     "city": "Indianapolis, IN",
     "year": 2022,
@@ -6408,6 +6297,18 @@
     "market": 15260,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/465840137",
+    "mine": false
+   },
+   {
+    "dealer": "DriveTime of Lexington",
+    "city": "Lexington, KY",
+    "year": 2022,
+    "trim": "LT FWD with 1LT",
+    "miles": 104260,
+    "price": 15695.0,
+    "market": 15781,
+    "rating": "FAIR_PRICE",
+    "url": "https://www.cargurus.com/details/464262409",
     "mine": false
    }
   ],
@@ -6424,7 +6325,7 @@
   "my_market": 15111,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/460568743",
-  "days": 71,
+  "days": 74,
   "my_below": 617
  },
  {
@@ -6437,18 +6338,6 @@
   "matches": 6,
   "competitors": 5,
   "top3": [
-   {
-    "dealer": "Automotive Connection",
-    "city": "Fairfield, OH",
-    "year": 2018,
-    "trim": "2.5i",
-    "miles": 105719,
-    "price": 11494.0,
-    "market": 13429,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/460634595",
-    "mine": true
-   },
    {
     "dealer": "Drive Direct",
     "city": "Columbus, OH",
@@ -6472,23 +6361,34 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/463948671",
     "mine": false
+   },
+   {
+    "dealer": "DriveSmart Auto Sales - Fairfield",
+    "city": "Fairfield, OH",
+    "year": 2017,
+    "trim": "2.5i",
+    "miles": 100341,
+    "price": 13335.0,
+    "market": 13368,
+    "rating": "FAIR_PRICE",
+    "url": "https://www.cargurus.com/details/460940993",
+    "mine": false
    }
   ],
-  "top_dealer": "Automotive Connection",
-  "top_city": "Fairfield, OH",
-  "top_price": 11494.0,
-  "top_market": 13429,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/460634595",
-  "top_miles": 105719,
-  "top_below": 1935,
-  "position": 1,
-  "cg_price": 11494.0,
+  "top_dealer": "Drive Direct",
+  "top_city": "Columbus, OH",
+  "top_price": 12898.0,
+  "top_market": 13146,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/465288815",
+  "top_miles": 109394,
+  "top_below": 248,
+  "position": 4,
+  "cg_price": null,
   "my_market": 13429,
-  "my_rating": "GREAT_PRICE",
+  "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/460634595",
-  "days": 70,
-  "my_below": 1935
+  "days": 73
  },
  {
   "stock": "A261002R",
@@ -6525,15 +6425,15 @@
     "mine": true
    },
    {
-    "dealer": "Enterprise Car Sales Nicholasville",
-    "city": "Nicholasville, KY",
+    "dealer": "DriveTime of Lexington",
+    "city": "Lexington, KY",
     "year": 2025,
     "trim": "LX FWD",
-    "miles": 39886,
-    "price": 20898.0,
-    "market": 20311,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/464239213",
+    "miles": 41069,
+    "price": 20495.0,
+    "market": 20865,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/463076843",
     "mine": false
    }
   ],
@@ -6550,7 +6450,7 @@
   "my_market": 19697,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/460963804",
-  "days": 66,
+  "days": 69,
   "my_below": 2203,
   "price_to_match_1": 17912,
   "drop_needed": -418
@@ -6591,7 +6491,7 @@
   "my_market": 18516,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/461031989",
-  "days": 65,
+  "days": 68,
   "my_below": 2022
  },
  {
@@ -6654,7 +6554,7 @@
   "my_market": 28938,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/461031997",
-  "days": 65,
+  "days": 68,
   "my_below": 2444
  },
  {
@@ -6705,7 +6605,7 @@
   "my_market": 19589,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/461234657",
-  "days": 63,
+  "days": 66,
   "my_below": 1595
  },
  {
@@ -6715,8 +6615,8 @@
   "miles": 83914,
   "my_price": 18994,
   "trim_used": "E 300 SEDAN",
-  "matches": 1,
-  "competitors": 0,
+  "matches": 2,
+  "competitors": 1,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -6729,6 +6629,18 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/461498729",
     "mine": true
+   },
+   {
+    "dealer": "Unlimited Auto Group",
+    "city": "West Chester, OH",
+    "year": 2019,
+    "trim": "E 300 Sedan RWD",
+    "miles": 87508,
+    "price": 19433.0,
+    "market": 18501,
+    "rating": "POOR_PRICE",
+    "url": "https://www.cargurus.com/details/466701614",
+    "mine": false
    }
   ],
   "top_dealer": "Automotive Connection",
@@ -6744,7 +6656,7 @@
   "my_market": 19035,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/461498729",
-  "days": 59,
+  "days": 62,
   "my_below": 41
  },
  {
@@ -6754,8 +6666,8 @@
   "miles": 50690,
   "my_price": 20294,
   "trim_used": "GT",
-  "matches": 2,
-  "competitors": 1,
+  "matches": 1,
+  "competitors": 0,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -6768,18 +6680,6 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/461498727",
     "mine": true
-   },
-   {
-    "dealer": "Indy Auto Man - Westfield",
-    "city": "Westfield, IN",
-    "year": 2017,
-    "trim": "GT AWD",
-    "miles": 57718,
-    "price": 20970.0,
-    "market": 21562,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/461556031",
-    "mine": false
    }
   ],
   "top_dealer": "Automotive Connection",
@@ -6795,7 +6695,7 @@
   "my_market": 22643,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/461498727",
-  "days": 59,
+  "days": 62,
   "my_below": 2349
  },
  {
@@ -6846,7 +6746,7 @@
   "my_market": 8716,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/461498731",
-  "days": 59,
+  "days": 62,
   "my_below": 1222
  },
  {
@@ -6856,8 +6756,8 @@
   "miles": 49367,
   "my_price": 17494,
   "trim_used": "SEL",
-  "matches": 7,
-  "competitors": 6,
+  "matches": 10,
+  "competitors": 9,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -6904,12 +6804,12 @@
   "top_url": "https://www.cargurus.com/details/449921721",
   "top_miles": 42270,
   "top_below": 914,
-  "position": 4,
+  "position": 5,
   "cg_price": 17494.0,
   "my_market": 17374,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/461498732",
-  "days": 59,
+  "days": 62,
   "my_below": -120,
   "price_to_match_1": 16460,
   "drop_needed": 1034
@@ -6974,7 +6874,7 @@
   "my_market": 24033,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/461608043",
-  "days": 58,
+  "days": 61,
   "my_below": 2039,
   "price_to_match_1": 19678,
   "drop_needed": 2316
@@ -6986,8 +6886,8 @@
   "miles": 189995,
   "my_price": 8994,
   "trim_used": "250 3DR SWB LOW ROOF CARGO VAN WITH 60/40 PASSENGER SIDE DOORS",
-  "matches": 2,
-  "competitors": 1,
+  "matches": 1,
+  "competitors": 0,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -7000,18 +6900,6 @@
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/462107652",
     "mine": true
-   },
-   {
-    "dealer": "Don Hinds Ford",
-    "city": "Fishers, IN",
-    "year": 2018,
-    "trim": "250 3dr SWB Low Roof Cargo Van with 60/40 Passenger Side Doors",
-    "miles": 197657,
-    "price": null,
-    "market": 10130,
-    "rating": "NA",
-    "url": "https://www.cargurus.com/details/466668881",
-    "mine": false
    }
   ],
   "top_dealer": "Automotive Connection",
@@ -7027,7 +6915,7 @@
   "my_market": 10960,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462107652",
-  "days": 52,
+  "days": 55,
   "my_below": 1966
  },
  {
@@ -7066,7 +6954,7 @@
   "my_market": 20615,
   "my_rating": "FAIR_PRICE",
   "my_url": "https://www.cargurus.com/details/462107651",
-  "days": 52,
+  "days": 55,
   "my_below": 621
  },
  {
@@ -7105,7 +6993,7 @@
   "my_market": 16837,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/462107653",
-  "days": 52,
+  "days": 55,
   "my_below": 1343
  },
  {
@@ -7115,9 +7003,21 @@
   "miles": 119988,
   "my_price": 9494,
   "trim_used": "SV",
-  "matches": 9,
-  "competitors": 8,
+  "matches": 10,
+  "competitors": 9,
   "top3": [
+   {
+    "dealer": "Metro Nissan of Indianapolis",
+    "city": "Indianapolis, IN",
+    "year": 2020,
+    "trim": "SV FWD",
+    "miles": 124405,
+    "price": 10500.0,
+    "market": 11958,
+    "rating": "GREAT_PRICE",
+    "url": "https://www.cargurus.com/details/463171914",
+    "mine": false
+   },
    {
     "dealer": "National Auto Discounts",
     "city": "Columbus, OH",
@@ -7141,37 +7041,25 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/465655983",
     "mine": false
-   },
-   {
-    "dealer": "Metro Nissan of Indianapolis",
-    "city": "Indianapolis, IN",
-    "year": 2020,
-    "trim": "SV FWD",
-    "miles": 124405,
-    "price": 10800.0,
-    "market": 11958,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/463171914",
-    "mine": false
    }
   ],
-  "top_dealer": "National Auto Discounts",
-  "top_city": "Columbus, OH",
-  "top_price": 8999.0,
-  "top_market": 10756,
+  "top_dealer": "Metro Nissan of Indianapolis",
+  "top_city": "Indianapolis, IN",
+  "top_price": 10500.0,
+  "top_market": 11958,
   "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/465425696",
-  "top_miles": 122332,
-  "top_below": 1757,
+  "top_url": "https://www.cargurus.com/details/463171914",
+  "top_miles": 124405,
+  "top_below": 1458,
   "position": 4,
   "cg_price": 9494.0,
   "my_market": 11326,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/462182371",
-  "days": 51,
+  "days": 54,
   "my_below": 1832,
-  "price_to_match_1": 9569,
-  "drop_needed": -75
+  "price_to_match_1": 9868,
+  "drop_needed": -374
  },
  {
   "stock": "A261030",
@@ -7233,7 +7121,7 @@
   "my_market": 21425,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462352973",
-  "days": 50,
+  "days": 53,
   "my_below": 3131
  },
  {
@@ -7246,18 +7134,6 @@
   "matches": 41,
   "competitors": 40,
   "top3": [
-   {
-    "dealer": "CarMax Columbus Sawmill",
-    "city": "Columbus, OH",
-    "year": 2025,
-    "trim": "EX-L FWD",
-    "miles": 44530,
-    "price": 31998.0,
-    "market": 33653,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/464718889",
-    "mine": false
-   },
    {
     "dealer": "Stoops Buick GMC",
     "city": "Plainfield, IN",
@@ -7281,25 +7157,37 @@
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/465047280",
     "mine": false
+   },
+   {
+    "dealer": "RS Motors",
+    "city": "Indianapolis, IN",
+    "year": 2025,
+    "trim": "EX-L FWD",
+    "miles": 42759,
+    "price": 29991.0,
+    "market": 32132,
+    "rating": "GREAT_PRICE",
+    "url": "https://www.cargurus.com/details/459278455",
+    "mine": false
    }
   ],
-  "top_dealer": "CarMax Columbus Sawmill",
-  "top_city": "Columbus, OH",
-  "top_price": 31998.0,
-  "top_market": 33653,
+  "top_dealer": "Stoops Buick GMC",
+  "top_city": "Plainfield, IN",
+  "top_price": 29231.0,
+  "top_market": 31008,
   "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/464718889",
-  "top_miles": 44530,
-  "top_below": 1655,
-  "position": 7,
+  "top_url": "https://www.cargurus.com/details/465281703",
+  "top_miles": 60187,
+  "top_below": 1777,
+  "position": 6,
   "cg_price": 28994.0,
   "my_market": 32352,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462352974",
-  "days": 50,
+  "days": 53,
   "my_below": 3358,
-  "price_to_match_1": 30697,
-  "drop_needed": -1703
+  "price_to_match_1": 30575,
+  "drop_needed": -1581
  },
  {
   "stock": "A261028",
@@ -7349,7 +7237,7 @@
   "my_market": 20940,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462352972",
-  "days": 50,
+  "days": 53,
   "my_below": 2946
  },
  {
@@ -7412,7 +7300,7 @@
   "my_market": 20348,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462352975",
-  "days": 50,
+  "days": 53,
   "my_below": 4354
  },
  {
@@ -7450,7 +7338,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/462535068",
-  "days": 48
+  "days": 51
  },
  {
   "stock": "A261037",
@@ -7488,7 +7376,7 @@
   "my_market": 22186,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462708452",
-  "days": 45,
+  "days": 48,
   "my_below": 2192
  },
  {
@@ -7539,7 +7427,7 @@
   "my_market": 10937,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/462708455",
-  "days": 45,
+  "days": 48,
   "my_below": 943
  },
  {
@@ -7565,15 +7453,15 @@
     "mine": true
    },
    {
-    "dealer": "Indy Motors",
+    "dealer": "Indy Auto Man",
     "city": "Indianapolis, IN",
-    "year": 2024,
+    "year": 2022,
     "trim": "EX-L FWD",
-    "miles": 146056,
-    "price": 21995.0,
-    "market": 22839,
+    "miles": 137056,
+    "price": 20450.0,
+    "market": 21148,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/459103823",
+    "url": "https://www.cargurus.com/details/464064843",
     "mine": false
    },
    {
@@ -7582,7 +7470,7 @@
     "year": 2023,
     "trim": "EX-L FWD",
     "miles": 145096,
-    "price": 20198.0,
+    "price": 20398.0,
     "market": 21089,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/437023312",
@@ -7602,7 +7490,7 @@
   "my_market": 21129,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462922543",
-  "days": 43,
+  "days": 46,
   "my_below": 1635
  },
  {
@@ -7641,7 +7529,7 @@
   "my_market": 12359,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/462922544",
-  "days": 43,
+  "days": 46,
   "my_below": 1865
  },
  {
@@ -7679,7 +7567,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/463329149",
-  "days": 38
+  "days": 41
  },
  {
   "stock": "A261102",
@@ -7717,7 +7605,7 @@
   "my_market": 20630,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/463329142",
-  "days": 38,
+  "days": 41,
   "my_below": 3136
  },
  {
@@ -7727,8 +7615,8 @@
   "miles": 94671,
   "my_price": 17994,
   "trim_used": "PREMIUM",
-  "matches": 4,
-  "competitors": 3,
+  "matches": 5,
+  "competitors": 4,
   "top3": [
    {
     "dealer": "Shelbyville Chrysler Dodge Jeep RAM",
@@ -7780,7 +7668,7 @@
   "my_market": 20041,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/463928832",
-  "days": 31,
+  "days": 34,
   "my_below": 2047,
   "price_to_match_1": 17683,
   "drop_needed": 311
@@ -7792,8 +7680,8 @@
   "miles": 83437,
   "my_price": 25994,
   "trim_used": "450",
-  "matches": 4,
-  "competitors": 3,
+  "matches": 3,
+  "competitors": 2,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -7808,18 +7696,6 @@
     "mine": true
    },
    {
-    "dealer": "Savvy Auto Sales",
-    "city": "Columbus, OH",
-    "year": 2020,
-    "trim": "450 4MATIC",
-    "miles": 84376,
-    "price": 25189.0,
-    "market": 27325,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/457770670",
-    "mine": false
-   },
-   {
     "dealer": "AutoGiant USA",
     "city": "Indianapolis, IN",
     "year": 2021,
@@ -7829,6 +7705,18 @@
     "market": 31040,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/459563517",
+    "mine": false
+   },
+   {
+    "dealer": "Tom Roush Lincoln",
+    "city": "Fishers, IN",
+    "year": 2021,
+    "trim": "450 4MATIC",
+    "miles": 91684,
+    "price": 30990.0,
+    "market": 29379,
+    "rating": "POOR_PRICE",
+    "url": "https://www.cargurus.com/details/466547990",
     "mine": false
    }
   ],
@@ -7845,7 +7733,7 @@
   "my_market": 27913,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/463200021",
-  "days": 40,
+  "days": 43,
   "my_below": 1919
  },
  {
@@ -7855,8 +7743,8 @@
   "miles": 87519,
   "my_price": 17794,
   "trim_used": "XSE",
-  "matches": 2,
-  "competitors": 1,
+  "matches": 1,
+  "competitors": 0,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -7869,18 +7757,6 @@
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/463928830",
     "mine": true
-   },
-   {
-    "dealer": "Mason Car Company",
-    "city": "Mason, OH",
-    "year": 2019,
-    "trim": "XSE FWD",
-    "miles": 94906,
-    "price": 19650.0,
-    "market": 20352,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/462065035",
-    "mine": false
    }
   ],
   "top_dealer": "Automotive Connection",
@@ -7896,7 +7772,7 @@
   "my_market": 19882,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/463928830",
-  "days": 31,
+  "days": 34,
   "my_below": 2088
  },
  {
@@ -7959,7 +7835,7 @@
   "my_market": 14738,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/463928827",
-  "days": 31,
+  "days": 34,
   "my_below": 2744,
   "price_to_match_1": 12627,
   "drop_needed": -633
@@ -8012,7 +7888,7 @@
   "my_market": 14398,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/463928826",
-  "days": 31,
+  "days": 34,
   "my_below": 1404,
   "price_to_match_1": 13328,
   "drop_needed": -334
@@ -8024,8 +7900,8 @@
   "miles": 116447,
   "my_price": null,
   "trim_used": "LT WITH 1LT",
-  "matches": 11,
-  "competitors": 10,
+  "matches": 10,
+  "competitors": 9,
   "top3": [
    {
     "dealer": "Joseph Airport Toyota",
@@ -8052,15 +7928,15 @@
     "mine": false
    },
    {
-    "dealer": "Tom Gill Chevrolet",
-    "city": "Florence, KY",
+    "dealer": "Car Source",
+    "city": "Grove City, OH",
     "year": 2021,
-    "trim": "LT AWD with 1LT",
-    "miles": 117703,
-    "price": 12490.0,
-    "market": 13236,
+    "trim": "LT FWD with 1LT",
+    "miles": 120321,
+    "price": 11257.0,
+    "market": 12503,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/466136856",
+    "url": "https://www.cargurus.com/details/461070969",
     "mine": false
    }
   ],
@@ -8072,12 +7948,12 @@
   "top_url": "https://www.cargurus.com/details/456343539",
   "top_miles": 122766,
   "top_below": 1799,
-  "position": 10,
+  "position": 9,
   "cg_price": null,
   "my_market": 12207,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/463928828",
-  "days": 31
+  "days": 34
  },
  {
   "stock": "A240749",
@@ -8114,7 +7990,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464033934",
-  "days": 30
+  "days": 33
  },
  {
   "stock": "A261119",
@@ -8144,7 +8020,7 @@
     "year": 2022,
     "trim": "LT RWD",
     "miles": 121789,
-    "price": 30225.0,
+    "price": 30125.0,
     "market": 29954,
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/462016493",
@@ -8164,7 +8040,7 @@
   "my_market": 34680,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464234563",
-  "days": 28,
+  "days": 31,
   "my_below": 4686
  },
  {
@@ -8174,9 +8050,33 @@
   "miles": 145931,
   "my_price": 8994,
   "trim_used": "EX-L",
-  "matches": 6,
-  "competitors": 5,
+  "matches": 8,
+  "competitors": 7,
   "top3": [
+   {
+    "dealer": "Hugh White Honda",
+    "city": "Columbus, OH",
+    "year": 2012,
+    "trim": "EX-L FWD",
+    "miles": 139548,
+    "price": 9777.0,
+    "market": 9362,
+    "rating": "FAIR_PRICE",
+    "url": "https://www.cargurus.com/details/466748608",
+    "mine": false
+   },
+   {
+    "dealer": "Kings Mazda",
+    "city": "Cincinnati, OH",
+    "year": 2013,
+    "trim": "EX-L FWD",
+    "miles": 148249,
+    "price": 9500.0,
+    "market": 9300,
+    "rating": "FAIR_PRICE",
+    "url": "https://www.cargurus.com/details/466747857",
+    "mine": false
+   },
    {
     "dealer": "Preferred Autos LLC",
     "city": "West Chester, OH",
@@ -8188,46 +8088,22 @@
     "rating": "FAIR_PRICE",
     "url": "https://www.cargurus.com/details/464458150",
     "mine": false
-   },
-   {
-    "dealer": "VIP Auto Sales & Service",
-    "city": "Franklin, OH",
-    "year": 2014,
-    "trim": "EX-L FWD",
-    "miles": 137117,
-    "price": 10995.0,
-    "market": 11522,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/466429488",
-    "mine": false
-   },
-   {
-    "dealer": " GMC Auto Sales",
-    "city": "Columbus, OH",
-    "year": 2014,
-    "trim": "EX-L FWD",
-    "miles": 149770,
-    "price": 6950.0,
-    "market": null,
-    "rating": "NA",
-    "url": "https://www.cargurus.com/details/465020567",
-    "mine": false
    }
   ],
-  "top_dealer": "Preferred Autos LLC",
-  "top_city": "West Chester, OH",
-  "top_price": 10650.0,
-  "top_market": 10828,
+  "top_dealer": "Hugh White Honda",
+  "top_city": "Columbus, OH",
+  "top_price": 9777.0,
+  "top_market": 9362,
   "top_rating": "FAIR_PRICE",
-  "top_url": "https://www.cargurus.com/details/464458150",
-  "top_miles": 138370,
-  "top_below": 178,
-  "position": 4,
+  "top_url": "https://www.cargurus.com/details/466748608",
+  "top_miles": 139548,
+  "top_below": -415,
+  "position": 6,
   "cg_price": 8994.0,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464234564",
-  "days": 28
+  "days": 31
  },
  {
   "stock": "A261121",
@@ -8289,7 +8165,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464234565",
-  "days": 28
+  "days": 31
  },
  {
   "stock": "A261128",
@@ -8307,7 +8183,7 @@
     "year": 2023,
     "trim": "LS FWD",
     "miles": 44968,
-    "price": 13491.0,
+    "price": 13291.0,
     "market": 17246,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/454959097",
@@ -8340,18 +8216,18 @@
   ],
   "top_dealer": "RS Motors",
   "top_city": "Indianapolis, IN",
-  "top_price": 13491.0,
+  "top_price": 13291.0,
   "top_market": 17246,
   "top_rating": "GREAT_PRICE",
   "top_url": "https://www.cargurus.com/details/454959097",
   "top_miles": 44968,
-  "top_below": 3755,
+  "top_below": 3955,
   "position": 6,
   "cg_price": null,
   "my_market": 17325,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464515931",
-  "days": 24
+  "days": 27
  },
  {
   "stock": "A261129",
@@ -8360,8 +8236,8 @@
   "miles": 28077,
   "my_price": 19994,
   "trim_used": "LONG RANGE DUAL MOTOR",
-  "matches": 10,
-  "competitors": 9,
+  "matches": 9,
+  "competitors": 8,
   "top3": [
    {
     "dealer": "Automotive Connection",
@@ -8376,27 +8252,27 @@
     "mine": true
    },
    {
-    "dealer": "Twins Auto of Dublin",
-    "city": "Dublin, OH",
+    "dealer": "Jeff Schmitt Buick GMC",
+    "city": "Fairborn, OH",
     "year": 2023,
     "trim": "Long Range Dual Motor AWD",
-    "miles": 27512,
-    "price": 21990.0,
-    "market": 22906,
+    "miles": 33171,
+    "price": 21500.0,
+    "market": 22868,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/452462540",
+    "url": "https://www.cargurus.com/details/459883146",
     "mine": false
    },
    {
-    "dealer": "Jeff Schmitt Chevrolet South",
-    "city": "Miamisburg, OH",
+    "dealer": "GTX Auto Group",
+    "city": "West Chester, OH",
     "year": 2024,
     "trim": "Long Range Dual Motor AWD",
-    "miles": 22906,
-    "price": 21988.0,
-    "market": 23365,
+    "miles": 37902,
+    "price": 21000.0,
+    "market": 22372,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/458529323",
+    "url": "https://www.cargurus.com/details/466543893",
     "mine": false
    }
   ],
@@ -8413,7 +8289,7 @@
   "my_market": 22583,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464515928",
-  "days": 24,
+  "days": 27,
   "my_below": 2589
  },
  {
@@ -8423,8 +8299,8 @@
   "miles": 56343,
   "my_price": null,
   "trim_used": "LT CLOTH",
-  "matches": 5,
-  "competitors": 4,
+  "matches": 7,
+  "competitors": 6,
   "top3": [
    {
     "dealer": "Chrysler Dodge Jeep RAM Hyundai of Columbus",
@@ -8451,15 +8327,15 @@
     "mine": false
    },
    {
-    "dealer": "Capital Ford of Columbus",
-    "city": "Columbus, OH",
+    "dealer": "Andy Mohr Chevrolet",
+    "city": "Plainfield, IN",
     "year": 2021,
-    "trim": "LT Cloth AWD",
-    "miles": 66201,
-    "price": 19199.0,
-    "market": null,
-    "rating": "NA",
-    "url": "https://www.cargurus.com/details/465168955",
+    "trim": "LT Cloth FWD",
+    "miles": 59626,
+    "price": 21000.0,
+    "market": 21175,
+    "rating": "FAIR_PRICE",
+    "url": "https://www.cargurus.com/details/466711073",
     "mine": false
    }
   ],
@@ -8471,12 +8347,12 @@
   "top_url": "https://www.cargurus.com/details/461353761",
   "top_miles": 57000,
   "top_below": 784,
-  "position": 5,
+  "position": 6,
   "cg_price": null,
   "my_market": 21128,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464515938",
-  "days": 24
+  "days": 27
  },
  {
   "stock": "A261133",
@@ -8485,21 +8361,9 @@
   "miles": 55432,
   "my_price": 19494,
   "trim_used": "UNLIMITED SAHARA",
-  "matches": 14,
-  "competitors": 13,
+  "matches": 16,
+  "competitors": 15,
   "top3": [
-   {
-    "dealer": "Ed Martin Ford",
-    "city": "Anderson, IN",
-    "year": 2018,
-    "trim": "Unlimited Sahara 4WD",
-    "miles": 64500,
-    "price": 19872.0,
-    "market": 22778,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/458969755",
-    "mine": false
-   },
    {
     "dealer": "Roger Williams Auto Sales LTD",
     "city": "Hillsboro, OH",
@@ -8510,6 +8374,18 @@
     "market": 23171,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/462156894",
+    "mine": false
+   },
+   {
+    "dealer": "Ed Martin Ford",
+    "city": "Anderson, IN",
+    "year": 2018,
+    "trim": "Unlimited Sahara 4WD",
+    "miles": 64500,
+    "price": 19500.0,
+    "market": 22778,
+    "rating": "GREAT_PRICE",
+    "url": "https://www.cargurus.com/details/458969755",
     "mine": false
    },
    {
@@ -8525,23 +8401,23 @@
     "mine": true
    }
   ],
-  "top_dealer": "Ed Martin Ford",
-  "top_city": "Anderson, IN",
-  "top_price": 19872.0,
-  "top_market": 22778,
+  "top_dealer": "Roger Williams Auto Sales LTD",
+  "top_city": "Hillsboro, OH",
+  "top_price": 19995.0,
+  "top_market": 23171,
   "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/458969755",
-  "top_miles": 64500,
-  "top_below": 2906,
+  "top_url": "https://www.cargurus.com/details/462156894",
+  "top_miles": 59758,
+  "top_below": 3176,
   "position": 3,
   "cg_price": 19494.0,
   "my_market": 23521,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464515929",
-  "days": 24,
+  "days": 27,
   "my_below": 4027,
-  "price_to_match_1": 20615,
-  "drop_needed": -1121
+  "price_to_match_1": 20345,
+  "drop_needed": -851
  },
  {
   "stock": "A261126",
@@ -8550,8 +8426,8 @@
   "miles": 72149,
   "my_price": null,
   "trim_used": "LE",
-  "matches": 27,
-  "competitors": 26,
+  "matches": 28,
+  "competitors": 27,
   "top3": [
    {
     "dealer": "Preferred Autos LLC",
@@ -8598,12 +8474,12 @@
   "top_url": "https://www.cargurus.com/details/457865625",
   "top_miles": 62750,
   "top_below": 1888,
-  "position": 21,
+  "position": 23,
   "cg_price": null,
   "my_market": 18326,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464515933",
-  "days": 24
+  "days": 27
  },
  {
   "stock": "A261127",
@@ -8612,8 +8488,8 @@
   "miles": 71667,
   "my_price": 7994,
   "trim_used": "SE",
-  "matches": 13,
-  "competitors": 12,
+  "matches": 12,
+  "competitors": 11,
   "top3": [
    {
     "dealer": "BMG Auto Sales LLC",
@@ -8628,18 +8504,6 @@
     "mine": false
    },
    {
-    "dealer": "Dan Cummins Chrysler Dodge Jeep Ram of Paris",
-    "city": "Paris, KY",
-    "year": 2016,
-    "trim": "SE FWD",
-    "miles": 80047,
-    "price": 6900.0,
-    "market": 10073,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/466078871",
-    "mine": false
-   },
-   {
     "dealer": "Automotive Connection",
     "city": "Fairfield, OH",
     "year": 2017,
@@ -8650,6 +8514,18 @@
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/464515932",
     "mine": true
+   },
+   {
+    "dealer": "GTX Auto Group",
+    "city": "West Chester, OH",
+    "year": 2018,
+    "trim": "SE FWD",
+    "miles": 64468,
+    "price": 11500.0,
+    "market": 12293,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/459849117",
+    "mine": false
    }
   ],
   "top_dealer": "BMG Auto Sales LLC",
@@ -8660,12 +8536,12 @@
   "top_url": "https://www.cargurus.com/details/465133331",
   "top_miles": 62250,
   "top_below": 2466,
-  "position": 3,
+  "position": 2,
   "cg_price": 7994.0,
   "my_market": 10911,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464515932",
-  "days": 24,
+  "days": 27,
   "my_below": 2917,
   "price_to_match_1": 8445,
   "drop_needed": -451
@@ -8677,8 +8553,8 @@
   "miles": 104466,
   "my_price": null,
   "trim_used": "XL SUPERCAB",
-  "matches": 2,
-  "competitors": 1,
+  "matches": 3,
+  "competitors": 2,
   "top3": [
    {
     "dealer": "Germain Kia",
@@ -8690,6 +8566,18 @@
     "market": 15439,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/464279239",
+    "mine": false
+   },
+   {
+    "dealer": "Ray Skillman Northeast GMC",
+    "city": "Indianapolis, IN",
+    "year": 2018,
+    "trim": "XL SuperCab RWD",
+    "miles": 109881,
+    "price": 13988.0,
+    "market": 15478,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/465796358",
     "mine": false
    },
    {
@@ -8713,12 +8601,12 @@
   "top_url": "https://www.cargurus.com/details/464279239",
   "top_miles": 114390,
   "top_below": 946,
-  "position": 2,
+  "position": 3,
   "cg_price": null,
   "my_market": 18670,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464515936",
-  "days": 24
+  "days": 27
  },
  {
   "stock": "A261135",
@@ -8727,28 +8615,16 @@
   "miles": 27669,
   "my_price": 20494,
   "trim_used": "SR",
-  "matches": 28,
-  "competitors": 27,
+  "matches": 24,
+  "competitors": 23,
   "top3": [
-   {
-    "dealer": "Jeff Wyler Fairfield Kia",
-    "city": "Fairfield, OH",
-    "year": 2024,
-    "trim": "SR FWD",
-    "miles": 29474,
-    "price": 17393.0,
-    "market": 19686,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/459097197",
-    "mine": false
-   },
    {
     "dealer": "Hubler Nissan",
     "city": "Indianapolis, IN",
     "year": 2025,
     "trim": "SR AWD",
     "miles": 29163,
-    "price": 22420.0,
+    "price": 22479.0,
     "market": 22978,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/455694814",
@@ -8765,25 +8641,37 @@
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/462412049",
     "mine": false
+   },
+   {
+    "dealer": "Automotive Connection",
+    "city": "Fairfield, OH",
+    "year": 2025,
+    "trim": "SR AWD",
+    "miles": 27669,
+    "price": 20494.0,
+    "market": 21849,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/464730967",
+    "mine": true
    }
   ],
-  "top_dealer": "Jeff Wyler Fairfield Kia",
-  "top_city": "Fairfield, OH",
-  "top_price": 17393.0,
-  "top_market": 19686,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/459097197",
-  "top_miles": 29474,
-  "top_below": 2293,
-  "position": 4,
+  "top_dealer": "Hubler Nissan",
+  "top_city": "Indianapolis, IN",
+  "top_price": 22479.0,
+  "top_market": 22978,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/455694814",
+  "top_miles": 29163,
+  "top_below": 499,
+  "position": 3,
   "cg_price": 20494.0,
   "my_market": 21849,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/464730967",
-  "days": 22,
+  "days": 25,
   "my_below": 1355,
-  "price_to_match_1": 19556,
-  "drop_needed": 938
+  "price_to_match_1": 21350,
+  "drop_needed": -856
  },
  {
   "stock": "A261136",
@@ -8792,8 +8680,8 @@
   "miles": 62974,
   "my_price": null,
   "trim_used": "2.5 SV",
-  "matches": 105,
-  "competitors": 104,
+  "matches": 108,
+  "competitors": 107,
   "top3": [
    {
     "dealer": "Tom Tepe Autocenter",
@@ -8840,12 +8728,12 @@
   "top_url": "https://www.cargurus.com/details/464880527",
   "top_miles": 65880,
   "top_below": 1433,
-  "position": 70,
+  "position": 77,
   "cg_price": null,
   "my_market": 17788,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/464730966",
-  "days": 22
+  "days": 25
  },
  {
   "stock": "A261137",
@@ -8854,8 +8742,8 @@
   "miles": 29553,
   "my_price": 20694,
   "trim_used": "LE",
-  "matches": 45,
-  "competitors": 44,
+  "matches": 38,
+  "competitors": 37,
   "top3": [
    {
     "dealer": "CarMax Indianapolis",
@@ -8907,7 +8795,7 @@
   "my_market": 22389,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464730968",
-  "days": 22,
+  "days": 25,
   "my_below": 1695,
   "price_to_match_1": 21140,
   "drop_needed": -446
@@ -8960,7 +8848,7 @@
   "my_market": 12594,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464730969",
-  "days": 22,
+  "days": 25,
   "my_below": 1600
  },
  {
@@ -8999,7 +8887,7 @@
   "my_market": 20395,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465127527",
-  "days": 17,
+  "days": 20,
   "my_below": 1401
  },
  {
@@ -9009,8 +8897,8 @@
   "miles": 146498,
   "my_price": 12994,
   "trim_used": "1500 LT",
-  "matches": 2,
-  "competitors": 1,
+  "matches": 3,
+  "competitors": 2,
   "top3": [
    {
     "dealer": "Paley Auto Group",
@@ -9022,6 +8910,18 @@
     "market": 14338,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/462813557",
+    "mine": false
+   },
+   {
+    "dealer": "Jeff Wyler Honda of Colerain",
+    "city": "Cincinnati, OH",
+    "year": 2016,
+    "trim": "1500 LT 4WD",
+    "miles": 150984,
+    "price": 14200.0,
+    "market": 15340,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466704259",
     "mine": false
    },
    {
@@ -9045,12 +8945,12 @@
   "top_url": "https://www.cargurus.com/details/462813557",
   "top_miles": 141758,
   "top_below": 904,
-  "position": 2,
+  "position": 3,
   "cg_price": 12994.0,
   "my_market": 15295,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465127523",
-  "days": 17,
+  "days": 20,
   "my_below": 2301,
   "price_to_match_1": 14391,
   "drop_needed": -1397
@@ -9103,73 +9003,8 @@
   "my_market": 11689,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465127522",
-  "days": 17,
+  "days": 20,
   "my_below": 1695
- },
- {
-  "stock": "A261143",
-  "car": "2013 Honda Odyssey Touring",
-  "vin": "5FNRL5H93DB064006",
-  "miles": 135364,
-  "my_price": 9494,
-  "trim_used": "TOURING",
-  "matches": 4,
-  "competitors": 3,
-  "top3": [
-   {
-    "dealer": "J1 Auto Sales",
-    "city": "Covington, KY",
-    "year": 2012,
-    "trim": "Touring FWD",
-    "miles": 144060,
-    "price": 7499.0,
-    "market": 9388,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/461070610",
-    "mine": false
-   },
-   {
-    "dealer": "Auto Credit",
-    "city": "Milford, OH",
-    "year": 2013,
-    "trim": "Touring FWD",
-    "miles": 127000,
-    "price": 10995.0,
-    "market": 10534,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/464235584",
-    "mine": false
-   },
-   {
-    "dealer": "Automotive Connection",
-    "city": "Fairfield, OH",
-    "year": 2013,
-    "trim": "Touring FWD",
-    "miles": 135364,
-    "price": 9494.0,
-    "market": 9863,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/465127525",
-    "mine": true
-   }
-  ],
-  "top_dealer": "J1 Auto Sales",
-  "top_city": "Covington, KY",
-  "top_price": 7499.0,
-  "top_market": 9388,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/461070610",
-  "top_miles": 144060,
-  "top_below": 1889,
-  "position": 3,
-  "cg_price": 9494.0,
-  "my_market": 9863,
-  "my_rating": "FAIR_PRICE",
-  "my_url": "https://www.cargurus.com/details/465127525",
-  "days": 17,
-  "my_below": 369,
-  "price_to_match_1": 7974,
-  "drop_needed": 1520
  },
  {
   "stock": "A261145",
@@ -9231,7 +9066,7 @@
   "my_market": 17819,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465127526",
-  "days": 17
+  "days": 20
  },
  {
   "stock": "A261146",
@@ -9269,7 +9104,7 @@
   "my_market": 15560,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/465127528",
-  "days": 17,
+  "days": 20,
   "my_below": 2066
  },
  {
@@ -9307,7 +9142,7 @@
   "my_market": 24344,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465127521",
-  "days": 17
+  "days": 20
  },
  {
   "stock": "A261202",
@@ -9369,7 +9204,7 @@
   "my_market": 18910,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/465640744",
-  "days": 10,
+  "days": 13,
   "my_below": 1916
  },
  {
@@ -9379,19 +9214,19 @@
   "miles": 59704,
   "my_price": null,
   "trim_used": "SXT",
-  "matches": 9,
-  "competitors": 8,
+  "matches": 8,
+  "competitors": 7,
   "top3": [
    {
-    "dealer": "Herrnstein Chrysler Dodge Jeep Kia",
-    "city": "Chillicothe, OH",
+    "dealer": "Germain Ford of Columbus",
+    "city": "Columbus, OH",
     "year": 2023,
     "trim": "SXT RWD",
-    "miles": 50231,
-    "price": 20987.0,
-    "market": 23723,
-    "rating": "GREAT_PRICE",
-    "url": "https://www.cargurus.com/details/462576803",
+    "miles": 58900,
+    "price": 21998.0,
+    "market": 22489,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/465186978",
     "mine": false
    },
    {
@@ -9407,32 +9242,32 @@
     "mine": false
    },
    {
-    "dealer": "Performance Chrysler Jeep Dodge Ram",
-    "city": "Centerville, OH",
-    "year": 2023,
+    "dealer": "Voss Honda",
+    "city": "Tipp City, OH",
+    "year": 2022,
     "trim": "SXT RWD",
-    "miles": 60431,
-    "price": 21452.0,
-    "market": 23073,
+    "miles": 56823,
+    "price": 20500.0,
+    "market": 22297,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/465463507",
+    "url": "https://www.cargurus.com/details/459302759",
     "mine": false
    }
   ],
-  "top_dealer": "Herrnstein Chrysler Dodge Jeep Kia",
-  "top_city": "Chillicothe, OH",
-  "top_price": 20987.0,
-  "top_market": 23723,
-  "top_rating": "GREAT_PRICE",
-  "top_url": "https://www.cargurus.com/details/462576803",
-  "top_miles": 50231,
-  "top_below": 2736,
-  "position": 8,
+  "top_dealer": "Germain Ford of Columbus",
+  "top_city": "Columbus, OH",
+  "top_price": 21998.0,
+  "top_market": 22489,
+  "top_rating": "GOOD_PRICE",
+  "top_url": "https://www.cargurus.com/details/465186978",
+  "top_miles": 58900,
+  "top_below": 491,
+  "position": 7,
   "cg_price": null,
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465640741",
-  "days": 10
+  "days": 13
  },
  {
   "stock": "A261204",
@@ -9441,8 +9276,8 @@
   "miles": 64342,
   "my_price": 10994,
   "trim_used": "LATITUDE",
-  "matches": 15,
-  "competitors": 14,
+  "matches": 14,
+  "competitors": 13,
   "top3": [
    {
     "dealer": "Germain Honda of Beavercreek",
@@ -9450,7 +9285,7 @@
     "year": 2018,
     "trim": "Latitude",
     "miles": 68598,
-    "price": 10339.0,
+    "price": 10442.0,
     "market": 12626,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/464574251",
@@ -9483,21 +9318,21 @@
   ],
   "top_dealer": "Germain Honda of Beavercreek",
   "top_city": "Dayton, OH",
-  "top_price": 10339.0,
+  "top_price": 10442.0,
   "top_market": 12626,
   "top_rating": "GREAT_PRICE",
   "top_url": "https://www.cargurus.com/details/464574251",
   "top_miles": 68598,
-  "top_below": 2287,
+  "top_below": 2184,
   "position": 5,
   "cg_price": 10994.0,
   "my_market": 12061,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465640743",
-  "days": 10,
+  "days": 13,
   "my_below": 1067,
-  "price_to_match_1": 9774,
-  "drop_needed": 1220
+  "price_to_match_1": 9877,
+  "drop_needed": 1117
  },
  {
   "stock": "A261201",
@@ -9534,7 +9369,7 @@
   "my_market": 10577,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465640748",
-  "days": 10
+  "days": 13
  },
  {
   "stock": "A261206",
@@ -9572,7 +9407,7 @@
   "my_market": 22717,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/465640746",
-  "days": 10,
+  "days": 13,
   "my_below": 1723
  },
  {
@@ -9582,8 +9417,8 @@
   "miles": 132682,
   "my_price": null,
   "trim_used": "S",
-  "matches": 5,
-  "competitors": 4,
+  "matches": 6,
+  "competitors": 5,
   "top3": [
    {
     "dealer": "CarTrader LLC",
@@ -9610,15 +9445,15 @@
     "mine": false
    },
    {
-    "dealer": "Fishers Imports",
-    "city": "Fishers, IN",
-    "year": 2020,
+    "dealer": "Jeff Wyler Superior Honda",
+    "city": "Cincinnati, OH",
+    "year": 2021,
     "trim": "S AWD",
-    "miles": 139280,
-    "price": 14350.0,
-    "market": 14514,
-    "rating": "FAIR_PRICE",
-    "url": "https://www.cargurus.com/details/461354589",
+    "miles": 127451,
+    "price": 15186.0,
+    "market": 16506,
+    "rating": "GOOD_PRICE",
+    "url": "https://www.cargurus.com/details/466764404",
     "mine": false
    }
   ],
@@ -9630,12 +9465,12 @@
   "top_url": "https://www.cargurus.com/details/460828021",
   "top_miles": 136657,
   "top_below": 1821,
-  "position": 4,
+  "position": 5,
   "cg_price": null,
   "my_market": 15206,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465640740",
-  "days": 10
+  "days": 13
  },
  {
   "stock": "A230502",
@@ -9653,7 +9488,7 @@
     "year": 2021,
     "trim": "Limited 7-Passenger AWD",
     "miles": 90073,
-    "price": 18920.0,
+    "price": 18630.0,
     "market": 19551,
     "rating": "GOOD_PRICE",
     "url": "https://www.cargurus.com/details/446023950",
@@ -9686,18 +9521,18 @@
   ],
   "top_dealer": "Indy Auto Man",
   "top_city": "Indianapolis, IN",
-  "top_price": 18920.0,
+  "top_price": 18630.0,
   "top_market": 19551,
   "top_rating": "GOOD_PRICE",
   "top_url": "https://www.cargurus.com/details/446023950",
   "top_miles": 90073,
-  "top_below": 631,
+  "top_below": 921,
   "position": 8,
   "cg_price": null,
   "my_market": 19942,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465955530",
-  "days": 8
+  "days": 11
  },
  {
   "stock": "A261210",
@@ -9706,8 +9541,8 @@
   "miles": 95516,
   "my_price": 26294,
   "trim_used": "XLE",
-  "matches": 14,
-  "competitors": 13,
+  "matches": 13,
+  "competitors": 12,
   "top3": [
    {
     "dealer": "iAuto",
@@ -9722,6 +9557,18 @@
     "mine": false
    },
    {
+    "dealer": "Tom Gill Chevrolet",
+    "city": "Florence, KY",
+    "year": 2022,
+    "trim": "XLE AWD",
+    "miles": 98129,
+    "price": 27093.0,
+    "market": 28788,
+    "rating": "GREAT_PRICE",
+    "url": "https://www.cargurus.com/details/462549882",
+    "mine": false
+   },
+   {
     "dealer": "Drive Direct",
     "city": "Columbus, OH",
     "year": 2022,
@@ -9731,18 +9578,6 @@
     "market": 28672,
     "rating": "GREAT_PRICE",
     "url": "https://www.cargurus.com/details/464117027",
-    "mine": false
-   },
-   {
-    "dealer": "Marshall Dry Ridge Toyota",
-    "city": "Dry Ridge, KY",
-    "year": 2022,
-    "trim": "XLE AWD",
-    "miles": 95766,
-    "price": 27929.0,
-    "market": 29039,
-    "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/464825410",
     "mine": false
    }
   ],
@@ -9754,12 +9589,12 @@
   "top_url": "https://www.cargurus.com/details/452640014",
   "top_miles": 104893,
   "top_below": 2017,
-  "position": 4,
+  "position": 5,
   "cg_price": 26294.0,
   "my_market": 27894,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465955532",
-  "days": 8,
+  "days": 11,
   "my_below": 1600,
   "price_to_match_1": 25877,
   "drop_needed": 417
@@ -9824,7 +9659,7 @@
   "my_market": 12404,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/465955528",
-  "days": 8,
+  "days": 11,
   "my_below": 2410
  },
  {
@@ -9862,7 +9697,7 @@
   "my_market": 23009,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465955529",
-  "days": 8
+  "days": 11
  },
  {
   "stock": "A261209",
@@ -9912,7 +9747,7 @@
   "my_market": 15216,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/465955531",
-  "days": 8
+  "days": 11
  },
  {
   "stock": "A261212",
@@ -9921,8 +9756,8 @@
   "miles": 76598,
   "my_price": null,
   "trim_used": "LE",
-  "matches": 12,
-  "competitors": 11,
+  "matches": 11,
+  "competitors": 10,
   "top3": [
    {
     "dealer": "Paradise Motorsports I",
@@ -9974,7 +9809,7 @@
   "my_market": null,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/466197048",
-  "days": 4
+  "days": 7
  },
  {
   "stock": "A261142",
@@ -10012,7 +9847,7 @@
   "my_market": 16536,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/464053744",
-  "days": 30,
+  "days": 33,
   "my_below": 1542
  },
  {
@@ -10050,15 +9885,15 @@
     "mine": false
    },
    {
-    "dealer": "Honda East",
-    "city": "Cincinnati, OH",
-    "year": 2021,
+    "dealer": "Car Source",
+    "city": "Grove City, OH",
+    "year": 2019,
     "trim": "M40i AWD",
-    "miles": 89812,
-    "price": 27037.0,
-    "market": 28171,
+    "miles": 96117,
+    "price": 22823.0,
+    "market": 23401,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/460765408",
+    "url": "https://www.cargurus.com/details/464492068",
     "mine": false
    }
   ],
@@ -10075,7 +9910,7 @@
   "my_market": 25359,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/466304083",
-  "days": 3,
+  "days": 6,
   "my_below": 2865
  },
  {
@@ -10101,15 +9936,15 @@
     "mine": false
    },
    {
-    "dealer": "Georgetown Auto Sales",
-    "city": "Georgetown, KY",
-    "year": 2021,
-    "trim": "300 AWD",
-    "miles": 49148,
-    "price": 28966.0,
-    "market": 29605,
+    "dealer": "Lexus of Louisville",
+    "city": "Louisville, KY",
+    "year": 2020,
+    "trim": "300 FWD",
+    "miles": 44151,
+    "price": 28000.0,
+    "market": 29269,
     "rating": "GOOD_PRICE",
-    "url": "https://www.cargurus.com/details/461069362",
+    "url": "https://www.cargurus.com/details/464933183",
     "mine": false
    },
    {
@@ -10138,7 +9973,7 @@
   "my_market": 27246,
   "my_rating": "GOOD_PRICE",
   "my_url": "https://www.cargurus.com/details/466304081",
-  "days": 3,
+  "days": 6,
   "my_below": 1252,
   "price_to_match_1": 26830,
   "drop_needed": -836
@@ -10203,7 +10038,7 @@
   "my_market": 10600,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/466304077",
-  "days": 3
+  "days": 6
  },
  {
   "stock": "A261216",
@@ -10260,12 +10095,12 @@
   "top_url": "https://www.cargurus.com/details/461404963",
   "top_miles": 108000,
   "top_below": 1808,
-  "position": 7,
+  "position": 8,
   "cg_price": null,
-  "my_market": 19924,
+  "my_market": 20154,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/466304078",
-  "days": 3
+  "days": 6
  },
  {
   "stock": "A261217",
@@ -10315,7 +10150,7 @@
   "my_market": 24890,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/466304082",
-  "days": 3,
+  "days": 6,
   "my_below": 1896
  },
  {
@@ -10354,7 +10189,7 @@
   "my_market": 26105,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/466304076",
-  "days": 3,
+  "days": 6,
   "my_below": 1611
  },
  {
@@ -10364,8 +10199,8 @@
   "miles": 48642,
   "my_price": null,
   "trim_used": "SPORT",
-  "matches": 27,
-  "competitors": 26,
+  "matches": 29,
+  "competitors": 28,
   "top3": [
    {
     "dealer": "Savvy Auto Sales",
@@ -10412,12 +10247,12 @@
   "top_url": "https://www.cargurus.com/details/465185113",
   "top_miles": 53376,
   "top_below": 1529,
-  "position": 20,
+  "position": 21,
   "cg_price": null,
   "my_market": 23954,
   "my_rating": "NA",
   "my_url": "https://www.cargurus.com/details/466304080",
-  "days": 3
+  "days": 6
  },
  {
   "stock": "A230735",
@@ -10479,7 +10314,7 @@
   "my_market": 15960,
   "my_rating": "GREAT_PRICE",
   "my_url": "https://www.cargurus.com/details/466346678",
-  "days": 3,
+  "days": 6,
   "my_below": 2466,
   "price_to_match_1": 13387,
   "drop_needed": 107
