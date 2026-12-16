@@ -906,5 +906,72 @@
   "d488",
   "d490",
   "d3108"
+ ],
+ "v3|GMC Savana 2500": [
+  "d114",
+  "d115",
+  "d3255"
+ ],
+ "v3|Ford E-Series E-350 SD XLT": [
+  "d2384",
+  "d3024"
+ ],
+ "v3|Jeep Grand Cherokee L Limited": [
+  "d3108",
+  "d490",
+  "d3212"
+ ],
+ "v3|Chevrolet Silverado 1500 Work Truck Request": [
+  "d630",
+  "d1030",
+  "d634"
+ ],
+ "v3|Subaru Outback 2.5i Limited Request": [
+  "d380",
+  "d375",
+  "d374"
+ ],
+ "v3|INFINITI Q50 3.0T Luxe Request": [
+  "d2207",
+  "d2208"
+ ],
+ "v3|Lexus IS 300 Base Request": [
+  "d2824"
+ ],
+ "v3|Tesla Model 3 Long Range Request": [
+  "d2475",
+  "d3044",
+  "d2132"
+ ],
+ "v3|Lexus GS 350 Base Request": [
+  "d2822",
+  "d2366",
+  "d918"
+ ],
+ "v3|Acura RDX SH-AWD w/Advance Request": [
+  "d921"
+ ],
+ "v3|Subaru Legacy 2.5i Limited Request": [
+  "d378",
+  "d380",
+  "d374"
+ ],
+ "v3|Ram 1500 Classic Express Request": [
+  "d2110",
+  "d665"
+ ],
+ "v3|Acura ILX w/Premium w/A-SPEC Request": [
+  "d2137",
+  "d2913"
+ ],
+ "v3|Subaru Outback Premium Request": [
+  "d380",
+  "d375",
+  "d378"
+ ],
+ "v3|Toyota Corolla LE Premium": [
+  "d295",
+  "d3243",
+  "d3154"
  ]
 }
