@@ -601,5 +601,14 @@
   "previous": 24999,
   "new": 23999,
   "reduced": 1000
+ },
+ {
+  "date": "2026-12-16",
+  "vin": "JF2SKAEC3PH510092",
+  "stock": "D260904",
+  "ymm": "2023 Subaru Forester Premium",
+  "previous": 26499,
+  "new": 25999,
+  "reduced": 500
  }
 ]
