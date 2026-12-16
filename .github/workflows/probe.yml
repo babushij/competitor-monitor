@@ -1,11 +1,16 @@
-name: probe
+name: full-prices
 on: {workflow_dispatch: {}}
+permissions: {contents: write}
 jobs:
   p:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install playwright && python -m playwright install --with-deps chromium
-      - run: python tools/probe_prices.py
+      - run: python tools/full_prices.py
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add cg/full_prices.json && git commit -m "full prices" && git pull --rebase -X theirs origin main && git push
