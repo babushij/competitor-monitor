@@ -4523,19 +4523,6 @@
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-16"
  },
- "5UXTR9C57KLP90752": {
-  "vin": "5UXTR9C57KLP90752",
-  "lid": "beb2c4c8-2b54-4576-9f3c-74c5d7030b25",
-  "year": "2019",
-  "make": "BMW",
-  "model": "X3 xDrive30i",
-  "price": 15499,
-  "miles": 95872,
-  "url": "https://www.autoconnectionoh.com/Inventory/Details/beb2c4c8-2b54-4576-9f3c-74c5d7030b25",
-  "stock": "D261202",
-  "first_seen": "2026-12-08",
-  "last_seen": "2026-12-16"
- },
  "WVWPP7AU7GW917013": {
   "vin": "WVWPP7AU7GW917013",
   "lid": "5d5a68c9-c81a-4c6f-8ded-130e0595c985",
@@ -4646,7 +4633,7 @@
   "year": "2024",
   "make": "Alfa",
   "model": "Romeo Tonale Hybrid Ti",
-  "price": 22999,
+  "price": 22499,
   "miles": 19581,
   "url": "https://www.autoconnectionoh.com/Inventory/Details/a6a3ba5b-340a-4c33-8d16-1525f7e7a609",
   "stock": "D261157",
@@ -5170,6 +5157,45 @@
   "miles": 212005,
   "url": "https://www.autoconnectionoh.com/Inventory/Details/0feac178-7eaa-4aba-a814-3e5ce39f16fc",
   "stock": "A261123",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "WDC0G4KB0GF012295": {
+  "vin": "WDC0G4KB0GF012295",
+  "lid": "36074369-efd4-4d86-8295-cc0ca63fd71f",
+  "year": "2016",
+  "make": "Mercedes-Benz",
+  "model": "GLC GLC 300 4MATIC",
+  "price": 12999,
+  "miles": 102205,
+  "url": "https://www.autoconnectionoh.com/Inventory/Details/36074369-efd4-4d86-8295-cc0ca63fd71f",
+  "stock": "D261227",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "5N1AT2MV5HC820447": {
+  "vin": "5N1AT2MV5HC820447",
+  "lid": "cccc5db6-3815-49cf-ac6e-bd7a708e33c1",
+  "year": "2017",
+  "make": "Nissan",
+  "model": "Rogue SV",
+  "price": 10999,
+  "miles": 66294,
+  "url": "https://www.autoconnectionoh.com/Inventory/Details/cccc5db6-3815-49cf-ac6e-bd7a708e33c1",
+  "stock": "D261229",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ "5N1AR2MM7EC608120": {
+  "vin": "5N1AR2MM7EC608120",
+  "lid": "f7be7055-29b0-4729-a99a-f92690652602",
+  "year": "2014",
+  "make": "Nissan",
+  "model": "Pathfinder SL",
+  "price": 9999,
+  "miles": 89505,
+  "url": "https://www.autoconnectionoh.com/Inventory/Details/f7be7055-29b0-4729-a99a-f92690652602",
+  "stock": "D261228",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16"
  }
