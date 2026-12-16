@@ -583,5 +583,23 @@
   "previous": 15999,
   "new": 15499,
   "reduced": 500
+ },
+ {
+  "date": "2026-12-15",
+  "vin": "2HGFE4F82SH318587",
+  "stock": "D261018",
+  "ymm": "2025 Honda Civic Hybrid Sport Touring",
+  "previous": 27499,
+  "new": 26499,
+  "reduced": 1000
+ },
+ {
+  "date": "2026-12-15",
+  "vin": "2HGFE2F53TH517806",
+  "stock": "D261132",
+  "ymm": "2026 Honda Civic Sport",
+  "previous": 24999,
+  "new": 23999,
+  "reduced": 1000
  }
 ]
