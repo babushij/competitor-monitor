@@ -37,12 +37,21 @@ th{background:#1e293b;position:sticky;top:0}
 .cgf button.on{background:#38bdf8;color:#0f172a}
 #cgb tr.car{cursor:pointer}#cgb tr.car:hover{background:#334155}#cgb tr.t3 td{background:#0f172a;font-size:12px;color:#cbd5e1}
 .pill{font-size:11px;border-radius:10px;padding:2px 8px;background:#334155}
+.adg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.ad{background:#0f172a;border:1px solid #334155;border-radius:10px;overflow:hidden}
+.ad .ph{position:relative;aspect-ratio:4/3;background:#334155}.ad img{width:100%;height:100%;object-fit:cover;display:block}
+.ad .bdg{position:absolute;top:8px;left:8px;background:#dc2626;color:#fff;font-weight:700;font-size:12px;border-radius:6px;padding:3px 8px}
+.ad .bd{padding:10px}.ad .t{font-weight:600;font-size:14px}.ad .m{font-size:12px;color:#94a3b8}
+.ad .pr{font-size:20px;font-weight:700;color:#38bdf8;margin:4px 0}.ad .pr span{display:block;font-size:13px;color:#94a3b8;font-weight:400}
+.ad summary{cursor:pointer;font-size:13px;color:#38bdf8;margin-top:6px}.ad pre{white-space:pre-wrap;font-family:inherit;font-size:12px;background:#1e293b;border-radius:6px;padding:8px;margin:6px 0 0;color:#cbd5e1}
+.add{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin-top:10px}.add h4{margin:0 0 4px;font-size:14px}
+.dry{font-size:11px;background:#422006;color:#fbbf24;border:1px solid #854d0e;border-radius:6px;padding:1px 7px;margin-left:6px;font-weight:400}
 </style></head><body>
 <div id="lock"><input id="pw" type="password" placeholder="Password" onkeydown="if(event.key=='Enter')unlock()"></div>
 <header>Competitor Sold Tracker</header>
 <div class="nav">
 <button data-go="top">Summary</button><button data-go="topmk">Top makes &amp; models</button><button data-go="montbl">Monthly</button>
-<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="mvm">My cars vs market</button><button data-go="cgb">CarGurus</button><button data-go="nt3">Not in top 3</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
+<button data-go="dts">Days to sell</button><button data-go="pdrop">Price drops</button><button data-go="mvm">My cars vs market</button><button data-go="cgb">CarGurus</button><button data-go="nt3">Not in top 3</button><button data-go="adsec">Car ads</button><button data-go="rows">Sold list</button><button data-go="aged">Aged inventory</button></div>
 
 <div class="rng" id="rng"></div>
 <div class="cards">
@@ -69,6 +78,11 @@ th{background:#1e293b;position:sticky;top:0}
 <div class="mon" style="margin-top:12px"><div class="box"><h3>Not in top 3 <span id="nt3sum" style="color:#94a3b8;font-weight:400;font-size:12px"></span></h3>
 <div style="color:#94a3b8;font-size:12px">My A cars ranked 4th or lower. CarGurus ranks by deal rating first (Great, Good, Fair), then other factors. Drops are estimates (≈): CarGurus = match that car's discount below market; Cars.com = $1 under its price. "Needs … rating" = that car has a better rating even though you're already further below market; CarGurus sets the cutoff. "Not price" = same rating, ranked ahead on other factors. The small label under each drop is that car's rating.</div>
 <div style="overflow-x:auto"><table><thead><tr><th>Site</th><th>Stock</th><th>Vehicle</th><th>Position</th><th>My price</th><th>My rating</th><th>Drop to #1</th><th>Drop to #2</th><th>Drop to #3</th><th>#1 dealer</th><th>#1 price</th><th>Cost</th><th>Spread</th><th>Spread if #1</th></tr></thead><tbody id="nt3"></tbody></table></div></div></div>
+<div class="mon" style="margin-top:12px" id="adsec"><div class="box"><h3>Car ads <span class="dry" id="addry">Dry run: nothing posted</span> <span id="adsum" style="color:#94a3b8;font-weight:400;font-size:12px"></span></h3>
+<div class="adg" id="adtoday"></div>
+<div style="font-size:12px;color:#94a3b8;margin-top:8px">Regular and special prices are read from each car's page, with the $396 doc fee added to both. Special is for cash or own financing; financing with you is at the regular price.</div>
+<h3 style="margin-top:14px">Lined up next</h3><div class="add" id="adnext"></div>
+<div style="font-size:12px;color:#94a3b8;margin-top:6px">Prices shown are the special price with doc fee. Each car is checked again the morning it posts: still listed, photos, price.</div></div></div>
 <div style="height:12px"></div><div id="chip"></div>
 <div class="ctl"><select id="dealer"><option value="">All dealers</option></select>
 <input id="q" placeholder="Search make, model, VIN"></div>
@@ -101,7 +115,21 @@ async function load(){
  try{mine=await (await fetch("data/mine.json?"+Date.now())).json();}catch(e){}
  try{cg=await (await fetch("data/cg.json?"+Date.now())).json();}catch(e){}
  try{ccm=await (await fetch("data/carscom.json?"+Date.now())).json();}catch(e){}
+ try{renderAds(await (await fetch("data/ads.json?"+Date.now())).json());}catch(e){adsum.textContent="No ad run saved yet";}
  inv.textContent=tot; invd.innerHTML=parts.join(" · "); render();
+}
+function esc(x){return String(x??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function money(v){return v==null?"–":"$"+Number(v).toLocaleString();}
+function renderAds(a){
+ const dt=d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
+ addry.style.display=a.dry_run?"":"none";
+ adsum.textContent=`${dt(a.date)} · ${a.per_day} a day · ${a.a_stock} A-stock of ${a.inventory} · ${a.drops_waiting} price drops waiting`;
+ adtoday.innerHTML=a.today.length?a.today.map(c=>`<div class="ad"><div class="ph">${c.photo?`<img loading="lazy" src="${esc(c.photo)}" alt="">`:""}${c.regular?`<span class="bdg">Special price</span>`:""}</div>
+<div class="bd"><div class="t"><a href="${esc(c.url)}" target="_blank" style="color:inherit">${esc(c.ymm)}</a></div>
+<div class="pr">${c.regular?`<span>Regular ${money(c.regular)}</span>Special `:""}${money(c.special)}</div>
+<div class="m">${c.miles?Number(c.miles).toLocaleString()+" mi · ":""}#${esc(c.stock)} · ${c.photos} photos · ${esc(c.kind)}</div>
+<details><summary>Caption</summary><pre>${esc(c.caption)}</pre></details></div></div>`).join(""):'<div style="color:#94a3b8">No cars passed the checks today.</div>';
+ adnext.innerHTML=a.lineup.map(d=>`<div><h4>${dt(d.date)}</h4><table><tbody>${d.cars.map(c=>`<tr><td style="color:#94a3b8;font-size:12px">${esc(c.stock)}</td><td>${esc(c.ymm)}</td><td style="text-align:right">${money(c.special)}</td><td style="font-size:12px;color:${c.kind=="price drop"?"#f87171":"#64748b"}">${esc(c.kind)}</td></tr>`).join("")}</tbody></table></div>`).join("");
 }
 const RANGES=[["7 days",7],["30 days",30],["90 days",90],["Year to date","ytd"],["Last year","ly"],["All","all"]];
 let range=7, sk="sold_detected", sdir=-1;

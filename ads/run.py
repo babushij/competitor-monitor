@@ -1,7 +1,7 @@
 """Daily ad engine run (DRY RUN: posts nothing, connects nothing).
 1) refresh own inventory (scraper.scrape_mine)  2) snapshot + price history + price-drop queue
 3) check today's picks on the website (listed, photos, price)  4) write ads/preview.md with today's 5 and the next 6 days."""
-import json, re, sys, time, copy, datetime, pathlib, shutil, tempfile
+import json, os, re, sys, time, copy, datetime, pathlib, shutil, tempfile
 from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "ads"))
@@ -10,7 +10,7 @@ from engine import Engine, caption, PER_DAY, MIN_PHOTOS
 from playwright.sync_api import sync_playwright
 
 FEE = 396                           # doc fee, confirmed by Ilya Dec 13; the site's "Price" = special price + fee
-PRICE_NOTE = "Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration."
+PRICE_NOTE = "Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration."
 DRY_RUN = True
 TODAY = datetime.datetime.now(ZoneInfo("America/New_York")).date()
 STATE = ROOT / "ads" / "state"
@@ -33,14 +33,21 @@ def check(page, c):
     shown = int(m.group(1).replace(",", "")) if m else None
     ad = c["price"] + FEE
     if shown and shown != ad: print(f"  note {c['stock']}: site Price ${shown:,} vs expected ${ad:,}; using site Price")
+    r = re.search(r"Vehicle Price\s*\$\s*([\d,]+)\s*\$\s*([\d,]+)", t)   # "Vehicle Price $29,999 $25,994" = regular, special
+    regular = int(r.group(1).replace(",", "")) if r else None
+    if regular and shown and regular <= shown - FEE: regular = None          # only a real regular price above the special
+    try:
+        photo = page.evaluate("""() => { const m = document.querySelector('meta[property="og:image"]'); if (m && m.content) return m.content;
+            const i = [...document.images].map(x => x.currentSrc || x.src).find(s => /carsforsale\\.com/.test(s) && /\\.(jpe?g|png|webp)/i.test(s)); return i || ""; }""")
+    except Exception: photo = ""
     low, feats = t.lower(), []
     for k, name in FEATURES:
         if k in low and name not in feats: feats.append(name)
-    return {"listed": listed, "photos": photos, "ad_price": shown or ad, "fee": FEE, "features": feats[:5], "price_note": PRICE_NOTE}
+    return {"listed": listed, "photos": photos, "ad_price": shown or ad, "regular": regular, "photo": photo, "fee": FEE, "features": feats[:5], "price_note": PRICE_NOTE}
 
 def main():
     prev = ROOT / "ads" / "preview.md"
-    if prev.exists() and TODAY.strftime('%a %b %-d, %Y') in prev.read_text().splitlines()[0]:
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and prev.exists() and TODAY.strftime('%a %b %-d, %Y') in prev.read_text().splitlines()[0]:
         print("Today's run already done; nothing to do"); return   # backup schedule slots skip once a run succeeded
     e = Engine(STATE)
     with sync_playwright() as p:
@@ -81,17 +88,28 @@ def main():
         q = next((q for q in e.queue if q["vin"] == v), None)
         lines += ["```", caption(e.inv[v], details[v], q), "```", ""]
     lines += ["## Lined up next (photos, sold status and price checked the morning they post)", ""]
+    lineup = []
     for n in range(1, 7):
-        d = (TODAY + datetime.timedelta(days=n)).isoformat()
+        d = (TODAY + datetime.timedelta(days=n)).isoformat(); day = {"date": d, "cars": []}; lineup.append(day)
         nxt, _ = sim.pick(d, est)
         lines.append(f"**{(TODAY + datetime.timedelta(days=n)).strftime('%a %b %-d')}**")
         for kind, v in nxt:
             c = sim.inv[v]; q = next((q for q in sim.queue if q["vin"] == v), None)
             tag = f"price drop -${q['reduced']:,}" if q else "rotation"
             lines.append(f"- {c['stock']} {sim.ymm(c)}, ${est[v]['ad_price']:,}, {tag}")
+            day["cars"].append({"stock": c["stock"], "ymm": sim.ymm(c), "special": est[v]["ad_price"], "kind": "price drop" if q else "rotation", "url": c.get("url", "")})
         lines.append(""); sim.record(d, nxt, est)
     lines += ["## Price-drop history (last 30)", ""] + [f"- {d['date']}: {d['stock']} {d['ymm']} ${d['previous']+FEE:,} -> ${d['new']+FEE:,}" for d in e.drops[-30:][::-1]]
     (ROOT / "ads/preview.md").write_text("\n".join(lines) + "\n")
+    today = []
+    for kind, v in picks:
+        c, d = e.inv[v], details[v]; q = next((q for q in e.queue if q["vin"] == v), None)
+        today.append({"stock": c["stock"], "ymm": e.ymm(c), "miles": c.get("miles"), "url": c.get("url", ""), "photo": d.get("photo", ""),
+                      "photos": d["photos"], "special": d["ad_price"], "regular": (d["regular"] + FEE) if d.get("regular") else None,
+                      "kind": "price drop" if q else "rotation", "caption": caption(c, d, q)})
+    (ROOT / "docs/data/ads.json").write_text(json.dumps({"date": TODAY.isoformat(), "dry_run": DRY_RUN, "per_day": PER_DAY,
+        "inventory": len(e.inv), "a_stock": sum(1 for c in e.inv.values() if c.get("stock", "").startswith("A")),
+        "drops_waiting": len(e.queue), "today": today, "lineup": lineup}, indent=1))
     print("\n".join(lines[:40]))
 
 if __name__ == "__main__":

@@ -101,20 +101,16 @@ class Engine:
         if rot and all(v in self.cycle for v in rot): self.cycle = []          # rotation finished, start over
 
 def caption(c, d, drop, phone="(513) 960-7041"):
-    ymm = Engine.ymm(c); price = f"${d['ad_price']:,}"
-    lines = []
-    if drop:
-        lines.append(f"PRICE DROP: {ymm}")
-        lines.append(f"Now {price}, down ${drop['reduced']:,} from ${drop['previous'] + d['fee']:,}.")
-    else:
-        lines.append(f"{ymm}")
-        lines.append(f"{price}")
+    """Post text. Prices as on the car's page plus the doc fee: regular (financing with us) and special (cash or own financing)."""
+    ymm = Engine.ymm(c); fee = d.get("fee", 0)
+    special = d["ad_price"]; regular = d.get("regular")
+    lines = [f"SPECIAL PRICE: {ymm}" if regular else ymm]
+    lines.append(f"Regular price ${regular + fee:,}. Special price ${special:,}." if regular else f"Special price ${special:,}.")
     lines.append(f"{c['miles']:,} miles | Stock #{c['stock']}")
     if d.get("features"): lines.append("Highlights: " + ", ".join(d["features"][:5]) + ".")
     lines.append(f"Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text {phone}.")
     lines.append(f"Full details and all {d['photos']} photos: {c['url']}")
     lines.append(d.get("price_note", "Price includes dealer fees. Plus tax, title and registration."))
     tags = ["#AutomotiveConnection", "#FairfieldOH", "#CincinnatiCars", "#UsedCars", f"#{c['make'].replace(' ','').replace('-','')}"]
-    if drop: tags.append("#PriceDrop")
     lines.append(" ".join(tags))
     return "\n".join(lines)
