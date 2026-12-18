@@ -1,63 +1,63 @@
 # Ad engine dry run: Thu Dec 17, 2026
 
 Nothing is posted yet. 5 A-stock cars a day, every day: price drops first (oldest first), then a rotation of the rest.
-Inventory 396 cars, 198 A-stock. Price drops waiting: 19.
+Inventory 402 cars, 203 A-stock. Price drops waiting: 18.
 
 ## Today's posts
 
 ```
-PRICE DROP: 2018 Jeep Wrangler Unlimited Rubicon
-Now $26,390, down $1,000 from $27,390.
+SPECIAL PRICE: 2018 Jeep Wrangler Unlimited Rubicon
+Regular price $30,395. Special price $26,390.
 39,899 miles | Stock #A240829
 Highlights: Apple CarPlay, Android Auto, 4WD, Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
 Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/d44d7441-6289-402e-a774-a93d2d683823
-Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration.
-#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep #PriceDrop
+Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
+#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep
 ```
 
 ```
-PRICE DROP: 2017 Jeep Patriot Latitude
-Now $6,290, down $600 from $6,890.
+SPECIAL PRICE: 2017 Jeep Patriot Latitude
+Regular price $9,390. Special price $6,290.
 117,383 miles | Stock #A260508T
 Highlights: Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
 Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/c237e760-b0e9-4eca-bca2-a85fac3726aa
-Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration.
-#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep #PriceDrop
+Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
+#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep
 ```
 
 ```
-PRICE DROP: 2017 GMC Sierra 1500 Base
-Now $10,390, down $996 from $11,386.
+SPECIAL PRICE: 2017 GMC Sierra 1500 Base
+Regular price $13,395. Special price $10,390.
 172,499 miles | Stock #A260811
 Highlights: Apple CarPlay, Android Auto.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
 Full details and all 17 photos: https://www.autoconnectionoh.com/Inventory/Details/218865ac-de2b-488c-bb6d-d7e3353904dc
-Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration.
-#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #GMC #PriceDrop
+Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
+#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #GMC
 ```
 
 ```
-PRICE DROP: 2024 Toyota Camry LE
-Now $23,390, down $1,000 from $24,390.
+SPECIAL PRICE: 2024 Toyota Camry LE
+Regular price $26,395. Special price $23,390.
 27,525 miles | Stock #A260814
 Highlights: Apple CarPlay, Android Auto, Adaptive cruise, Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
 Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/4d64a512-b39b-4330-b90f-edf2fdeaffe7
-Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration.
-#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Toyota #PriceDrop
+Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
+#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Toyota
 ```
 
 ```
-PRICE DROP: 2016 Kia Soul +
-Now $7,890, down $500 from $8,390.
+SPECIAL PRICE: 2016 Kia Soul +
+Regular price $11,395. Special price $7,890.
 86,112 miles | Stock #A260824
 Highlights: Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
 Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/5f090a5d-b39b-42a4-8256-920c0a07ad58
-Cash or own-financing price, includes $396 doc fee. Plus tax, title and registration.
-#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Kia #PriceDrop
+Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
+#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Kia
 ```
 
 ## Lined up next (photos, sold status and price checked the morning they post)
@@ -79,30 +79,30 @@ Cash or own-financing price, includes $396 doc fee. Plus tax, title and registra
 **Sun Dec 20**
 - A260937 2022 Chevrolet Colorado LT, $15,390, price drop -$400
 - A261021 2019 Nissan Rogue SV, $9,890, price drop -$500
-- A261127 2017 Ford Escape SE, $8,390, price drop -$900
 - A261137 2026 Toyota Corolla LE, $21,090, price drop -$300
 - A210638 2015 Audi A8 L 4.0T quattro, $16,390, rotation
+- A211047 2011 Chrysler 200 Limited, $9,390, rotation
 
 **Mon Dec 21**
-- A211047 2011 Chrysler 200 Limited, $9,390, rotation
 - A211228 2020 Toyota 4Runner SR5 Premium, $34,390, rotation
 - A220420 2018 Ford Focus SE, $13,390, rotation
 - A220610 2018 Mazda CX-3 Grand Touring, $17,890, rotation
 - A220629 2016 Volkswagen Tiguan 2.0T SE, $13,395, rotation
+- A220630 2009 Audi S5 quattro, $12,390, rotation
 
 **Tue Dec 22**
-- A220630 2009 Audi S5 quattro, $12,390, rotation
 - A220813 2020 Toyota RAV4 Hybrid Limited, $25,390, rotation
 - A220814 2020 Subaru Outback Limited, $31,791, rotation
 - A220918 2016 Nissan Altima 2.5 SR, $8,390, rotation
 - A220923 2019 Nissan Rogue Sport SV, $16,890, rotation
+- A221101 2012 BMW 3 Series 328i, $9,390, rotation
 
 **Wed Dec 23**
-- A221101 2012 BMW 3 Series 328i, $9,390, rotation
 - A221127 2018 Chevrolet Colorado Work Truck, $14,390, rotation
 - A230230 2013 Ford F-550 Super Duty Crew Cab, $22,390, rotation
 - A230519 2017 Ford F-150 XLT, $19,390, rotation
 - A230522 2017 GMC Canyon SLT, $20,390, rotation
+- A230523 2019 Chevrolet Express 2500, $12,390, rotation
 
 ## Price-drop history (last 30)
 

@@ -171,16 +171,6 @@
  },
  {
   "date": "2026-12-11",
-  "vin": "1FMCU0GDXHUD52416",
-  "stock": "A261127",
-  "ymm": "2017 Ford Escape SE",
-  "previous": 8894,
-  "new": 7994,
-  "reduced": 900,
-  "last_drop": "2026-12-11"
- },
- {
-  "date": "2026-12-11",
   "vin": "5YFB4MDE6TP381101",
   "stock": "A261137",
   "ymm": "2026 Toyota Corolla LE",
