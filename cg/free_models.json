@@ -973,5 +973,23 @@
   "d295",
   "d3243",
   "d3154"
+ ],
+ "v3|Nissan Sentra SV Request": [
+  "d249"
+ ],
+ "v3|Toyota Camry SE Request": [
+  "d292",
+  "d293",
+  "d2908"
+ ],
+ "v3|Ford F-250 Super Duty XL Request": [
+  "d341",
+  "d340",
+  "d343"
+ ],
+ "v3|Chevrolet Silverado 1500 Custom Trail Boss Request": [
+  "d630",
+  "d634",
+  "d1030"
  ]
 }
