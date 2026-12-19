@@ -619,5 +619,14 @@
   "previous": 22999,
   "new": 22499,
   "reduced": 500
+ },
+ {
+  "date": "2026-12-19",
+  "vin": "WBACH3342YLF71988",
+  "stock": "D261135",
+  "ymm": "2000 BMW Z3 2.8",
+  "previous": 10499,
+  "new": 9999,
+  "reduced": 500
  }
 ]
