@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "dry_run": true,
  "per_day": 5,
- "inventory": 404,
- "a_stock": 202,
- "drops_waiting": 18,
+ "inventory": 399,
+ "a_stock": 200,
+ "drops_waiting": 17,
  "today": [
   {
    "stock": "A240829",
@@ -55,29 +55,22 @@
    "caption": "SPECIAL PRICE: 2024 Toyota Camry LE\nRegular price $26,395. Special price $23,390.\n27,525 miles | Stock #A260814\nHighlights: Apple CarPlay, Android Auto, Adaptive cruise, Bluetooth.\nCome see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.\nFull details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/4d64a512-b39b-4330-b90f-edf2fdeaffe7\nSpecial price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.\n#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Toyota"
   },
   {
-   "stock": "A260824",
-   "ymm": "2016 Kia Soul +",
-   "miles": 86112,
-   "url": "https://www.autoconnectionoh.com/Inventory/Details/5f090a5d-b39b-42a4-8256-920c0a07ad58",
-   "photo": "https://cdn05.carsforsale.com/0160bbd427eeff6716c8256ef6141e8c/0160bbd427eeff6716c8256ef6141e8c.jpg?width=960&height=1280&format=&sig=0af813f5e91604b0",
-   "photos": 22,
-   "special": 7890,
-   "regular": 11395,
+   "stock": "A230625",
+   "ymm": "2014 Chevrolet Camaro LS",
+   "miles": 105420,
+   "url": "https://www.autoconnectionoh.com/Inventory/Details/62d3c351-dcc6-4a7f-a939-24aa584c649c",
+   "photo": "https://cdn05.carsforsale.com/016733a411639d9fab4c0c26c3124536/016733a411639d9fab4c0c26c3124536.jpg?width=960&height=1280&format=&sig=19e31b4ea5489056",
+   "photos": 19,
+   "special": 10390,
+   "regular": 13395,
    "kind": "price drop",
-   "caption": "SPECIAL PRICE: 2016 Kia Soul +\nRegular price $11,395. Special price $7,890.\n86,112 miles | Stock #A260824\nHighlights: Bluetooth.\nCome see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.\nFull details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/5f090a5d-b39b-42a4-8256-920c0a07ad58\nSpecial price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.\n#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Kia"
+   "caption": "SPECIAL PRICE: 2014 Chevrolet Camaro LS\nRegular price $13,395. Special price $10,390.\n105,420 miles | Stock #A230625\nHighlights: Bluetooth.\nCome see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.\nFull details and all 19 photos: https://www.autoconnectionoh.com/Inventory/Details/62d3c351-dcc6-4a7f-a939-24aa584c649c\nSpecial price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.\n#AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Chevrolet"
   }
  ],
  "lineup": [
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "cars": [
-    {
-     "stock": "A230625",
-     "ymm": "2014 Chevrolet Camaro LS",
-     "special": 10390,
-     "kind": "price drop",
-     "url": "https://www.autoconnectionoh.com/Inventory/Details/62d3c351-dcc6-4a7f-a939-24aa584c649c"
-    },
     {
      "stock": "A260219",
      "ymm": "2024 Chevrolet Trax LT",
@@ -105,19 +98,19 @@
      "special": 20890,
      "kind": "price drop",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/1317e033-6d37-4df0-8f7b-ff15790aa6aa"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "cars": [
+    },
     {
      "stock": "A250516",
      "ymm": "2021 Ford EcoSport S",
      "special": 9990,
      "kind": "price drop",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/db63dff5-1825-480f-bd86-160497ba34e9"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "cars": [
     {
      "stock": "A250621",
      "ymm": "2022 Kia K5 GT-Line",
@@ -145,19 +138,19 @@
      "special": 22390,
      "kind": "price drop",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/c4366450-0b1a-48c1-a596-026723494ee7"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "cars": [
+    },
     {
      "stock": "A260937",
      "ymm": "2022 Chevrolet Colorado LT",
      "special": 15390,
      "kind": "price drop",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/e444b0ae-27a0-4bdd-812a-9572a19acc03"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "cars": [
     {
      "stock": "A261021",
      "ymm": "2019 Nissan Rogue SV",
@@ -185,19 +178,19 @@
      "special": 9390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/902e61c1-83e3-47e1-a97b-90a0c879a0b3"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "cars": [
+    },
     {
      "stock": "A211228",
      "ymm": "2020 Toyota 4Runner SR5 Premium",
      "special": 34390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/f1fc8e57-e2cc-43b1-838e-fa7e08a462dc"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "cars": [
     {
      "stock": "A220420",
      "ymm": "2018 Ford Focus SE",
@@ -225,19 +218,19 @@
      "special": 12390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/a0eba4a0-48b0-4de1-802f-a01d4222b4ba"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "cars": [
+    },
     {
      "stock": "A220813",
      "ymm": "2020 Toyota RAV4 Hybrid Limited",
      "special": 25390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/b58581eb-7596-47b2-b1c3-827ebab2d493"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "cars": [
     {
      "stock": "A220814",
      "ymm": "2020 Subaru Outback Limited",
@@ -265,19 +258,19 @@
      "special": 9390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/95dd0347-1abe-4edc-bad3-2f52db5cbb5d"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "cars": [
+    },
     {
      "stock": "A221127",
      "ymm": "2018 Chevrolet Colorado Work Truck",
      "special": 14390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/d3b23341-a6b0-4bf9-9b1f-43f381065bf7"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "cars": [
     {
      "stock": "A230230",
      "ymm": "2013 Ford F-550 Super Duty Crew Cab",
@@ -305,6 +298,13 @@
      "special": 12390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/a421e3a3-8030-41ca-a1eb-71a2e72a915e"
+    },
+    {
+     "stock": "A230813",
+     "ymm": "2018 BMW X5 xDrive35i",
+     "special": 19390,
+     "kind": "rotation",
+     "url": "https://www.autoconnectionoh.com/Inventory/Details/9705f16c-1ba8-42ba-905c-658c3fc5675f"
     }
    ]
   }
