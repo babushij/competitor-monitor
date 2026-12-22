@@ -1,10 +1,10 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "dry_run": true,
  "per_day": 5,
- "inventory": 399,
- "a_stock": 200,
- "drops_waiting": 17,
+ "inventory": 397,
+ "a_stock": 198,
+ "drops_waiting": 18,
  "today": [
   {
    "stock": "A240829",
@@ -69,7 +69,7 @@
  ],
  "lineup": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "cars": [
     {
      "stock": "A260219",
@@ -109,7 +109,7 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "cars": [
     {
      "stock": "A250621",
@@ -149,7 +149,7 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "cars": [
     {
      "stock": "A261021",
@@ -166,6 +166,13 @@
      "url": "https://www.autoconnectionoh.com/Inventory/Details/1772dbaa-6ccb-4ce6-9250-7c80658147fc"
     },
     {
+     "stock": "A251108",
+     "ymm": "2021 Audi A6 quattro Sport Prem Plus 45 TFSI",
+     "special": 20390,
+     "kind": "price drop",
+     "url": "https://www.autoconnectionoh.com/Inventory/Details/791138a1-5b92-4de4-8f2c-280903438af8"
+    },
+    {
      "stock": "A210638",
      "ymm": "2015 Audi A8 L 4.0T quattro",
      "special": 16390,
@@ -178,19 +185,19 @@
      "special": 9390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/902e61c1-83e3-47e1-a97b-90a0c879a0b3"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "cars": [
     {
      "stock": "A211228",
      "ymm": "2020 Toyota 4Runner SR5 Premium",
      "special": 34390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/f1fc8e57-e2cc-43b1-838e-fa7e08a462dc"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "cars": [
+    },
     {
      "stock": "A220420",
      "ymm": "2018 Ford Focus SE",
@@ -218,19 +225,19 @@
      "special": 12390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/a0eba4a0-48b0-4de1-802f-a01d4222b4ba"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "cars": [
     {
      "stock": "A220813",
      "ymm": "2020 Toyota RAV4 Hybrid Limited",
      "special": 25390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/b58581eb-7596-47b2-b1c3-827ebab2d493"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "cars": [
+    },
     {
      "stock": "A220814",
      "ymm": "2020 Subaru Outback Limited",
@@ -258,19 +265,19 @@
      "special": 9390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/95dd0347-1abe-4edc-bad3-2f52db5cbb5d"
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "cars": [
     {
      "stock": "A221127",
      "ymm": "2018 Chevrolet Colorado Work Truck",
      "special": 14390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/d3b23341-a6b0-4bf9-9b1f-43f381065bf7"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "cars": [
+    },
     {
      "stock": "A230230",
      "ymm": "2013 Ford F-550 Super Duty Crew Cab",
@@ -298,13 +305,6 @@
      "special": 12390,
      "kind": "rotation",
      "url": "https://www.autoconnectionoh.com/Inventory/Details/a421e3a3-8030-41ca-a1eb-71a2e72a915e"
-    },
-    {
-     "stock": "A230813",
-     "ymm": "2018 BMW X5 xDrive35i",
-     "special": 19390,
-     "kind": "rotation",
-     "url": "https://www.autoconnectionoh.com/Inventory/Details/9705f16c-1ba8-42ba-905c-658c3fc5675f"
     }
    ]
   }

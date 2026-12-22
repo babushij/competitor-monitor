@@ -168,5 +168,15 @@
   "new": 20694,
   "reduced": 300,
   "last_drop": "2026-12-11"
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "WAUE3AF28MN053417",
+  "stock": "A251108",
+  "ymm": "2021 Audi A6 quattro Sport Prem Plus 45 TFSI",
+  "previous": 22494,
+  "new": 19994,
+  "reduced": 2500,
+  "last_drop": "2026-12-22"
  }
 ]

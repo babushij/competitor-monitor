@@ -628,5 +628,68 @@
   "previous": 10499,
   "new": 9999,
   "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "JTJSARDZ6M2241121",
+  "stock": "D260948",
+  "ymm": "2021 Lexus NX 300 F SPORT",
+  "previous": 18499,
+  "new": 17999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "1GTHK23638F193231",
+  "stock": "D161054R",
+  "ymm": "2008 GMC Sierra 2500HD SLT",
+  "previous": 15499,
+  "new": 14999,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "WVWPP7AU7GW917013",
+  "stock": "D261147",
+  "ymm": "2016 Volkswagen e-Golf SEL Premium",
+  "previous": 9999,
+  "new": 9499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "LYV402TM6HB128043",
+  "stock": "D261153",
+  "ymm": "2017 Volvo S60 T5 Inscription Platinum",
+  "previous": 12999,
+  "new": 12499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "1FMZU77E01UB77031",
+  "stock": "D261216T",
+  "ymm": "2001 Ford Explorer Sport Trac Base",
+  "previous": 5395,
+  "new": 4895,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "1D4GP24313B260011",
+  "stock": "D261232T",
+  "ymm": "2003 Dodge Grand Caravan SE",
+  "previous": 5395,
+  "new": 4895,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-22",
+  "vin": "WAUE3AF28MN053417",
+  "stock": "A251108",
+  "ymm": "2021 Audi A6 quattro Sport Prem Plus 45 TFSI",
+  "previous": 22494,
+  "new": 19994,
+  "reduced": 2500
  }
 ]
