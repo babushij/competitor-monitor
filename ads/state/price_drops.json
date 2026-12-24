@@ -691,5 +691,32 @@
   "previous": 22494,
   "new": 19994,
   "reduced": 2500
+ },
+ {
+  "date": "2026-12-24",
+  "vin": "4S4BSANC4K3382011",
+  "stock": "A250707",
+  "ymm": "2019 Subaru Outback 2.5i Limited",
+  "previous": 10994,
+  "new": 9994,
+  "reduced": 1000
+ },
+ {
+  "date": "2026-12-24",
+  "vin": "4S3BL616497216489",
+  "stock": "DD40514T",
+  "ymm": "2009 Subaru Legacy 2.5i Special Edition",
+  "previous": 5999,
+  "new": 5499,
+  "reduced": 500
+ },
+ {
+  "date": "2026-12-24",
+  "vin": "1FTEX1EM2EFA20760",
+  "stock": "D261213",
+  "ymm": "2014 Ford F-150 XLT",
+  "previous": 14999,
+  "new": 14499,
+  "reduced": 500
  }
 ]
