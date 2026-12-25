@@ -1011,5 +1011,27 @@
  ],
  "v3|Toyota Sienna XLE 8-Passenger Request": [
   "d308"
+ ],
+ "v3|Subaru Legacy 2.5i Premium": [
+  "d378",
+  "d374",
+  "d380"
+ ],
+ "v3|Nissan Pathfinder SL": [
+  "d245",
+  "d2254"
+ ],
+ "v3|Lexus IS 300 Base": [
+  "d2824"
+ ],
+ "v3|Tesla Model 3 Long Range": [
+  "d2475",
+  "d3044",
+  "d2132"
+ ],
+ "v3|Lexus GS 350 Base": [
+  "d2822",
+  "d2366",
+  "d918"
  ]
 }
