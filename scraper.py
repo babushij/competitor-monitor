@@ -1,4 +1,4 @@
-import json, re, datetime, pathlib
+import csv, io, json, re, datetime, pathlib
 from playwright.sync_api import sync_playwright
 
 DATA = pathlib.Path("docs/data"); DATA.mkdir(parents=True, exist_ok=True)
@@ -40,7 +40,9 @@ LINK_JS = """(pat) => {
       c = c.parentElement;
     }
     const v = [...new Set(c.outerHTML.match(vre) || [])];
-    out[id] = {id, href: a.href, vins: v, text: (c.innerText || '').replace(/\\s+/g, ' ').trim()};
+    const pic = [...c.querySelectorAll('img')].flatMap(i => [i.getAttribute('data-src'), i.getAttribute('src')])
+      .find(s => /^https:\\/\\/[a-z0-9.-]+\\.carsforsale\\.com\\/.+\\.(jpe?g|png|webp)/i.test(s || '')) || '';
+    out[id] = {id, href: a.href, vins: v, pic, text: (c.innerText || '').replace(/\\s+/g, ' ').trim()};
   }
   return Object.values(out);
 }"""
@@ -75,6 +77,7 @@ def scrape_linkcards(page, d, key):
                 "make": ym.group(2) if ym else "", "model": ym.group(3).strip()[:50] if ym else "",
                 "price": min(amounts) if amounts else None,
                 "miles": int(mi.group(1).replace(",", "")) if mi else None, "url": r["href"]}
+            if key == "mine" and r.get("pic"): cars[vin]["pic"] = r["pic"]
             if len(cars) <= 2: print("  sample text:", t[:250])
         print(f"  {d['name']} page {n}: +{new} (total {len(cars)})")
         if new == 0 and n > 1: break
@@ -429,13 +432,22 @@ def verify_sold(page):
     soldf.write_text(json.dumps(keep, indent=1))
     print(f"Verify: {back} were still listed and removed, {len(keep)} sold confirmed")
 
+def feed_pics(page):
+    """First gallery photo per VIN from our Marketplace feed (AC Recon shows it). Never stops the inventory read."""
+    try:
+        r = page.request.get("https://ac-marketplace-feed.babushij.workers.dev/feed.csv", timeout=60000)
+        rows = csv.DictReader(io.StringIO(r.text())) if r.ok else []
+        return {x["vin"]: x["image[0].url"] for x in rows if x.get("vin") and x.get("image[0].url")}
+    except Exception as e:
+        print("  feed photos not read:", e); return {}
+
 def scrape_mine(page):
     mf = DATA / "mine.json"
     old = json.loads(mf.read_text()) if mf.exists() else {}
     cache = {c["url"]: c.get("stock", "") for c in old.values() if c.get("url")}
     cars = scrape(page, {"name": "Automotive Connection", "url": "https://www.autoconnectionoh.com/cars-for-sale",
                          "linkcards": "/Inventory/Details/"}, "mine")
-    out = {}
+    out, pics = {}, feed_pics(page)
     for vin, c in cars.items():
         st = cache.get(c.get("url"))
         if st is None:
@@ -446,11 +458,11 @@ def scrape_mine(page):
             except Exception as e:
                 print("  stock lookup failed", vin, e); st = ""
         prev = old.get(vin, {})
-        out[vin] = {**c, "stock": st, "first_seen": prev.get("first_seen", TODAY), "last_seen": TODAY}
+        out[vin] = {**c, "pic": pics.get(vin) or c.get("pic") or prev.get("pic", ""), "stock": st, "first_seen": prev.get("first_seen", TODAY), "last_seen": TODAY}
     if len(out) < 0.5 * max(len(old), 1):
         print(f"Mine: only {len(out)} cars, keeping previous list"); return
     mf.write_text(json.dumps(out, indent=1))
-    print(f"Mine: {len(out)} cars, {sum(1 for c in out.values() if c['stock'].startswith('A'))} A-stock")
+    print(f"Mine: {len(out)} cars, {sum(1 for c in out.values() if c['stock'].startswith('A'))} A-stock, {sum(1 for c in out.values() if c['pic'])} with a photo")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 if __name__ == "__main__":   # lets ads/run.py reuse the parsers without running every scrape
