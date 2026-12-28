@@ -1,7 +1,7 @@
-# Ad engine dry run: Sun Dec 27, 2026
+# Ad engine dry run: Mon Dec 28, 2026
 
 Nothing is posted yet. 5 A-stock cars a day, every day: price drops first (oldest first), then a rotation of the rest.
-Inventory 400 cars, 200 A-stock. Price drops waiting: 19.
+Inventory 405 cars, 200 A-stock. Price drops waiting: 19.
 
 ## Today's posts
 
@@ -11,7 +11,7 @@ Regular price $30,395. Special price $26,390.
 39,899 miles | Stock #A240829
 Highlights: Apple CarPlay, Android Auto, 4WD, Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
-Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/d44d7441-6289-402e-a774-a93d2d683823
+Full details and all 23 photos: https://www.autoconnectionoh.com/Inventory/Details/d44d7441-6289-402e-a774-a93d2d683823
 Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
 #AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep
 ```
@@ -22,7 +22,7 @@ Regular price $9,390. Special price $6,290.
 117,383 miles | Stock #A260508T
 Highlights: Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
-Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/c237e760-b0e9-4eca-bca2-a85fac3726aa
+Full details and all 23 photos: https://www.autoconnectionoh.com/Inventory/Details/c237e760-b0e9-4eca-bca2-a85fac3726aa
 Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
 #AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Jeep
 ```
@@ -33,7 +33,7 @@ Regular price $13,395. Special price $10,390.
 172,499 miles | Stock #A260811
 Highlights: Apple CarPlay, Android Auto.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
-Full details and all 17 photos: https://www.autoconnectionoh.com/Inventory/Details/218865ac-de2b-488c-bb6d-d7e3353904dc
+Full details and all 18 photos: https://www.autoconnectionoh.com/Inventory/Details/218865ac-de2b-488c-bb6d-d7e3353904dc
 Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
 #AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #GMC
 ```
@@ -44,7 +44,7 @@ Regular price $26,395. Special price $23,390.
 27,525 miles | Stock #A260814
 Highlights: Apple CarPlay, Android Auto, Adaptive cruise, Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
-Full details and all 22 photos: https://www.autoconnectionoh.com/Inventory/Details/4d64a512-b39b-4330-b90f-edf2fdeaffe7
+Full details and all 23 photos: https://www.autoconnectionoh.com/Inventory/Details/4d64a512-b39b-4330-b90f-edf2fdeaffe7
 Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
 #AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Toyota
 ```
@@ -55,49 +55,49 @@ Regular price $13,395. Special price $10,390.
 105,420 miles | Stock #A230625
 Highlights: Bluetooth.
 Come see it and take a test drive at Automotive Connection in Fairfield, OH. Call or text (513) 960-7041.
-Full details and all 19 photos: https://www.autoconnectionoh.com/Inventory/Details/62d3c351-dcc6-4a7f-a939-24aa584c649c
+Full details and all 20 photos: https://www.autoconnectionoh.com/Inventory/Details/62d3c351-dcc6-4a7f-a939-24aa584c649c
 Special price is for cash or your own financing. Financing with us is at the regular price. Both prices include the $396 doc fee. Plus tax, title and registration.
 #AutomotiveConnection #FairfieldOH #CincinnatiCars #UsedCars #Chevrolet
 ```
 
 ## Lined up next (photos, sold status and price checked the morning they post)
 
-**Mon Dec 28**
+**Tue Dec 29**
 - A260219 2024 Chevrolet Trax LT, $17,590, price drop -$700
 - A241049 2018 BMW 5 Series 530i xDrive, $14,890, price drop -$500
 - A261006 2021 Chevrolet Tahoe LT, $26,890, price drop -$500
 - A261135 2025 Nissan Kicks SR, $20,890, price drop -$500
 - A250516 2021 Ford EcoSport S, $9,990, price drop -$400
 
-**Tue Dec 29**
+**Wed Dec 30**
 - A250621 2022 Kia K5 GT-Line, $20,390, price drop -$1,000
 - A250720 2021 Jeep Grand Cherokee Limited, $16,890, price drop -$500
 - A260608 2022 Honda Civic Sport, $20,690, price drop -$200
 - A260813 2022 Ford F-150 XLT, $22,390, price drop -$450
 - A260937 2022 Chevrolet Colorado LT, $15,390, price drop -$400
 
-**Wed Dec 30**
+**Thu Dec 31**
 - A261021 2019 Nissan Rogue SV, $9,890, price drop -$500
 - A261137 2026 Toyota Corolla LE, $21,090, price drop -$300
 - A251108 2021 Audi A6 quattro Sport Prem Plus 45 TFSI, $20,390, price drop -$2,500
 - A250707 2019 Subaru Outback 2.5i Limited, $10,390, price drop -$1,000
 - A210638 2015 Audi A8 L 4.0T quattro, $16,390, rotation
 
-**Thu Dec 31**
+**Fri Jan 1**
 - A211047 2011 Chrysler 200 Limited, $9,390, rotation
 - A211228 2020 Toyota 4Runner SR5 Premium, $34,390, rotation
 - A220420 2018 Ford Focus SE, $13,390, rotation
 - A220629 2016 Volkswagen Tiguan 2.0T SE, $13,395, rotation
 - A220630 2009 Audi S5 quattro, $12,390, rotation
 
-**Fri Jan 1**
+**Sat Jan 2**
 - A220813 2020 Toyota RAV4 Hybrid Limited, $25,390, rotation
 - A220918 2016 Nissan Altima 2.5 SR, $8,390, rotation
 - A220923 2019 Nissan Rogue Sport SV, $16,890, rotation
 - A221101 2012 BMW 3 Series 328i, $9,390, rotation
 - A221127 2018 Chevrolet Colorado Work Truck, $14,390, rotation
 
-**Sat Jan 2**
+**Sun Jan 3**
 - A230230 2013 Ford F-550 Super Duty Crew Cab, $22,390, rotation
 - A230519 2017 Ford F-150 XLT, $19,390, rotation
 - A230522 2017 GMC Canyon SLT, $20,390, rotation
