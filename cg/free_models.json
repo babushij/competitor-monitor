@@ -1042,5 +1042,67 @@
  "v3|Ram 1500 Sport": [
   "d2110",
   "d665"
+ ],
+ "v3|Ford F-250 Super Duty XL": [
+  "d341",
+  "d340",
+  "d343"
+ ],
+ "v3|Chevrolet Silverado 1500 Custom Trail Boss": [
+  "d630",
+  "d634",
+  "d1030"
+ ],
+ "v3|Ram 1500 Night": [
+  "d2110",
+  "d665"
+ ],
+ "v3|Jeep Gladiator Willys Sport Request": [
+  "d2021",
+  "d2611"
+ ],
+ "v3|Dodge Challenger R/T Plus Request": [
+  "d894"
+ ],
+ "v3|GMC Sierra 1500 SLT Request": [
+  "d116",
+  "d926",
+  "d2790"
+ ],
+ "v3|Jeep Cherokee 80th Anniversary Edition Request": [
+  "d488",
+  "d490",
+  "d3108"
+ ],
+ "v3|Ford Escape SE Request": [
+  "d330",
+  "d759",
+  "d2938"
+ ],
+ "v3|Toyota Corolla S Premium Request": [
+  "d295",
+  "d3243",
+  "d3154"
+ ],
+ "v3|Jeep Grand Cherokee High Altitude Request": [
+  "d490",
+  "d3108",
+  "d3212"
+ ],
+ "v3|Honda Passport Elite Request": [
+  "d593"
+ ],
+ "v3|Subaru Crosstrek 2.0i Limited Request": [
+  "d2387",
+  "d2388",
+  "d375"
+ ],
+ "v3|Chevrolet Silverado 1500 LT Request": [
+  "d630",
+  "d632",
+  "d633"
+ ],
+ "v3|Lexus GX 460 Base Request": [
+  "d2063"
  ]
 }
