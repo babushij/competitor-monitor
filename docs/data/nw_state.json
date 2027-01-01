@@ -9,7 +9,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/forest-river/hemisphere/base/2018/4X4TSBY28JU083965",
   "first_price": 19993,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WDDUG8FB2FA194902": {
@@ -21,7 +21,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/s-550/base/2015/WDDUG8FB2FA194902",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C6JJTEG0PL515072": {
@@ -33,7 +33,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/gladiator/base/2023/1C6JJTEG0PL515072",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "W1K3G4FB6LW045301": {
@@ -45,7 +45,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/a-220/base/2020/W1K3G4FB6LW045301",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KM8J3CAL5KU848176": {
@@ -58,7 +58,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/tucson/base/2019/KM8J3CAL5KU848176",
   "first_price": 11093,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAU8DAF88MN021226": {
@@ -71,21 +71,8 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a8-l/base/2021/WAU8DAF88MN021226",
   "first_price": 36593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "2C4RC1L72JR248285": {
-  "vin": "2C4RC1L72JR248285",
-  "year": "2018",
-  "make": "Chrysler",
-  "model": "Pacifica Hybrid for sale",
-  "price": null,
-  "miles": null,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/chrysler/pacifica-hybrid/base/2018/2C4RC1L72JR248285",
-  "first_price": 10593,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "WBA8A9C57JK622724": {
   "vin": "WBA8A9C57JK622724",
@@ -98,7 +85,7 @@
   "first_price": 11093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5UXTR9C53JLC82487": {
@@ -112,7 +99,7 @@
   "first_price": 13093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HGFC2F51JH603814": {
@@ -125,22 +112,8 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/civic/lx-cvt/2018/2HGFC2F51JH603814",
   "first_price": 11593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "WAUGMAF41KA030945": {
-  "vin": "WAUGMAF41KA030945",
-  "year": "2019",
-  "make": "Audi",
-  "model": "A4 Premium 40 TFSI USED",
-  "price": 12593,
-  "miles": 92026,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a4/premium-40-tfsi/2019/WAUGMAF41KA030945",
-  "first_price": 12993,
-  "drops": 1,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "1J4BA3H12AL187059": {
   "vin": "1J4BA3H12AL187059",
@@ -153,7 +126,7 @@
   "first_price": 9993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FMJK1K57BEF12885": {
@@ -168,7 +141,7 @@
   "drops": 3,
   "first_seen": "2026-10-29",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "1GCHTBENXL1195274": {
   "vin": "1GCHTBENXL1195274",
@@ -181,7 +154,7 @@
   "first_price": 16993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "W1N0G8EB1MV318179": {
@@ -190,12 +163,12 @@
   "make": "Mercedes-Benz",
   "model": "Glc 300 GLC 300 4MATIC SUV USED",
   "price": 16593,
-  "miles": 101733,
+  "miles": 105377,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/glc-300/glc-300-4matic-suv/2021/W1N0G8EB1MV318179",
   "first_price": 16993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FTEW1E55JKE72456": {
@@ -209,7 +182,7 @@
   "first_price": 19093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBXJG7C05L5P31425": {
@@ -223,7 +196,7 @@
   "first_price": 17593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAU78LFFXG1088741": {
@@ -237,22 +210,8 @@
   "first_price": 12093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "WAUDNAF44JA039282": {
-  "vin": "WAUDNAF44JA039282",
-  "year": "2018",
-  "make": "Audi",
-  "model": "A4 2.0 TFSI Premium S Tronic quattro AWD USED",
-  "price": 14791,
-  "miles": 69431,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a4/20-tfsi-premium-s-tronic-quattro-awd/2018/WAUDNAF44JA039282",
-  "first_price": 15093,
-  "drops": 1,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "WA1UFAFL8GA001631": {
   "vin": "WA1UFAFL8GA001631",
@@ -265,7 +224,7 @@
   "first_price": 10593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBA3R1C58FF774550": {
@@ -278,7 +237,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/435i/2dr-cpe-435i-rwd/2015/WBA3R1C58FF774550",
   "first_price": 17993,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2C3CCAGGXKH611007": {
@@ -291,7 +250,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chrysler/300/300s-awd/2019/2C3CCAGGXKH611007",
   "first_price": 16593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1GNEVFKW1MJ158821": {
@@ -304,7 +263,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/traverse/awd-4dr-ls-w-1ls/2021/1GNEVFKW1MJ158821",
   "first_price": 18593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FMJU1JT4LEA42682": {
@@ -318,7 +277,7 @@
   "first_price": 20493,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "55SWF8DB3KU296136": {
@@ -332,7 +291,7 @@
   "first_price": 14993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4PJMBX5MD241726": {
@@ -346,7 +305,7 @@
   "first_price": 17493,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FATP8UH1H5245157": {
@@ -360,7 +319,7 @@
   "first_price": 14493,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "SALWV2SV0JA802620": {
@@ -374,7 +333,7 @@
   "first_price": 20593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JM3KFABM7L0847090": {
@@ -388,7 +347,7 @@
   "first_price": 17993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "TRUC5AFV9J1012334": {
@@ -402,7 +361,7 @@
   "first_price": 24993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JA4ATWAA1NZ001046": {
@@ -416,7 +375,7 @@
   "first_price": 12993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5UXTY5C06M9G28663": {
@@ -430,7 +389,7 @@
   "first_price": 19093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KM8K1CAA1LU566739": {
@@ -444,7 +403,7 @@
   "first_price": 13093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KL4MMDS27MB073009": {
@@ -458,7 +417,7 @@
   "first_price": 12593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5YJXCDE2XJF118230": {
@@ -470,7 +429,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/tesla/model-x/base/2018/5YJXCDE2XJF118230",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3VWBM7BU7PM026735": {
@@ -483,7 +442,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/jetta/base/2023/3VWBM7BU7PM026735",
   "first_price": 15593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF1VA1H61L9827206": {
@@ -497,7 +456,7 @@
   "first_price": 17493,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "LYV402TM8HB147161": {
@@ -511,7 +470,7 @@
   "first_price": 11493,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF1GPAA64F8231955": {
@@ -525,7 +484,7 @@
   "first_price": 9993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WVGKMPE28MP034549": {
@@ -538,7 +497,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/id4/pro-s-rwd/2021/WVGKMPE28MP034549",
   "first_price": 15593,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WP1AA2A55JLB06319": {
@@ -552,7 +511,7 @@
   "first_price": 21593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF2GTALC0JH213309": {
@@ -565,7 +524,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/20i-limited-cvt/2018/JF2GTALC0JH213309",
   "first_price": 16993,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF2GTAMCXJH350403": {
@@ -579,7 +538,7 @@
   "first_price": 14593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4S3GTAA65H3710472": {
@@ -593,7 +552,7 @@
   "first_price": 10993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5N1BT3BB6PC861252": {
@@ -607,7 +566,7 @@
   "first_price": 15993,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3KPF54AD6RE699143": {
@@ -621,7 +580,7 @@
   "first_price": 18093,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KM8J33A22HU328307": {
@@ -635,7 +594,7 @@
   "first_price": 12593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTEAAAAH6NJ105201": {
@@ -649,22 +608,8 @@
   "first_price": 23593,
   "drops": 1,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "WAUENAF44JN008143": {
-  "vin": "WAUENAF44JN008143",
-  "year": "2018",
-  "make": "Audi",
-  "model": "A4 2.0 TFSI Premium Plus S Tronic quattro AWD USED",
-  "price": 13991,
-  "miles": 81487,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a4/20-tfsi-premium-plus-s-tronic-quattro-awd/2018/WAUENAF44JN008143",
-  "first_price": 14993,
-  "drops": 1,
-  "first_seen": "2026-10-31",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "3KPF34AD7ME313148": {
   "vin": "3KPF34AD7ME313148",
@@ -677,7 +622,7 @@
   "first_price": 12993,
   "drops": 1,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RJFAGXKC736710": {
@@ -691,7 +636,7 @@
   "first_price": 12593,
   "drops": 1,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBA4J3C59JBG91154": {
@@ -705,7 +650,7 @@
   "first_price": 13593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3MVDMADM4MM214483": {
@@ -719,7 +664,7 @@
   "first_price": 17593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5YJ3E1EA6PF397117": {
@@ -733,7 +678,7 @@
   "first_price": 17593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3HGGK5H83FM726944": {
@@ -747,7 +692,7 @@
   "first_price": 12993,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5FNYF6H29MB070775": {
@@ -761,7 +706,7 @@
   "first_price": 20593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHDH4AE0DU830841": {
@@ -775,7 +720,7 @@
   "first_price": 9093,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNDPM3AC1N7977286": {
@@ -789,7 +734,7 @@
   "first_price": 14593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUENAF40KA003143": {
@@ -803,7 +748,7 @@
   "first_price": 14093,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3N1CN8FV5ML812485": {
@@ -817,7 +762,7 @@
   "first_price": 15593,
   "drops": 1,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C6RR7VT4DS702574": {
@@ -831,7 +776,7 @@
   "first_price": 16593,
   "drops": 1,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2LMPJ8LR2JBL26337": {
@@ -845,7 +790,7 @@
   "first_price": 15593,
   "drops": 1,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WP1AA2A5XJLB07790": {
@@ -859,7 +804,7 @@
   "first_price": 23593,
   "drops": 1,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4PJMBN3KD116459": {
@@ -873,7 +818,7 @@
   "first_price": 13093,
   "drops": 1,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBA2M7C05L7E99262": {
@@ -887,7 +832,7 @@
   "first_price": 16093,
   "drops": 1,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5TDBW5G15HS150441": {
@@ -900,7 +845,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/sequoia/sr5-4wd-ffv-natl/2017/5TDBW5G15HS150441",
   "first_price": 26993,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2GNAXVEX7L6226106": {
@@ -913,7 +858,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/equinox/awd-4dr-lt-w-2lt/2020/2GNAXVEX7L6226106",
   "first_price": 12093,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JN8AY2NC4J9555661": {
@@ -927,7 +872,7 @@
   "first_price": 17093,
   "drops": 1,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WDD3G4FB3KW020502": {
@@ -940,7 +885,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/a-220/a-220-4matic-sedan/2019/WDD3G4FB3KW020502",
   "first_price": 15993,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3VW4T7AU2GM049580": {
@@ -954,7 +899,7 @@
   "first_price": 13993,
   "first_seen": "2026-11-07",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "5XYZWDLAXJG529307": {
   "vin": "5XYZWDLAXJG529307",
@@ -966,7 +911,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/santa-fe-sport/20t-ultimate-auto-awd/2018/5XYZWDLAXJG529307",
   "first_price": 12593,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5UXCR6C58KLK88928": {
@@ -979,7 +924,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x5/xdrive40i-sports-activity-vehicle/2019/5UXCR6C58KLK88928",
   "first_price": 19593,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "MAJ3S2GE8LC337948": {
@@ -992,7 +937,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/ecosport/se-fwd/2020/MAJ3S2GE8LC337948",
   "first_price": 13093,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1N4BL4CVXNN310915": {
@@ -1005,7 +950,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/altima/25-sr-sedan/2022/1N4BL4CVXNN310915",
   "first_price": 15693,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FTFW1ED2MFC42527": {
@@ -1018,7 +963,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/f-150/xlt-4wd-supercrew-55-box/2021/1FTFW1ED2MFC42527",
   "first_price": 24593,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUS2AF20LN041623": {
@@ -1031,7 +976,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a7-sportback/prestige-55-tfsi-quattro/2020/WAUS2AF20LN041623",
   "first_price": 24593,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3FTTW8F90NRA18294": {
@@ -1044,7 +989,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/maverick/xlt-awd-supercrew/2022/3FTTW8F90NRA18294",
   "first_price": 17593,
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1GCPYDEK2KZ352908": {
@@ -1057,7 +1002,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/silverado-1500/4wd-crew-cab-147-lt/2019/1GCPYDEK2KZ352908",
   "first_price": 19393,
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHLM4DG0RU650268": {
@@ -1070,7 +1015,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/elantra/sel-ivt/2024/KMHLM4DG0RU650268",
   "first_price": 15093,
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RJFBG9KC532611": {
@@ -1084,7 +1029,7 @@
   "first_price": 15593,
   "drops": 1,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5LMCJ1C92NUL16891": {
@@ -1097,7 +1042,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lincoln/corsair/standard-fwd/2022/5LMCJ1C92NUL16891",
   "first_price": 17593,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNDERCAA6M7050080": {
@@ -1110,7 +1055,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/seltos/ex-ivt-awd/2021/KNDERCAA6M7050080",
   "first_price": 13093,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5N1DL0MM4KC563152": {
@@ -1123,7 +1068,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/infiniti/qx60/2019-luxe-awd/2019/5N1DL0MM4KC563152",
   "first_price": 14593,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUGMAF44LA054397": {
@@ -1137,7 +1082,7 @@
   "first_price": 15593,
   "drops": 1,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HKRM3H48GH558731": {
@@ -1150,7 +1095,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/cr-v/2wd-5dr-se/2016/2HKRM3H48GH558731",
   "first_price": 13593,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUGFAFC6GN021157": {
@@ -1163,7 +1108,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a6/4dr-sdn-quattro-20t-premium-plus/2016/WAUGFAFC6GN021157",
   "first_price": 12093,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WDCTG4GB0LU021784": {
@@ -1176,7 +1121,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/gla-250/gla-250-4matic-suv/2020/WDCTG4GB0LU021784",
   "first_price": 15593,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3C4NJDDB4HT658005": {
@@ -1189,7 +1134,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/new-compass/trailhawk-4x4/2017/3C4NJDDB4HT658005",
   "first_price": 11593,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3N1AB8DV3SY210817": {
@@ -1202,7 +1147,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/sentra/sr-cvt/2025/3N1AB8DV3SY210817",
   "first_price": 20593,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1HGCV1F3XKA170340": {
@@ -1215,7 +1160,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/accord/sport-15t-cvt/2019/1HGCV1F3XKA170340",
   "first_price": 15093,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1HGCV1F14JA024917": {
@@ -1228,7 +1173,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/accord/lx-15t-cvt/2018/1HGCV1F14JA024917",
   "first_price": 12993,
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WDCTG4GB5LU024504": {
@@ -1241,7 +1186,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/gla-250/gla-250-4matic-suv/2020/WDCTG4GB5LU024504",
   "first_price": 14593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5XYP5DHC7LG082555": {
@@ -1255,7 +1200,7 @@
   "first_price": 18093,
   "first_seen": "2026-11-24",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "5TDJZRFH2HS464606": {
   "vin": "5TDJZRFH2HS464606",
@@ -1267,7 +1212,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/highlander/xle-v6-awd-natl/2017/5TDJZRFH2HS464606",
   "first_price": 18093,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1G6DP8EV4A0105130": {
@@ -1280,7 +1225,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/cadillac/cts/5dr-wgn-36l-premium-rwd/2010/1G6DP8EV4A0105130",
   "first_price": 10593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "7FARW1H82KE010642": {
@@ -1293,7 +1238,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/cr-v/ex-l-2wd/2019/7FARW1H82KE010642",
   "first_price": 16593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WA1L2AFP3GA081365": {
@@ -1306,22 +1251,8 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q5/quattro-4dr-20t-premium-plus/2016/WA1L2AFP3GA081365",
   "first_price": 9593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "1C6SRFFT8KN657662": {
-  "vin": "1C6SRFFT8KN657662",
-  "year": "2019",
-  "make": "Ram",
-  "model": "1500 Big Horn/Lone Star 4x4 Crew Cab 5'7\" Box USED",
-  "price": 17991,
-  "miles": 129261,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/ram/1500/big-horn-lone-star-4x4-crew-cab-57-box/2019/1C6SRFFT8KN657662",
-  "first_price": 19093,
-  "drops": 1,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "JTJBARBZ7F2012680": {
   "vin": "JTJBARBZ7F2012680",
@@ -1333,7 +1264,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lexus/nx-200t/awd-4dr/2015/JTJBARBZ7F2012680",
   "first_price": 18593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3FA6P0PU1JR282994": {
@@ -1346,7 +1277,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/fusion-energi/se-fwd/2018/3FA6P0PU1JR282994",
   "first_price": 12093,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5FNRL6H70JB060978": {
@@ -1354,26 +1285,14 @@
   "year": "2018",
   "make": "Honda",
   "model": "Odyssey EX-L Auto USED",
-  "price": 17593,
+  "price": 16991,
   "miles": 104603,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/odyssey/ex-l-auto/2018/5FNRL6H70JB060978",
   "first_price": 17593,
+  "drops": 1,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "5NPEF4JAXMH103888": {
-  "vin": "5NPEF4JAXMH103888",
-  "year": "2021",
-  "make": "Hyundai",
-  "model": "Sonata SEL 2.5L USED",
-  "price": 16593,
-  "miles": 47617,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/sonata/sel-25l/2021/5NPEF4JAXMH103888",
-  "first_price": 16593,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "JF2GTAAC4NG282826": {
   "vin": "JF2GTAAC4NG282826",
@@ -1385,7 +1304,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/manual/2022/JF2GTAAC4NG282826",
   "first_price": 17593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHC85LJ3LU075033": {
@@ -1398,7 +1317,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/ioniq-electric/limited-hatchback/2020/KMHC85LJ3LU075033",
   "first_price": 14593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4T1B11HK6JU501417": {
@@ -1412,7 +1331,7 @@
   "first_price": 17593,
   "drops": 1,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF2GTAEC2K8364702": {
@@ -1426,7 +1345,7 @@
   "first_price": 14093,
   "drops": 1,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1N4BL4CV7NN403553": {
@@ -1439,7 +1358,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/altima/25-sr-sedan/2022/1N4BL4CV7NN403553",
   "first_price": 14093,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3KPA24AB2JE143949": {
@@ -1452,7 +1371,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/rio/s-auto/2018/3KPA24AB2JE143949",
   "first_price": 11993,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3KPF24AD7ME262804": {
@@ -1465,7 +1384,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/forte/lxs-ivt/2021/3KPF24AD7ME262804",
   "first_price": 14593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KM8K2CAA8JU120212": {
@@ -1478,7 +1397,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/kona/sel-20l-auto-awd-w-contrasting-roof/2018/KM8K2CAA8JU120212",
   "first_price": 12593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHTH6AB8LU026685": {
@@ -1491,7 +1410,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/veloster/turbo-r-spec-manual/2020/KMHTH6AB8LU026685",
   "first_price": 14593,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1J4AA2D16AL174441": {
@@ -1504,7 +1423,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/wrangler/4wd-2dr-sport/2010/1J4AA2D16AL174441",
   "first_price": 10993,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1F66F5DN7L0A00130": {
@@ -1517,7 +1436,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/f-53-motorhome-chassis/base/2020/1F66F5DN7L0A00130",
   "first_price": 149993,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUB4CF52JA038761": {
@@ -1531,7 +1450,7 @@
   "first_price": 18593,
   "first_seen": "2026-11-28",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "YV4102WK1L1039362": {
   "vin": "YV4102WK1L1039362",
@@ -1543,7 +1462,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volvo/v60-cross-country/t5-awd/2020/YV4102WK1L1039362",
   "first_price": 17593,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5TDYK3DC3FS624125": {
@@ -1556,7 +1475,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/sienna/5dr-8-pass-van-xle-premium-fwd-natl/2015/5TDYK3DC3FS624125",
   "first_price": 14593,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1GYFZDR41KF228371": {
@@ -1569,7 +1488,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/cadillac/xt4/awd-4dr-premium-luxury/2019/1GYFZDR41KF228371",
   "first_price": 15093,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1VWAA7A39JC012874": {
@@ -1582,7 +1501,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/passat/20t-s-auto/2018/1VWAA7A39JC012874",
   "first_price": 11093,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4T1BB3EK8AU125672": {
@@ -1595,7 +1514,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/camry-hybrid/4dr-sdn-natl/2010/4T1BB3EK8AU125672",
   "first_price": 9593,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5TDKZ3DC8JS908456": {
@@ -1608,7 +1527,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/sienna/le-fwd-8-passenger-natl/2018/5TDKZ3DC8JS908456",
   "first_price": 16593,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHC05LHXKU040573": {
@@ -1621,7 +1540,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/ioniq-electric/limited-hatchback/2019/KMHC05LHXKU040573",
   "first_price": 13593,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HGFC3B97GH354586": {
@@ -1635,7 +1554,7 @@
   "first_price": 14593,
   "drops": 1,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WA1LAAGE6KB011569": {
@@ -1648,7 +1567,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/e-tron/premium-plus-quattro/2019/WA1LAAGE6KB011569",
   "first_price": 17093,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "W1N4M4GB1LW021115": {
@@ -1661,7 +1580,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/glb-250/glb-250-suv/2020/W1N4M4GB1LW021115",
   "first_price": 17093,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HKRM4H76FH601302": {
@@ -1674,7 +1593,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/cr-v/awd-5dr-ex-l/2015/2HKRM4H76FH601302",
   "first_price": 14593,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3MEHM0HA4BR602616": {
@@ -1687,7 +1606,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mercury/milan/4dr-sdn-fwd/2011/3MEHM0HA4BR602616",
   "first_price": 8593,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1N4AA6FV0MC506705": {
@@ -1700,7 +1619,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/maxima/platinum-35l/2021/1N4AA6FV0MC506705",
   "first_price": 20593,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KL4CJESM3NB515152": {
@@ -1713,7 +1632,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/buick/encore/awd-4dr-preferred/2022/KL4CJESM3NB515152",
   "first_price": 16093,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FAHP60A02Y117940": {
@@ -1726,7 +1645,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/thunderbird/2dr-convertible-deluxe/2002/1FAHP60A02Y117940",
   "first_price": 14593,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5J8TB4H56GL015921": {
@@ -1739,7 +1658,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/acura/rdx/awd-4dr-tech-pkg/2016/5J8TB4H56GL015921",
   "first_price": 12593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1G6AH5RX1F0125840": {
@@ -1752,7 +1671,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/cadillac/ats/4dr-sdn-20l-luxury-awd/2015/1G6AH5RX1F0125840",
   "first_price": 9593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5J8TB4H34JL027961": {
@@ -1765,7 +1684,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/acura/rdx/awd/2018/5J8TB4H34JL027961",
   "first_price": 14593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5UXWX9C51H0T10654": {
@@ -1779,7 +1698,7 @@
   "first_price": 12793,
   "drops": 1,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTDEPRAE5LJ076795": {
@@ -1792,7 +1711,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/corolla/le-cvt-gs/2020/JTDEPRAE5LJ076795",
   "first_price": 15593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1V2LR2CA8JC587923": {
@@ -1806,7 +1725,7 @@
   "first_price": 13593,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "3KPF24AD0PE608034": {
   "vin": "3KPF24AD0PE608034",
@@ -1818,7 +1737,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/forte/lxs-ivt/2023/3KPF24AD0PE608034",
   "first_price": 11093,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RJEAG9KC597860": {
@@ -1831,7 +1750,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/grand-cherokee/upland-4x2/2019/1C4RJEAG9KC597860",
   "first_price": 15593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2C3CDXKG5NH253388": {
@@ -1844,7 +1763,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/dodge/charger/police-awd/2022/2C3CDXKG5NH253388",
   "first_price": 13993,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1V2GC2CA6LC215650": {
@@ -1857,7 +1776,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/atlas-cross-sport/20t-s-4motion/2020/1V2GC2CA6LC215650",
   "first_price": 17093,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "VNKKTUD33GA059650": {
@@ -1870,21 +1789,8 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/yaris/5dr-liftback-auto-le-natl/2016/VNKKTUD33GA059650",
   "first_price": 11093,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "KM8J23A40HU300400": {
-  "vin": "KM8J23A40HU300400",
-  "year": "2017",
-  "make": "Hyundai",
-  "model": "Tucson SE FWD USED",
-  "price": 14593,
-  "miles": 31340,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/hyundai/tucson/se-fwd/2017/KM8J23A40HU300400",
-  "first_price": 14593,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "JF1ZNAA19K8700941": {
   "vin": "JF1ZNAA19K8700941",
@@ -1896,7 +1802,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/86/auto-natl/2019/JF1ZNAA19K8700941",
   "first_price": 17593,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "YV4A22PK7L1597449": {
@@ -1909,7 +1815,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volvo/xc90/t6-awd-momentum-7-passenger/2020/YV4A22PK7L1597449",
   "first_price": 16593,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5FNYF6H9XJB032450": {
@@ -1922,7 +1828,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/pilot/touring-awd/2018/5FNYF6H9XJB032450",
   "first_price": 15593,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTDEAMDE1MJ002789": {
@@ -1935,7 +1841,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/corolla/hybrid-le-cvt-natl/2021/JTDEAMDE1MJ002789",
   "first_price": 17593,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNDNB4H32R6304916": {
@@ -1947,7 +1853,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/carnival-mpv/base/2024/KNDNB4H32R6304916",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RDJFG0LC442415": {
@@ -1959,7 +1865,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/dodge/durango/base/2020/1C4RDJFG0LC442415",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5J8TC2H33LL002375": {
@@ -1972,7 +1878,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/acura/rdx/sh-awd/2020/5J8TC2H33LL002375",
   "first_price": 19593,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "ZN661XUA0KX310256": {
@@ -1985,7 +1891,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/maserati/levante/30l/2019/ZN661XUA0KX310256",
   "first_price": 18593,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4S3BNEN63K3032320": {
@@ -1998,7 +1904,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/legacy/36r-limited/2019/4S3BNEN63K3032320",
   "first_price": 13093,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JM3KFACM6K1578961": {
@@ -2011,7 +1917,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mazda/cx-5/touring-fwd/2019/JM3KFACM6K1578961",
   "first_price": 16293,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FTFW1EG4FFB58660": {
@@ -2024,7 +1930,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/f-150/4wd-supercrew-157-xlt/2015/1FTFW1EG4FFB58660",
   "first_price": 18593,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNAFK5A8XH5699686": {
@@ -2037,7 +1943,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/forte/lx-auto/2017/KNAFK5A8XH5699686",
   "first_price": 8593,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNAE25LAXK6064383": {
@@ -2050,7 +1956,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/stinger/premium-awd/2019/KNAE25LAXK6064383",
   "first_price": 18593,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTDKBRFU9H3574043": {
@@ -2063,7 +1969,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/prius/two-natl/2017/JTDKBRFU9H3574043",
   "first_price": 14093,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4S4BRBCC6C3277752": {
@@ -2076,7 +1982,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/outback/4dr-wgn-h4-auto-25i-premium/2012/4S4BRBCC6C3277752",
   "first_price": 6993,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JF2GPALC4G8240929": {
@@ -2089,7 +1995,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/crosstrek/5dr-cvt-20i-limited/2016/JF2GPALC4G8240929",
   "first_price": 12993,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "YV4612RK5F2745277": {
@@ -2102,7 +2008,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volvo/xc60/2015-awd-4dr-t5-premier/2015/YV4612RK5F2745277",
   "first_price": 9593,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3CZRU6H35LM717681": {
@@ -2115,7 +2021,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/hr-v/lx-awd-cvt/2020/3CZRU6H35LM717681",
   "first_price": 13593,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "19XFB2F56FE205700": {
@@ -2128,7 +2034,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/civic/4dr-cvt-lx/2015/19XFB2F56FE205700",
   "first_price": 11593,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4T1B11HK4JU113456": {
@@ -2141,7 +2047,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/camry/se-auto-natl/2018/4T1B11HK4JU113456",
   "first_price": 17093,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3VWCB7BU7KM215775": {
@@ -2154,7 +2060,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/jetta/se-auto-w-ulev/2019/3VWCB7BU7KM215775",
   "first_price": 12093,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "4S3GTAB60N3725780": {
@@ -2167,7 +2073,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/subaru/impreza/5-door-cvt/2022/4S3GTAB60N3725780",
   "first_price": 16593,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTEZU5JR1A5005908": {
@@ -2180,7 +2086,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/4runner/rwd-4dr-v6-sr5-natl/2010/JTEZU5JR1A5005908",
   "first_price": 16593,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3TMCZ5AN0HM079558": {
@@ -2193,7 +2099,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/tacoma/sr5-double-cab-5-bed-v6-4x4-at-natl/2017/3TMCZ5AN0HM079558",
   "first_price": 23593,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2C3CDZAG6NH103352": {
@@ -2206,7 +2112,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/dodge/challenger/sxt-rwd/2022/2C3CDZAG6NH103352",
   "first_price": 18593,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2T2ZK1BA9FC168873": {
@@ -2219,7 +2125,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lexus/rx-350/fwd-4dr/2015/2T2ZK1BA9FC168873",
   "first_price": 14593,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1HGCV1F33KA013684": {
@@ -2231,7 +2137,7 @@
   "miles": null,
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/accord/base/2019/1HGCV1F33KA013684",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1HGCR2F72DA089087": {
@@ -2244,7 +2150,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/accord/4dr-i4-cvt-ex/2013/1HGCR2F72DA089087",
   "first_price": 12093,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "LYV102RK5JB106761": {
@@ -2257,7 +2163,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volvo/xc60/t5-awd-momentum/2018/LYV102RK5JB106761",
   "first_price": 17593,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JTHCF1D27E5007677": {
@@ -2270,21 +2176,8 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lexus/is-250/4dr-sport-sdn-auto-awd/2014/JTHCF1D27E5007677",
   "first_price": 21593,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
- },
- "1G1ZB5ST4MF057352": {
-  "vin": "1G1ZB5ST4MF057352",
-  "year": "2021",
-  "make": "Chevrolet",
-  "model": "Malibu 4dr Sdn LS w/1LS USED",
-  "price": 13093,
-  "miles": 69606,
-  "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/malibu/4dr-sdn-ls-w-1ls/2021/1G1ZB5ST4MF057352",
-  "first_price": 13093,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-29",
-  "misses": 1
  },
  "5N1AZ2AS7LN118541": {
   "vin": "5N1AZ2AS7LN118541",
@@ -2296,7 +2189,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/nissan/murano/awd-s/2020/5N1AZ2AS7LN118541",
   "first_price": 14593,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WMW53DH05N2R43096": {
@@ -2309,7 +2202,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mini/hardtop/cooper-s-fwd/2022/WMW53DH05N2R43096",
   "first_price": 16593,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2B3LJ54T39H618693": {
@@ -2322,7 +2215,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/dodge/challenger/2dr-cpe-r-t/2009/2B3LJ54T39H618693",
   "first_price": 16093,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4AJWAGXGL251875": {
@@ -2335,7 +2228,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/wrangler/4wd-2dr-sport/2016/1C4AJWAGXGL251875",
   "first_price": 13093,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2FMHK6DC9CBD06505": {
@@ -2349,7 +2242,7 @@
   "first_price": 2992,
   "drops": 1,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "SALGS2SV4KA517823": {
@@ -2362,7 +2255,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/land-rover/range-rover/v6-supercharged-hse-swb/2019/SALGS2SV4KA517823",
   "first_price": 24593,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBA3B5C58DF590766": {
@@ -2375,7 +2268,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/328i/4dr-sdn-328i-xdrive-awd-sulev/2013/WBA3B5C58DF590766",
   "first_price": 9593,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1J4FA49S72P711198": {
@@ -2388,7 +2281,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/wrangler/2dr-sport/2002/1J4FA49S72P711198",
   "first_price": 14593,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3MVDMBAM8SM751963": {
@@ -2401,7 +2294,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mazda/cx-30/25-s-awd/2025/3MVDMBAM8SM751963",
   "first_price": 18593,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBXHT3C3XJ5F88940": {
@@ -2414,7 +2307,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x1/xdrive28i-sports-activity-vehicle/2018/WBXHT3C3XJ5F88940",
   "first_price": 10990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2GNAXUEVXK6295265": {
@@ -2427,7 +2320,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/equinox/awd-4dr-lt-w-1lt/2019/2GNAXUEVXK6295265",
   "first_price": 12490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WA1LXBF71ND015318": {
@@ -2440,7 +2333,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q7/premium-plus-55-tfsi-quattro/2022/WA1LXBF71ND015318",
   "first_price": 23990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBXHT3C30J5K26211": {
@@ -2453,7 +2346,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x1/xdrive28i-sports-activity-vehicle/2018/WBXHT3C30J5K26211",
   "first_price": 10490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBXYJ5C52K5N26255": {
@@ -2466,7 +2359,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x2/xdrive28i-sports-activity-coupe/2019/WBXYJ5C52K5N26255",
   "first_price": 15490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WAUE8GFF2G1071642": {
@@ -2479,7 +2372,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/a3/4dr-sdn-quattro-20t-premium-plus/2016/WAUE8GFF2G1071642",
   "first_price": 9990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "YV4A22PK4G1065453": {
@@ -2492,7 +2385,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volvo/xc90/awd-4dr-t6-momentum/2016/YV4A22PK4G1065453",
   "first_price": 12790,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WA1BNAFY6J2203441": {
@@ -2505,7 +2398,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q5/20-tfsi-premium-plus/2018/WA1BNAFY6J2203441",
   "first_price": 14990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1LNHL9FT8FG606481": {
@@ -2518,7 +2411,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lincoln/mks/4dr-sdn-35l-awd-ecoboost/2015/1LNHL9FT8FG606481",
   "first_price": 11593,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5LMCJ2D98LUL03192": {
@@ -2531,7 +2424,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lincoln/corsair/reserve-awd/2020/5LMCJ2D98LUL03192",
   "first_price": 17490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5FNYF6H57HB091768": {
@@ -2544,7 +2437,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/pilot/ex-l-awd/2017/5FNYF6H57HB091768",
   "first_price": 17490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "19UUB2F55FA014037": {
@@ -2557,7 +2450,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/acura/tlx/4dr-sdn-fwd-v6-tech/2015/19UUB2F55FA014037",
   "first_price": 12990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FM5K8GTXHGB50498": {
@@ -2570,7 +2463,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/explorer/sport-4wd/2017/1FM5K8GTXHGB50498",
   "first_price": 13490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2FMPK4J95LBB19108": {
@@ -2583,7 +2476,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/edge/sel-awd/2020/2FMPK4J95LBB19108",
   "first_price": 13490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HGFC1F7XMH704219": {
@@ -2596,7 +2489,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/civic-sedan/ex-l-cvt/2021/2HGFC1F7XMH704219",
   "first_price": 17490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C6RR7VT4FS568720": {
@@ -2610,7 +2503,7 @@
   "first_price": 16990,
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-30",
-  "misses": 0
+  "misses": 1
  },
  "3LN6L5A93KR617239": {
   "vin": "3LN6L5A93KR617239",
@@ -2622,7 +2515,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lincoln/mkz/standard-fwd/2019/3LN6L5A93KR617239",
   "first_price": 12390,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1G1FX6S02P4114258": {
@@ -2635,7 +2528,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/bolt-ev/5dr-wgn-2lt/2023/1G1FX6S02P4114258",
   "first_price": 14490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "SHHFK7G46LU201704": {
@@ -2648,7 +2541,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/civic-hatchback/sport-manual/2020/SHHFK7G46LU201704",
   "first_price": 19593,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2HGFC3A56JH756959": {
@@ -2661,7 +2554,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/civic/manual/2018/2HGFC3A56JH756959",
   "first_price": 17990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3VV1B7AXXMM097425": {
@@ -2674,7 +2567,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/volkswagen/tiguan/20t-s-fwd/2021/3VV1B7AXXMM097425",
   "first_price": 11490,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JM3TCBBY6K0320095": {
@@ -2687,7 +2580,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mazda/cx-9/sport-awd/2019/JM3TCBBY6K0320095",
   "first_price": 12990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3KPFK4A73JE165346": {
@@ -2700,7 +2593,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/forte/lx-auto/2018/3KPFK4A73JE165346",
   "first_price": 9593,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C6RR7GT8HS716027": {
@@ -2713,7 +2606,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ram/1500/big-horn-4x4-quad-cab-64-box/2017/1C6RR7GT8HS716027",
   "first_price": 16990,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "JM3TCADY0M0513417": {
@@ -2726,7 +2619,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/mazda/cx-9/grand-touring-fwd/2021/JM3TCADY0M0513417",
   "first_price": 16991,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4HJWEG6HL673393": {
@@ -2739,7 +2632,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/wrangler-unlimited/sahara-4x4/2017/1C4HJWEG6HL673393",
   "first_price": 18093,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KNDPMCAC7M7847723": {
@@ -2752,7 +2645,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/kia/sportage/lx-awd/2021/KNDPMCAC7M7847723",
   "first_price": 12390,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBXHT3C56K3H36385": {
@@ -2765,7 +2658,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x1/xdrive28i-sports-activity-vehicle/2019/WBXHT3C56K3H36385",
   "first_price": 12490,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RJFBG3KC815487": {
@@ -2778,7 +2671,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/grand-cherokee/limited-4x4/2019/1C4RJFBG3KC815487",
   "first_price": 12890,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5LM5J9XCXMGL05261": {
@@ -2791,7 +2684,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/lincoln/aviator/black-label-awd/2021/5LM5J9XCXMGL05261",
   "first_price": 24490,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3PCAJ5M39KF136425": {
@@ -2804,7 +2697,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/infiniti/qx50/luxe-awd/2019/3PCAJ5M39KF136425",
   "first_price": 11490,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "2C3CDXBG2NH258645": {
@@ -2817,7 +2710,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/dodge/charger/sxt-rwd/2022/2C3CDXBG2NH258645",
   "first_price": 15990,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "ZFBNFYC19LP854099": {
@@ -2830,7 +2723,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/fiat/500x/sport-awd/2020/ZFBNFYC19LP854099",
   "first_price": 12990,
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5UXWX9C39H0T17270": {
@@ -2843,7 +2736,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x3/xdrive28i-sports-activity-vehicle/2017/5UXWX9C39H0T17270",
   "first_price": 10990,
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WA1LFAFP7FA129775": {
@@ -2856,7 +2749,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/audi/q5/quattro-4dr-20t-premium-plus/2015/WA1LFAFP7FA129775",
   "first_price": 9990,
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C6RR7YT2HS537786": {
@@ -2869,7 +2762,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ram/1500/rebel-4x4-crew-cab-57-box/2017/1C6RR7YT2HS537786",
   "first_price": 21990,
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "WBA3B3G50FNR88223": {
@@ -2882,7 +2775,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/328i/4dr-sdn-328i-xdrive-awd-south-africa/2015/WBA3B3G50FNR88223",
   "first_price": 12490,
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1FADP3L94EL254900": {
@@ -2895,7 +2788,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ford/focus-st/5dr-hb-st/2014/1FADP3L94EL254900",
   "first_price": 12990,
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "5FNRL6H70JB047499": {
@@ -2908,7 +2801,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/odyssey/ex-l-auto/2018/5FNRL6H70JB047499",
   "first_price": 17490,
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1C4RJFBG8JC449816": {
@@ -2921,7 +2814,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/grand-cherokee/limited-4x4/2018/1C4RJFBG8JC449816",
   "first_price": 12490,
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "KMHGN4JE9JU268844": {
@@ -2934,7 +2827,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/genesis/g80/38l-rwd/2018/KMHGN4JE9JU268844",
   "first_price": 12490,
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "1HGCV1F41MA012691": {
@@ -2947,7 +2840,7 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/honda/accord/sport-se-15t-cvt/2021/1HGCV1F41MA012691",
   "first_price": 17990,
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "misses": 0
  },
  "3C63R3JL5KG596113": {
@@ -2960,7 +2853,111 @@
   "url": "https://nag-cars.com/nwautomotivegroup/cars/ram/3500/laramie-4x4-crew-cab-8-box/2019/3C63R3JL5KG596113",
   "first_price": 41490,
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "5UXTR9C53KLP90764": {
+  "vin": "5UXTR9C53KLP90764",
+  "year": "2019",
+  "make": "BMW",
+  "model": "X3 xDrive30i Sports Activity Vehicle USED",
+  "price": 12990,
+  "miles": 120479,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/bmw/x3/xdrive30i-sports-activity-vehicle/2019/5UXTR9C53KLP90764",
+  "first_price": 12990,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "5TDEZ3DC1KS210205": {
+  "vin": "5TDEZ3DC1KS210205",
+  "year": "2019",
+  "make": "Toyota",
+  "model": "Sienna SE AWD 7-Passenger (Natl) USED",
+  "price": 21990,
+  "miles": 122579,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/sienna/se-awd-7-passenger-natl/2019/5TDEZ3DC1KS210205",
+  "first_price": 21990,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "5TDKKRFH3GS171823": {
+  "vin": "5TDKKRFH3GS171823",
+  "year": "2016",
+  "make": "Toyota",
+  "model": "Highlander FWD 4dr V6 XLE (Natl) USED",
+  "price": 18490,
+  "miles": 78890,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/highlander/fwd-4dr-v6-xle-natl/2016/5TDKKRFH3GS171823",
+  "first_price": 18490,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "WDCYC3KF3HX264811": {
+  "vin": "WDCYC3KF3HX264811",
+  "year": "2017",
+  "make": "Mercedes-Benz",
+  "model": "G 550 G 550 4MATIC SUV USED",
+  "price": 54490,
+  "miles": 57779,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/mercedes-benz/g-550/g-550-4matic-suv/2017/WDCYC3KF3HX264811",
+  "first_price": 54490,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "WMWZC3C55EWP52303": {
+  "vin": "WMWZC3C55EWP52303",
+  "year": "2014",
+  "make": "MINI",
+  "model": "Countryman FWD 4dr S USED",
+  "price": 9490,
+  "miles": 70836,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/mini/countryman/fwd-4dr-s/2014/WMWZC3C55EWP52303",
+  "first_price": 9490,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "2T1BURHE6HC924834": {
+  "vin": "2T1BURHE6HC924834",
+  "year": "2017",
+  "make": "Toyota",
+  "model": "Corolla LE CVT (Natl) USED",
+  "price": 11990,
+  "miles": 94147,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/toyota/corolla/le-cvt-natl/2017/2T1BURHE6HC924834",
+  "first_price": 11990,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "1GNSKCKJ9JR260606": {
+  "vin": "1GNSKCKJ9JR260606",
+  "year": "2018",
+  "make": "Chevrolet",
+  "model": "Tahoe 4WD 4dr Premier USED",
+  "price": 24991,
+  "miles": 104406,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/chevrolet/tahoe/4wd-4dr-premier/2018/1GNSKCKJ9JR260606",
+  "first_price": 24991,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "misses": 0
+ },
+ "1J4BA5H13AL163980": {
+  "vin": "1J4BA5H13AL163980",
+  "year": "2010",
+  "make": "Jeep",
+  "model": "Wrangler Unlimited 4WD 4dr Sahara USED",
+  "price": 11990,
+  "miles": 107606,
+  "url": "https://nag-cars.com/nwautomotivegroup/cars/jeep/wrangler-unlimited/4wd-4dr-sahara/2010/1J4BA5H13AL163980",
+  "first_price": 11990,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
   "misses": 0
  }
 }
